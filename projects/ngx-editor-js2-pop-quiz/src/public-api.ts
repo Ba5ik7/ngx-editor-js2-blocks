@@ -3,3 +3,4 @@
  */
 
 export * from './lib/ngx-editor-js2-pop-quiz.component';
+export * from './lib/ngx-editor-js2-pop-quiz-client.component';

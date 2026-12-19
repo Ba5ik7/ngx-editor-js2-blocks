@@ -14,11 +14,6 @@ import {
 } from '@angular/core';
 import { ControlValueAccessor, NG_VALUE_ACCESSOR } from '@angular/forms';
 import { defaultKeymap, history, historyKeymap } from '@codemirror/commands';
-import { css } from '@codemirror/lang-css';
-import { html } from '@codemirror/lang-html';
-import { javascript } from '@codemirror/lang-javascript';
-import { json } from '@codemirror/lang-json';
-import { markdown } from '@codemirror/lang-markdown';
 import { bracketMatching } from '@codemirror/language';
 import { searchKeymap } from '@codemirror/search';
 import { Compartment, EditorSelection, Extension } from '@codemirror/state';
@@ -26,13 +21,8 @@ import { EditorView, ViewUpdate, keymap, lineNumbers } from '@codemirror/view';
 import { synthwave84 } from '@fsegurai/codemirror-theme-synthwave-84';
 import { basicSetup } from 'codemirror';
 
-export type CodeMirrorLanguage =
-  | 'typescript'
-  | 'javascript'
-  | 'json'
-  | 'markdown'
-  | 'css'
-  | 'html';
+import { codeMirrorLanguageExtension, type CodeMirrorLanguage } from './codemirror-language';
+export type { CodeMirrorLanguage } from './codemirror-language';
 
 @Component({
   selector: 'ngx-codemirror-editor',
@@ -209,22 +199,7 @@ export class CodemirrorEditorComponent
   }
 
   private getLanguageExtension(): Extension {
-    switch (this.language) {
-      case 'typescript':
-        return javascript({ typescript: true });
-      case 'javascript':
-        return javascript({ typescript: false });
-      case 'json':
-        return json();
-      case 'markdown':
-        return markdown();
-      case 'html':
-        return html();
-      case 'css':
-        return css();
-      default:
-        return javascript({ typescript: true });
-    }
+    return codeMirrorLanguageExtension(this.language);
   }
 
   private getThemeExtension(): Extension {

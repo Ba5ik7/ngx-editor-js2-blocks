@@ -16,6 +16,81 @@ This repository contains custom blocks for [Ngx-EditorJs2](https://github.com/Ba
 
 All of these packages work alongside [Ngx-Editor-Js2](https://www.npmjs.com/package/@tmdjr/ngx-editor-js2).
 
+## Read-only rendering
+
+Each package exports a standalone `NgxEditorJs2…ClientComponent` next to its editor component.
+Bind the saved block's `dataClean` to `value` and its optional `savedAction` to `savedAction`.
+No editor registration, form group, save callback, or editor services are needed.
+The packages still declare `@tmdjr/ngx-editor-js2` (`^21.0.10`) as a peer dependency because their entry points also export the editor components.
+
+| Package suffix | Client export | Selector suffix |
+| --- | --- | --- |
+| `blockquotes` | `NgxEditorJs2BlockquotesClientComponent` | `blockquotes-client` |
+| `codemirror` | `NgxEditorJs2CodemirrorClientComponent` | `codemirror-client` |
+| `image` | `NgxEditorJs2ImageClientComponent` | `image-client` |
+| `mermaidjs` | `NgxEditorJs2MermaidjsClientComponent` | `mermaidjs-client` |
+| `mfe-loader` | `NgxEditorJs2MfeLoaderClientComponent` | `mfe-loader-client` |
+| `panel` | `NgxEditorJs2PanelClientComponent` | `panel-client` |
+| `pop-quiz` | `NgxEditorJs2PopQuizClientComponent` | `pop-quiz-client` |
+
+For example, import `NgxEditorJs2ImageClientComponent` from `@tmdjr/ngx-editor-js2-image`
+and add it to your standalone component's `imports`:
+
+```html
+<ngx-editor-js2-image-client
+  [value]="block.dataClean"
+  [savedAction]="block.savedAction"
+/>
+```
+
+### Rendering a saved document or custom blocks
+
+This repository supplies only the seven add-on renderers, not a core document viewer
+or Header and Paragraph clients. In a host that handles the built-ins, use an
+Angular `NgComponentOutlet` to dispatch the add-ons and your custom components by
+the **saved editor** `componentInstanceName`. Pass the same two inputs to custom
+clients, and sort a copy of the saved block array rather than mutating it.
+
+```ts
+// Add your own built-in/custom renderers (if available) and other add-ons to this map.
+readonly renderers = new Map<string, Type<unknown>>([
+  ['NgxEditorJs2ImageComponent', NgxEditorJs2ImageClientComponent],
+]);
+readonly orderedBlocks = computed(() =>
+  [...this.blocks()].sort((a, b) => a.sortIndex - b.sortIndex),
+);
+```
+
+```html
+@for (block of orderedBlocks(); track block.blockId) {
+  @if (renderers.get(block.componentInstanceName); as renderer) {
+    <ng-container *ngComponentOutlet="renderer; inputs: {
+      value: block.dataClean, savedAction: block.savedAction
+    }" />
+  } @else {
+    <p>Unsupported block: {{ block.componentInstanceName }}</p>
+  }
+}
+```
+
+Import `NgComponentOutlet` from `@angular/common` for this template. The demo's
+**Show read-only preview** renders the add-ons from editor snapshots. Quiz answers
+are local to each client instance and do not change the saved quiz. CodeMirror
+supports highlighting and selection/copy, without editing.
+
+Mermaid uses the host's existing strict configuration, refuses to render if its
+security settings are not protected, and displays the generated SVG as an image,
+not interactive markup. Keep the site's Mermaid security configuration fixed
+while diagrams are rendering. A site CSP must permit `data:` images for diagrams.
+
+MFE Loader does not fetch a saved URL on its own. To enable trusted embeds,
+provide `NGX_EDITOR_JS2_MFE_CLIENT_RESOLVER` from `@tmdjr/ngx-editor-js2-mfe-loader`.
+The resolver receives `{url, remoteName, exposedModule}` and can return an Angular
+component type or a promise of one. Return `undefined` for unapproved entries.
+For example, match all three fields against an application-owned allowlist before
+returning a local component or loading an approved remote. The component runs
+with the application's privileges and should expose viewer behavior only.
+
 ## Getting Started
 
 ### Installation, Building, and Running

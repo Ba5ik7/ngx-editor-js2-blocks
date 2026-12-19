@@ -1,6 +1,6 @@
 {
   "name": "@tmdjr/ngx-editor-js2-mfe-loader",
-  "version": "21.0.4",
+  "version": "21.0.6",
   "peerDependencies": {
     "@angular/animations": "^21.1.0",
     "@angular/cdk": "^21.1.0",
@@ -8,7 +8,8 @@
     "@angular/compiler": "^21.1.0",
     "@angular/core": "^21.1.0",
     "@angular/forms": "^21.1.0",
-    "@angular/material": "^21.1.0"
+    "@angular/material": "^21.1.0",
+    "@tmdjr/ngx-editor-js2": "^21.0.10"
   },
   "dependencies": {
     "tslib": "^2.3.0"

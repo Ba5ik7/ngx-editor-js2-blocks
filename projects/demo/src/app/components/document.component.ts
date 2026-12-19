@@ -1,12 +1,13 @@
 import { AsyncPipe } from '@angular/common';
-import { Component, inject } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { MatCard, MatCardContent } from '@angular/material/card';
-import { NgxEditorJs2Component } from '@tmdjr/ngx-editor-js2';
+import { NgxEditorJs2Component, type NgxEditorJsBlock } from '@tmdjr/ngx-editor-js2';
 import { AppService } from '../services/app.service';
+import { ClientPreviewComponent } from './client-preview.component';
 
 @Component({
   selector: 'app-document',
-  imports: [MatCard, MatCardContent, NgxEditorJs2Component, AsyncPipe],
+  imports: [MatCard, MatCardContent, NgxEditorJs2Component, AsyncPipe, ClientPreviewComponent],
   template: `
     <mat-card appearance="outlined">
       <mat-card-content>
@@ -18,6 +19,14 @@ import { AppService } from '../services/app.service';
         ></ngx-editor-js2>
       </mat-card-content>
     </mat-card>
+    @if ((appService.ngxEditorJsBlocks$ | async); as originalBlocks) {
+      <details>
+        <summary #previewTrigger>Show read-only preview</summary>
+        @defer (on interaction(previewTrigger)) {
+          <app-client-preview [blocks]="latestBlocks() ?? originalBlocks" />
+        }
+      </details>
+    }
   `,
   styles: [
     `
@@ -36,8 +45,10 @@ import { AppService } from '../services/app.service';
 })
 export class DocumentComponent {
   appService = inject(AppService);
+  protected readonly latestBlocks = signal<NgxEditorJsBlock[] | undefined>(undefined);
 
-  formChanged(blocks: any) {
+  formChanged(blocks: NgxEditorJsBlock[]) {
+    this.latestBlocks.set(blocks);
     console.log('DocumentComponent - formChanged', blocks);
   }
 }

@@ -3,3 +3,4 @@
  */
 
 export * from './lib/ngx-editor-js2-codemirror.component';
+export * from './lib/ngx-editor-js2-codemirror-client.component';
