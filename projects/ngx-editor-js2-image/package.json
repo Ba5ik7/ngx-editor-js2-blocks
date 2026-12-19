@@ -9,7 +9,7 @@
     "@angular/core": "^21.1.0",
     "@angular/forms": "^21.1.0",
     "@angular/material": "^21.1.0",
-    "@tmdjr/ngx-editor-js2": "^21.0.10"
+    "@tmdjr/ngx-editor-js2": "^21.0.11"
   },
   "dependencies": {
     "tslib": "^2.3.0"
