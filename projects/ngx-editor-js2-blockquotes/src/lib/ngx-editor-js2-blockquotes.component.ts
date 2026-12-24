@@ -41,32 +41,7 @@ import {
       ></blockquote>
     </ng-container>
   `,
-  styles: [
-    `
-      :host {
-        display: block;
-        position: relative;
-        .medium {
-          font: var(--mat-sys-body-medium);
-          font-weight: 100;
-        }
-        .display-small {
-          font: var(--mat-sys-display-small);
-          font-weight: 100;
-        }
-        .display-large {
-          font: var(--mat-sys-display-large);
-          font-weight: 100;
-        }
-
-        blockquote {
-          margin: 20px 0px;
-          padding: 5px 0px 5px 1em;
-          border-left: 5px solid var(--mat-sys-primary);
-        }
-      }
-    `,
-  ],
+  styleUrls: ['../../../shared/block.css', './quote.css'],
 })
 export class NgxEditorJs2BlockquotesComponent implements BlockComponent {
   sortIndex = input<number>(0);

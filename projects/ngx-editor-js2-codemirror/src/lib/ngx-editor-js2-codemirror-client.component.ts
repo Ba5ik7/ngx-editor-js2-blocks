@@ -13,27 +13,33 @@ import { defaultHighlightStyle, syntaxHighlighting } from '@codemirror/language'
 import { Compartment, EditorState } from '@codemirror/state';
 import { EditorView, lineNumbers } from '@codemirror/view';
 import { synthwave84 } from '@fsegurai/codemirror-theme-synthwave-84';
-import { codeMirrorLanguageExtension } from './codemirror-language';
+import { MatIcon } from '@angular/material/icon';
+import {
+  codeMirrorLanguageExtension,
+  languageNames,
+  type CodeMirrorLanguage,
+} from './codemirror-language';
 
 @Component({
   selector: 'ngx-editor-js2-codemirror-client',
+  imports: [MatIcon],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-    @if (!highlighted()) {
-      <pre tabindex="0" aria-label="Code"><code>{{ value() }}</code></pre>
-    }
-    <div #codeHost></div>
+    <section class="source">
+      <header>
+        {{ languageName() }}
+        <button type="button" aria-label="Copy code" (click)="copy()">
+          <span aria-live="polite">{{ copyStatus() }}</span
+          ><mat-icon>content_copy</mat-icon>
+        </button>
+      </header>
+      @if (!highlighted()) {
+        <pre tabindex="0" aria-label="Code"><code>{{ value() }}</code></pre>
+      }
+      <div #codeHost></div>
+    </section>
   `,
-  styles: `
-    :host { display: block; }
-    pre {
-      overflow: auto;
-      padding: 1rem;
-      border: 1px solid var(--mat-sys-outline-variant, #d6dbe3);
-      border-radius: 8px;
-      background: var(--mat-sys-surface-container-low);
-    }
-  `,
+  styleUrls: ['../../../shared/block.css', '../../../shared/code.css'],
 })
 export class NgxEditorJs2CodemirrorClientComponent {
   readonly value = input.required<string>();
@@ -45,7 +51,25 @@ export class NgxEditorJs2CodemirrorClientComponent {
   private view?: EditorView;
   private currentLanguage?: string;
 
+  readonly copyStatus = signal('');
+  private reset?: ReturnType<typeof setTimeout>;
+  languageName() {
+    const key = this.savedAction()?.replace(/^text\//, '') as CodeMirrorLanguage;
+    return languageNames[key] ?? 'TypeScript';
+  }
+  async copy() {
+    try {
+      await navigator.clipboard.writeText(this.value());
+      this.copyStatus.set('Copied');
+    } catch {
+      this.copyStatus.set('Select and copy manually');
+    }
+    clearTimeout(this.reset);
+    this.reset = setTimeout(() => this.copyStatus.set(''), 2500);
+  }
+
   constructor() {
+    inject(DestroyRef).onDestroy(() => clearTimeout(this.reset));
     inject(DestroyRef).onDestroy(() => this.view?.destroy());
     afterRenderEffect(() => {
       const value = this.value();
@@ -58,7 +82,7 @@ export class NgxEditorJs2CodemirrorClientComponent {
             EditorState.readOnly.of(true),
             EditorView.editable.of(false),
             EditorView.contentAttributes.of({ tabindex: '0', 'aria-label': 'Code' }),
-            lineNumbers(),
+            lineNumbers({ formatNumber: (n) => String(n).padStart(2, '0') }),
             syntaxHighlighting(defaultHighlightStyle, { fallback: true }),
             synthwave84,
             this.language.of(codeMirrorLanguageExtension(language)),
@@ -72,9 +96,10 @@ export class NgxEditorJs2CodemirrorClientComponent {
         if (docChanged || this.currentLanguage !== language) {
           this.view.dispatch({
             changes: docChanged ? { from: 0, to: state.doc.length, insert: nextDoc } : undefined,
-            effects: this.currentLanguage === language
-              ? undefined
-              : this.language.reconfigure(codeMirrorLanguageExtension(language)),
+            effects:
+              this.currentLanguage === language
+                ? undefined
+                : this.language.reconfigure(codeMirrorLanguageExtension(language)),
           });
         }
       }

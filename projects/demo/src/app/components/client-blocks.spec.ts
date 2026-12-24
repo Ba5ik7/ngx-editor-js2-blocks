@@ -46,10 +46,10 @@ describe('standalone client blocks', () => {
   it('renders panel variants with rich text and falls back for unknown variants', () => {
     const fixture = create(NgxEditorJs2PanelClientComponent, '<strong>Back up first</strong>', 'warning');
     const host: HTMLElement = fixture.nativeElement;
-    expect(host.querySelector('aside.warning strong')?.textContent).toBe('Back up first');
+    expect(host.querySelector('p.warning strong')?.textContent).toBe('Back up first');
     fixture.componentRef.setInput('savedAction', 'unknown');
     fixture.detectChanges();
-    expect(host.querySelector('aside.info mat-icon')?.textContent?.trim()).toBe('info');
+    expect(host.querySelector('strong.info mat-icon')?.textContent?.trim()).toBe('info');
   });
 
   it('renders aligned images, reports malformed values and recovers from load errors', () => {
@@ -126,10 +126,10 @@ describe('standalone client blocks', () => {
     const buttons = host.querySelectorAll('button');
     buttons[0].click();
     fixture.detectChanges();
-    expect(host.querySelector('[role=status]')?.textContent).toBe('Try again');
+    expect(host.querySelector('[role=status]')?.textContent).toContain('Try again');
     buttons[1].click();
     fixture.detectChanges();
-    expect(host.querySelector('[role=status]')?.textContent).toBe('Correct');
+    expect(host.querySelector('[role=status]')?.textContent).toContain('Correct');
     expect(fixture.componentInstance.value()).toBe(value);
     fixture.componentRef.setInput('value', value.replace('Ready?', 'Again?'));
     fixture.detectChanges();
@@ -178,7 +178,7 @@ describe('standalone client blocks', () => {
 
   it('does not mount an MFE without host opt-in', () => {
     const fixture = create(NgxEditorJs2MfeLoaderClientComponent, remote);
-    expect(fixture.nativeElement.textContent).toContain('not enabled');
+    expect(fixture.nativeElement.textContent).toContain('Embedded component unavailable');
     expect(fixture.nativeElement.querySelector('button')).toBeNull();
   });
 

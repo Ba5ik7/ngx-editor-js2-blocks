@@ -1,127 +1,44 @@
-import { loadRemoteModule } from '@angular-architects/module-federation';
 import { CdkDrag } from '@angular/cdk/drag-drop';
-import { NgClass } from '@angular/common';
-import {
-  Component,
-  input,
-  signal,
-  ViewChild,
-  ViewContainerRef,
-} from '@angular/core';
-import { FormGroup, ReactiveFormsModule } from '@angular/forms';
-import { MatFabButton } from '@angular/material/button';
-import { MatIcon } from '@angular/material/icon';
-import {
-  AutofocusDirective,
-  BlockOptionAction,
-  ControlAccessorDirective,
-  ToolbarFabDirective,
-} from '@tmdjr/ngx-editor-js2';
-import { ErrorDialog } from './error-dialog';
+import { Component, input, signal } from '@angular/core';
+import { FormGroup } from '@angular/forms';
+import { BlockComponent, BlockOptionAction, ToolbarFabDirective } from '@tmdjr/ngx-editor-js2';
+import { loadRemoteModule } from '@angular-architects/module-federation';
+import { ViewChild, ViewContainerRef } from '@angular/core';
 import { MfeLoaderConfigComponent } from './mfe-loader-config/mfe-loader-config.component';
-
-type Value = {
-  url: string; // remoteEntry
-  remoteName: string; // remote name
-  exposedModule: string; // exposed module key (e.g. './WidgetComponent')
-};
-
+import type { MfeClientRemote } from './ngx-editor-js2-mfe-loader-client.component';
 @Component({
   selector: 'ngx-editor-js2-mfe-loader',
   host: { class: 'cdk-drag-animating no-toolbar-inline' },
   hostDirectives: [CdkDrag],
-  imports: [
-    ReactiveFormsModule,
-    ControlAccessorDirective,
-    AutofocusDirective,
-    ToolbarFabDirective,
-    MfeLoaderConfigComponent,
-    MatFabButton,
-    MatIcon,
-    NgClass,
-    ErrorDialog,
-  ],
+  imports: [ToolbarFabDirective, MfeLoaderConfigComponent],
   template: `
-    <ng-container [formGroup]="formGroup()">
-      <span
-        controlAccessor
-        toolbarFab
-        class="mfe-container-overlay"
-        [actionCallback]="actionCallbackBind"
-        [autofocus]="autofocus()"
-        [blockOptionActions]="blockOptionActions()"
-        [formControlName]="formControlName()"
-        [componentContextPositionIndex]="sortIndex()"
-      ></span>
-      @if (!openOverlay()) {
-      <div class="mfe-container" [ngClass]="savedAction()">
-        <button mat-fab class="mfe-block-button" (click)="openEditUrlOverlay()">
-          <mat-icon>edit</mat-icon>
-        </button>
-      </div>
-      } @else {
-
+    <ng-container
+      toolbarFab
+      [actionCallback]="actionCallbackBind"
+      [blockOptionActions]="blockOptionActions()"
+      [formControlName]="formControlName()"
+      [componentContextPositionIndex]="sortIndex()"
+    />
+    @if (editing()) {
       <mfe-loader-config
         [value]="value()"
-        (mfeValue)="updateMfeRemote($event)"
-      ></mfe-loader-config>
-      }
-      <ng-container #mfeHost></ng-container>
-    </ng-container>
-    @if (errorLoadingMfe()) {
-    <mfe-loader-error-dialog
-      [errorMessage]="errorLoadingMfeMessage()"
-      (close)="closeErrorDialog()"
-    ></mfe-loader-error-dialog>
+        [busy]="busy()"
+        [error]="error()"
+        (cancel)="editing.set(false)"
+        (save)="load($event, true)"
+      />
+    } @else {
+      <div class="actions">
+        <button type="button" class="secondary" (click)="edit()">
+          {{ value().url ? 'Edit' : 'Configure' }} embed
+        </button>
+      </div>
     }
+    <div [hidden]="editing()"><ng-container #mfeHost /></div>
   `,
-  styles: `
-      :host {
-        position: relative;
-        display: flex;
-        flex-direction: column;
-        margin: 1.5rem 0;
-        .mfe-container-overlay {
-          display: flex;
-          height: 100%;
-          width: 100%;
-          position: absolute;
-        }
-
-        .mfe-container-overlay:hover ~ .mfe-container .mfe-block-button,
-        .mfe-block-button:hover {
-          display: block;
-        }
-
-        .mfe-container {
-          display: flex;
-          .mfe-block {
-            min-width: 0;
-          }
-
-          .mfe-block-button {
-            position: absolute;
-            top: 6px;
-            left: 6px;
-            display: none;
-          }
-        }
-
-        mfe-loader-error-dialog {
-          position: absolute;
-          top: 0;
-          left: 0;
-          width: 100%;
-          height: 100%;
-          z-index: 1;
-        }
-      }
-  `,
+  styleUrl: '../../../shared/block.css',
 })
-export class NgxEditorJs2MfeLoaderComponent {
-  @ViewChild('mfeHost', { read: ViewContainerRef, static: true })
-  private mfeHost!: ViewContainerRef;
-
+export class NgxEditorJs2MfeLoaderComponent implements BlockComponent {
   sortIndex = input<number>(0);
   componentInstanceName = 'NgxEditorJs2MfeLoaderComponent';
   autofocus = input<boolean>(true);
@@ -132,73 +49,60 @@ export class NgxEditorJs2MfeLoaderComponent {
     { action: 'display-small', icon: 'density_medium' },
     { action: 'display-large', icon: 'density_large' },
   ]);
-
-  value = signal<Value>({ url: '', remoteName: '', exposedModule: '' });
   savedAction = signal<string>('display-large');
   actionCallbackBind = this.actionCallback.bind(this);
-
-  openOverlay = signal<boolean>(true);
-
-  errorLoadingMfe = signal<boolean>(false);
-  errorLoadingMfeMessage = signal<string>('');
+  actionCallback(action: string, updateFormValue = true) {
+    this.savedAction.set(action);
+    if (updateFormValue) this.formGroup().updateValueAndValidity();
+  }
+  @ViewChild('mfeHost', { read: ViewContainerRef, static: true }) private host!: ViewContainerRef;
+  readonly value = signal<MfeClientRemote>({ url: '', remoteName: '', exposedModule: '' });
+  readonly editing = signal(true);
+  readonly busy = signal(false);
+  readonly error = signal('');
 
   ngOnInit() {
     try {
-      const possibleSavedValue = this.formGroup().get(this.formControlName());
-
-      this.value.set(
-        JSON.parse(possibleSavedValue?.value ? possibleSavedValue.value : '{}')
-      );
-      this.value()?.url && this.openOverlay.set(false);
-    } catch (error) {
-      console.warn('Error parseing MFE Loader setting value', error);
+      const data = JSON.parse(this.formGroup().get(this.formControlName())?.value || '{}');
+      if (
+        [data?.url, data?.remoteName, data?.exposedModule].every(
+          (item) => typeof item === 'string' && item.trim()
+        )
+      ) {
+        this.value.set(data);
+        void this.load(data, false);
+      }
+    } catch {
+      this.error.set('Check the saved remote settings.');
     }
   }
-
-  ngAfterViewInit() {
-    const { url, remoteName, exposedModule } = this.value();
-    if (!url || !remoteName || !exposedModule) return;
-    this.updateMfeRemote(this.value());
+  edit() {
+    this.error.set('');
+    this.editing.set(true);
   }
-
-  actionCallback(action: string, updateFormValue = true) {
-    this.savedAction.update(() => action);
-    updateFormValue && this.formGroup().updateValueAndValidity();
-  }
-
-  openEditUrlOverlay() {
-    this.openOverlay.set(true);
-  }
-
-  async updateMfeRemote(value: Value) {
+  async load(remote: MfeClientRemote, save: boolean) {
+    this.busy.set(true);
+    this.error.set('');
     try {
-      const remoteComponent = await loadRemoteModule({
+      const exports = await loadRemoteModule({
         type: 'module',
-        remoteEntry: value.url,
-        exposedModule: './' + value.exposedModule,
+        remoteEntry: remote.url,
+        exposedModule: './' + remote.exposedModule.replace(/^\.\//, ''),
       });
-
-      this.mfeHost.clear();
-      this.mfeHost.createComponent(remoteComponent[value.remoteName]);
-    } catch (error) {
-      console.error('[MFE LOAD ERROR]', error);
-      this.openOverlay.set(true);
-      this.errorLoadingMfeMessage.set(
-        (error as Error).message || 'Unknown error loading MFE'
+      const component = exports[remote.remoteName];
+      if (!component) throw new Error('Missing remote export');
+      const oldCount = this.host.length;
+      this.host.createComponent(component);
+      if (oldCount) this.host.remove(0);
+      this.value.set(remote);
+      if (save) this.formGroup().get(this.formControlName())?.setValue(JSON.stringify(remote));
+      this.editing.set(false);
+    } catch {
+      this.error.set(
+        'Embedded component unavailable. Check the URL, remote name and exposed module.'
       );
-      this.errorLoadingMfe.set(true);
-      return;
+    } finally {
+      this.busy.set(false);
     }
-
-    this.value.set(value);
-    this.formGroup()
-      .get(this.formControlName())
-      ?.setValue(JSON.stringify(value));
-    this.openOverlay.set(false);
-  }
-
-  closeErrorDialog() {
-    this.errorLoadingMfe.set(false);
-    this.errorLoadingMfeMessage.set('');
   }
 }

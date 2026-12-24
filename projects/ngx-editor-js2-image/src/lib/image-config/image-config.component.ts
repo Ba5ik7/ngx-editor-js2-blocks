@@ -1,151 +1,150 @@
-import { AsyncPipe } from '@angular/common';
-import { Component, inject, input, output } from '@angular/core';
-import { toObservable } from '@angular/core/rxjs-interop';
-import {
-  FormBuilder,
-  FormGroup,
-  ReactiveFormsModule,
-  Validators,
-} from '@angular/forms';
-import { MatButton } from '@angular/material/button';
-import { MatFormFieldModule } from '@angular/material/form-field';
-import { MatInput } from '@angular/material/input';
-import { map, mergeMap, of, startWith, tap, withLatestFrom } from 'rxjs';
+import { Component, input, model, output, signal } from '@angular/core';
+import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
+import { MatIcon } from '@angular/material/icon';
 
-type Value = { url: string; title: string };
-type ViewModel = {
-  imageConfigForm: FormGroup;
-  configFormErrorMessages: { [key: string]: string };
-  errorMessages: { [key: string]: string };
-};
+export interface ImageValue {
+  url: string;
+  title: string;
+}
 
 @Component({
   selector: 'image-config',
-  imports: [
-    MatInput,
-    MatButton,
-    MatFormFieldModule,
-    ReactiveFormsModule,
-    AsyncPipe,
-  ],
+  imports: [ReactiveFormsModule, MatIcon],
   template: `
-    <div class="image-block-modal">
-      @if (viewModel$ | async; as vm) {
-      <form [formGroup]="vm.imageConfigForm">
-        <h2 mat-dialog-title>Image Configurations</h2>
-        <mat-form-field>
-          <mat-label>Title</mat-label>
-          <input matInput type="text" formControlName="title" />
-          @if (vm.imageConfigForm.get('title')?.errors) {
-          <mat-error>{{ vm.configFormErrorMessages['title'] }}</mat-error>
+    <div class="card">
+      <form [formGroup]="form" (ngSubmit)="save()">
+        <label class="field"
+          >Image URL<input
+            formControlName="url"
+            (input)="failed.set(false)"
+            placeholder="/assets/image.svg"
+        /></label>
+        <label class="field"
+          >Title<input formControlName="title" placeholder="Describe this image"
+        /></label>
+        <div class="alignments">
+          @for (alignmentOption of options; track alignmentOption[0]) {
+            <button
+              type="button"
+              [attr.aria-pressed]="alignment() === alignmentOption[0]"
+              (click)="alignment.set(alignmentOption[0])"
+            >
+              {{ alignmentOption[1] }}
+            </button>
           }
-        </mat-form-field>
-        <mat-form-field>
-          <mat-label>URL</mat-label>
-          <input matInput type="text" formControlName="url" />
-          @if (vm.imageConfigForm.get('url')?.errors) {
-          <mat-error>{{ vm.configFormErrorMessages['url'] }}</mat-error>
-          }
-        </mat-form-field>
-        <div class="action-group">
-          <button
-            type="button"
-            mat-flat-button
-            (click)="updateImage(vm.imageConfigForm)"
-            [disabled]="vm.imageConfigForm.invalid"
-          >
-            Update
-          </button>
-          <button type="button" mat-button (click)="closeConfig()">
-            Cancel
-          </button>
+        </div>
+        <div class="actions">
+          <button class="secondary" type="button" (click)="cancel.emit()">Cancel</button>
+          <button class="primary" type="submit" [disabled]="form.invalid">Save</button>
         </div>
       </form>
-      }
+      <div class="preview" [class]="alignment()">
+        @if (!form.controls.url.value.trim()) {
+          <mat-icon>image</mat-icon>
+        } @else if (failed()) {
+          <span role="status">Image unavailable.</span>
+        } @else {
+          <img
+            [src]="form.controls.url.value.trim()"
+            [alt]="form.controls.title.value"
+            (error)="failed.set(true)"
+          />
+        }
+      </div>
     </div>
   `,
-  styles: [
-    `
-      :host {
-        border: 1px solid #ccc;
-        border-radius: var(
-          --mat-card-outlined-container-shape,
-          var(--mat-sys-corner-medium)
-        );
-        padding: 20px;
-        form {
-          display: flex;
-          flex-direction: column;
-          .action-group {
-            display: flex;
-            justify-content: flex-end;
-            gap: 10px;
-          }
-        }
+  styleUrls: ['../../../../shared/block.css', '../../../../shared/fields.css'],
+  styles: `
+    :host {
+      container-type: inline-size;
+    }
+    .card {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 28px;
+    }
+    form {
+      display: grid;
+      gap: 16px;
+    }
+    .alignments {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .alignments button {
+      border: var(--edge);
+      color: var(--ink);
+      flex: 1;
+    }
+    .alignments button[aria-pressed='true'] {
+      background: var(--tint);
+      border-color: var(--link);
+      color: var(--on-tint);
+    }
+    .actions {
+      margin-top: 8px;
+    }
+    .preview {
+      background: var(--tint);
+      color: var(--on-tint);
+      border-radius: var(--radius);
+      padding: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 140px;
+    }
+    .flex-start {
+      justify-content: flex-start;
+    }
+    .flex-end {
+      justify-content: flex-end;
+    }
+    img {
+      max-width: 100%;
+      max-height: 230px;
+      object-fit: contain;
+    }
+    .stretch img {
+      width: 100%;
+    }
+    @container (max-width:670px) {
+      .card {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
       }
-    `,
-  ],
+    }
+  `,
 })
 export class ImageConfigComponent {
-  formBuilder = inject(FormBuilder);
-
-  value = input<Value>({ url: '', title: '' });
-  value$ = toObservable(this.value);
-
-  imageValue = output<Value>();
-
-  viewModel$ = this.value$.pipe(
-    map((value) => ({
-      imageConfigForm: this.formBuilder.group({
-        url: [value.url, [Validators.required]],
-        title: [value.title, [Validators.required]],
-      }),
-      errorMessages: {
-        required: 'Required',
-      },
-      configFormErrorMessages: {
-        url: '',
-        title: '',
-      },
-    })),
-    mergeMap((viewModel: ViewModel) =>
-      this.watchStatusChanges(viewModel).pipe(
-        startWith(null),
-        withLatestFrom(of(viewModel)),
-        map(([_status, vm]) => vm)
-      )
-    )
-  );
-
-  watchStatusChanges(viewModel: ViewModel) {
-    return viewModel.imageConfigForm.statusChanges.pipe(
-      tap(() => this.setErrorsMessages(viewModel))
-    );
+  readonly value = input.required<ImageValue>();
+  readonly alignment = model.required<string>();
+  readonly imageValue = output<ImageValue>();
+  readonly cancel = output<void>();
+  readonly failed = signal(false);
+  readonly options = [
+    ['flex-start', 'Left'],
+    ['center', 'Center'],
+    ['flex-end', 'Right'],
+    ['stretch', 'Stretch'],
+  ];
+  readonly form = new FormGroup({
+    url: new FormControl('', {
+      nonNullable: true,
+      validators: [Validators.required, Validators.pattern(/\S/)],
+    }),
+    title: new FormControl('', {
+      nonNullable: true,
+      validators: [Validators.required, Validators.pattern(/\S/)],
+    }),
+  });
+  ngOnInit() {
+    this.form.setValue(this.value());
   }
-
-  updateImage(imageConfigForm: FormGroup) {
-    this.imageValue.emit(imageConfigForm.value);
-  }
-
-  closeConfig() {
-    this.imageValue.emit(
-      this.value().url ? this.value() : { url: '', title: '' }
-    );
-  }
-
-  // ! Quick and Drity way to set error messages
-  // ! Breaks all my believes in "clean code"
-  setErrorsMessages({
-    imageConfigForm,
-    configFormErrorMessages,
-    errorMessages,
-  }: ViewModel): void {
-    Object.keys(imageConfigForm.controls).forEach((element) => {
-      const errors = imageConfigForm.get(element)?.errors;
-      if (errors) {
-        const error = Object.keys(errors)[0];
-        configFormErrorMessages[element] = errorMessages[error];
-      }
-    });
+  save() {
+    if (this.form.invalid) return;
+    const { url, title } = this.form.getRawValue();
+    this.imageValue.emit({ url: url.trim(), title: title.trim() });
   }
 }

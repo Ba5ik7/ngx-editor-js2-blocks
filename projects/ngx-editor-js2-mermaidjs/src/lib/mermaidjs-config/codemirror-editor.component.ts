@@ -24,12 +24,7 @@ import { EditorView, ViewUpdate, keymap, lineNumbers } from '@codemirror/view';
 import { synthwave84 } from '@fsegurai/codemirror-theme-synthwave-84';
 import { basicSetup } from 'codemirror';
 
-export type CodeMirrorLanguage =
-  | 'typescript'
-  | 'javascript'
-  | 'json'
-  | 'markdown'
-  | 'text';
+export type CodeMirrorLanguage = 'typescript' | 'javascript' | 'json' | 'markdown' | 'text';
 
 @Component({
   selector: 'ngx-codemirror-editor-test',
@@ -41,24 +36,7 @@ export type CodeMirrorLanguage =
       [class.read-only]="readOnly"
     ></div>
   `,
-  styles: [
-    `
-      :host {
-        display: block;
-      }
-
-      .editor-host {
-        border: 1px solid #d6dbe3;
-        border-radius: 8px;
-        overflow: hidden;
-        background: var(--mat-sys-surface, #000);
-      }
-
-      .editor-host.read-only {
-        opacity: 0.9;
-      }
-    `,
-  ],
+  styles: ':host { display:block; min-width:0; }',
   providers: [
     {
       provide: NG_VALUE_ACCESSOR,
@@ -100,8 +78,10 @@ export class CodemirrorEditorComponent
     this.mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
 
     const extensions: Extension[] = [
+      lineNumbers({ formatNumber: (n) => String(n).padStart(2, '0') }),
       basicSetup,
-      lineNumbers(),
+      EditorView.contentAttributes.of({ 'aria-label': 'Source code' }),
+
       bracketMatching(),
       keymap.of([...defaultKeymap, ...historyKeymap, ...searchKeymap]),
       history(),
@@ -146,19 +126,19 @@ export class CodemirrorEditorComponent
 
     if (changes['language']) {
       this.editorView.dispatch({
-        effects: this.languageCompartment.reconfigure(
-          this.getLanguageExtension()
-        ),
+        effects: this.languageCompartment.reconfigure(this.getLanguageExtension()),
       });
     }
 
     if (changes['readOnly']) {
       this.editorView.dispatch({
-        effects: this.readOnlyCompartment.reconfigure(
-          EditorView.editable.of(!this.readOnly)
-        ),
+        effects: this.readOnlyCompartment.reconfigure(EditorView.editable.of(!this.readOnly)),
       });
     }
+  }
+
+  focus() {
+    this.editorView?.focus();
   }
 
   ngOnDestroy(): void {
@@ -185,9 +165,7 @@ export class CodemirrorEditorComponent
     this.readOnly = isDisabled;
     if (!this.editorView) return;
     this.editorView.dispatch({
-      effects: this.readOnlyCompartment.reconfigure(
-        EditorView.editable.of(!this.readOnly)
-      ),
+      effects: this.readOnlyCompartment.reconfigure(EditorView.editable.of(!this.readOnly)),
     });
   }
 

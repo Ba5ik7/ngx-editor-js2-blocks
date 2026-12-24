@@ -1,0 +1,30 @@
+div {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  border-radius: var(--radius);
+  padding: 22px;
+}
+.picture {
+  background: var(--tint);
+  min-height: 180px;
+}
+.diagram {
+  background: var(--surface);
+  border: var(--edge);
+}
+.center {
+  justify-content: center;
+}
+.flex-end {
+  justify-content: flex-end;
+}
+img {
+  max-width: 100%;
+  min-width: 0;
+  height: auto;
+  object-fit: contain;
+}
+.stretch img {
+  width: 100%;
+}

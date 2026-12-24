@@ -2,6 +2,7 @@
   "name": "ngx-editor-js2-blocks",
   "version": "20.1.1",
   "scripts": {
+    "preview:workshop": "npm --prefix ../ngx-editorjs2 run build-ngx-editor-js2 && npm run build-all-libraries && npm run watch-demo",
     "watch-demo": "ng serve demo",
     "blockquotes:watch": "ng build ngx-editor-js2-blockquotes --watch --configuration development",
     "blockquotes:postbuild": "chokidar 'dist/ngx-editor-js2-blockquotes/**/*' -i 'dist/ngx-editor-js2-blockquotes/styles/**/*' -c 'npm run postbuild -- ngx-editor-js2-blockquotes'",
@@ -64,7 +65,7 @@
     "@codemirror/lang-css": "^6.3.0",
     "@codemirror/lang-html": "^6.4.0",
     "@fsegurai/codemirror-theme-synthwave-84": "^6.0.0",
-    "@tmdjr/ngx-editor-js2": "^21.0.11",
+    "@tmdjr/ngx-editor-js2": "^21.1.0",
     "@types/jasmine": "~5.1.0",
     "chokidar-cli": "^3.0.0",
     "codemirror": "^6.0.2",

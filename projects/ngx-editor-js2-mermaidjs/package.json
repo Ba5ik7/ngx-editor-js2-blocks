@@ -1,6 +1,6 @@
 {
   "name": "@tmdjr/ngx-editor-js2-mermaidjs",
-  "version": "21.0.9",
+  "version": "21.1.0",
   "peerDependencies": {
     "@angular/animations": "^21.1.0",
     "@angular/cdk": "^21.1.0",
@@ -9,7 +9,18 @@
     "@angular/core": "^21.1.0",
     "@angular/forms": "^21.1.0",
     "@angular/material": "^21.1.0",
-    "@tmdjr/ngx-editor-js2": "^21.0.11"
+    "@codemirror/commands": "^6.0.0",
+    "@codemirror/lang-javascript": "^6.2.4",
+    "@codemirror/lang-json": "^6.0.2",
+    "@codemirror/lang-markdown": "^6.5.0",
+    "@codemirror/language": "^6.0.0",
+    "@codemirror/search": "^6.0.0",
+    "@codemirror/state": "^6.0.0",
+    "@codemirror/view": "^6.0.0",
+    "@fsegurai/codemirror-theme-synthwave-84": "^6.0.0",
+    "@tmdjr/ngx-editor-js2": "^21.1.0",
+    "codemirror": "^6.0.2",
+    "mermaid": "^11.7.0"
   },
   "dependencies": {
     "tslib": "^2.3.0"

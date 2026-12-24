@@ -1,0 +1,41 @@
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 16px 22px;
+}
+.field {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  border: var(--field-edge);
+  border-radius: var(--radius);
+  padding: 7px 13px;
+  min-height: 62px;
+}
+.field:focus-within {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-width: 0;
+  outline: none;
+  padding: 0;
+  border: none;
+  font: 400 16px/1.45 var(--ngx-font-body, system-ui, sans-serif);
+  background: var(--surface);
+  color: var(--ink);
+}
+textarea {
+  resize: vertical;
+}
+.error {
+  color: var(--ngx-color-error, #ad2539);
+  margin: 8px 0 0;
+  font-size: 14px;
+}

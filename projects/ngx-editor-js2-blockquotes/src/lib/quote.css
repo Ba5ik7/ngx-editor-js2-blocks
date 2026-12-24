@@ -1,0 +1,36 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+blockquote {
+  margin: 0;
+  position: relative;
+  padding-left: 2.15em;
+  border-left: 5px solid var(--link);
+  font: 400 1.9375rem/1.38 var(--ngx-font-heading, Georgia, serif);
+}
+blockquote::before {
+  content: '”';
+  font:
+    700 1.5em/1 Georgia,
+    serif;
+  color: var(--link);
+  position: absolute;
+  left: 0.4em;
+  top: 0;
+}
+.medium {
+  font: 400 18px/1.55 var(--ngx-font-body, system-ui, sans-serif);
+}
+.display-small {
+  font-size: 1.5rem;
+}
+[contenteditable] {
+  min-height: 1.5em;
+}
+
+:host-context([data-ngx-theme^='rewind']) .display-small {
+  font-size: 1.625rem;
+  line-height: 1.55;
+}

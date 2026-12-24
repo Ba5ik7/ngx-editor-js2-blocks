@@ -1,0 +1,105 @@
+:host {
+  display: block;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font: 400 16px/1.5 var(--ngx-font-body, system-ui, sans-serif);
+  color: var(--ngx-color-text, #152340);
+  --edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-border, #dadddc);
+  --field-edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-outline, #67728a);
+  --radius: var(--ngx-radius, 10px);
+  --surface: var(--ngx-color-surface, #fff);
+  --ink: var(--ngx-color-text, #152340);
+  --link: var(--ngx-color-secondary, #2148bd);
+  --muted: var(--ngx-color-muted, #45546b);
+  --tint: var(--ngx-color-tint, #e4ebfc);
+  --mint: var(--ngx-color-mint, #dcece6);
+  --deep: var(--ngx-color-deep, #142342);
+  --on-tint: var(--ink);
+}
+:host-context([data-ngx-theme='rewind-dark']) {
+  --on-tint: var(--deep);
+}
+* {
+  box-sizing: border-box;
+}
+.card {
+  background: var(--surface);
+  border: var(--edge);
+  border-radius: var(--radius);
+  padding: clamp(14px, 3%, 24px);
+}
+button {
+  cursor: pointer;
+  border: 0;
+  color: var(--link);
+  background: transparent;
+  font: 600 15px/1.35 var(--ngx-font-body, system-ui, sans-serif);
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  border-radius: var(--radius);
+  padding: 6px 12px;
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+button:enabled:hover {
+  background: var(--tint);
+  color: var(--on-tint);
+}
+.primary,
+.secondary {
+  min-width: min(112px, 45%);
+  padding-inline: 20px;
+  border: var(--field-edge);
+}
+.primary {
+  color: var(--ngx-color-on-action, #fff);
+  background: var(--ngx-color-action, #2249ca);
+  border: var(--ngx-action-border, 1px solid transparent);
+  box-shadow: var(--ngx-depth, none);
+}
+.primary:enabled:hover {
+  background: var(--ngx-color-action-hover, #163596);
+  color: var(--ngx-color-on-action, #fff);
+}
+.actions {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+mat-icon {
+  flex: none;
+  font-size: 20px;
+  width: 20px;
+  height: 20px;
+}
+.eyebrow {
+  font: 500 13px/20px var(--ngx-font-mono, monospace);
+  text-transform: uppercase;
+  color: var(--link);
+  margin: 0;
+}
+.unavailable {
+  margin: 0;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  min-height: 68px;
+  padding: 16px 20px;
+  background: var(--ngx-color-surface-low, #eef1f8);
+  color: var(--muted);
+  border: var(--edge);
+  border-radius: var(--radius);
+  font-size: 15px;
+}
+:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 3px;
+}

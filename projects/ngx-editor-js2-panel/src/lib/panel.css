@@ -1,0 +1,39 @@
+:host {
+  display: flex;
+  flex-direction: column;
+}
+strong {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: capitalize;
+  padding: 16px 20px 6px;
+  border: var(--edge);
+  border-bottom: 0;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+p {
+  margin: 0;
+  border: var(--edge);
+  border-top: 0;
+  border-radius: 0 0 var(--radius) var(--radius);
+  padding: 6px 20px 18px;
+  min-height: 48px;
+}
+.info {
+  background: var(--tint);
+  color: var(--on-tint);
+}
+.note {
+  background: var(--ngx-color-surface-low, #eef1f8);
+}
+.tip {
+  background: var(--mint);
+  color: var(--on-tint);
+}
+.warning {
+  background: var(--ngx-color-accent, #ffd3a8);
+  color: var(--deep);
+}

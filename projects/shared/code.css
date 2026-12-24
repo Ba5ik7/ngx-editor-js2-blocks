@@ -1,0 +1,54 @@
+.source {
+  background: var(--ngx-code-background, #262335);
+  color: #fff;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.source header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 14px 4px 22px;
+  min-height: 48px;
+  background: var(--ngx-code-header, #2a2139);
+  font: 500 14px/1.5 var(--ngx-code-font, monospace);
+}
+.source button {
+  color: white;
+  min-height: 36px;
+}
+.source button:focus-visible {
+  outline-color: white;
+}
+:host ::ng-deep .source .cm-editor {
+  background: var(--ngx-code-background, #262335);
+  color: white;
+  min-height: 120px;
+  padding-block: 12px;
+}
+:host ::ng-deep .source .cm-editor.cm-focused {
+  outline: 2px solid #a9c8ff;
+  outline-offset: -2px;
+}
+:host ::ng-deep .source .cm-scroller {
+  overflow: auto;
+  font: 400 16px/1.75 var(--ngx-code-font, monospace);
+}
+:host ::ng-deep .source .cm-gutters {
+  background: transparent;
+  border: 0;
+  color: var(--ngx-code-pink, #ff7edb);
+  padding-inline: 12px;
+}
+:host ::ng-deep .source .cm-lineNumbers {
+  font-size: 13px;
+  line-height: 28px;
+}
+:host ::ng-deep .source .cm-content span {
+  text-shadow: none;
+}
+pre {
+  overflow: auto;
+  padding: 1rem;
+}

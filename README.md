@@ -4,14 +4,22 @@ DEMO: [https://ba5ik7.github.io/ngx-editor-js2-blocks](https://ba5ik7.github.io/
 
 This repository contains custom blocks for [Ngx-EditorJs2](https://github.com/Ba5ik7/ngx-editorjs2). These blocks extend the editor with additional content types that can be used within the editor environment.
 
+## Local Workshop preview
+
+With `ngx-editorjs2` checked out beside this repository and dependencies installed in both, run `npm run preview:workshop`. It builds the editor and seven add-ons, then starts the [demo](http://localhost:4201). Rebuild and restart after changing libraries. The demo uses the sibling editor build when available and falls back to the installed editor package in a standalone checkout.
+
+Switch between Academy and Rewind in light or dark mode. Edit beside the learner view or switch views on narrow screens. Use **Apply** for diagrams and **Save** for images, embeds and quizzes. **Load sample** includes a media example with an empty embed. The learner view requires a host resolver for approved embeds.
+
+**Restore previous** recovers the last document after loading or clearing. **Save JSON** downloads the current blocks as `lesson.json`. Only the theme preference persists across reloads.
+
 ## Available Blocks
 
 - **Blockquotes** – style quoted text with multiple display sizes.
 - **Codemirror** – embed a CodeMirror editor for code snippets.
-- **Image** – insert images with alignment controls and an edit overlay.
+- **Image** – edit a URL and title with a live preview and alignment controls.
 - **MermaidJS** – render [Mermaid](https://mermaid.js.org/) diagrams inside the editor.
 - **MFE Loader** – load micro front‑end modules using Module Federation.
-- **Panel** – Confluence‑style info, note, tip, and warning panels.
+- **Panel** – info, note, tip, and warning panels.
 - **Pop Quiz** – create interactive quiz questions.
 
 All of these packages work alongside [Ngx-Editor-Js2](https://www.npmjs.com/package/@tmdjr/ngx-editor-js2).
@@ -21,7 +29,7 @@ All of these packages work alongside [Ngx-Editor-Js2](https://www.npmjs.com/pack
 Each package exports a standalone `NgxEditorJs2…ClientComponent` next to its editor component.
 Bind the saved block's `dataClean` to `value` and its optional `savedAction` to `savedAction`.
 No editor registration, form group, save callback, or editor services are needed.
-The packages still declare `@tmdjr/ngx-editor-js2` (`^21.0.10`) as a peer dependency because their entry points also export the editor components.
+The packages declare `@tmdjr/ngx-editor-js2` (`^21.1.0`) as a peer dependency because their entry points also export the editor components.
 
 | Package suffix | Client export | Selector suffix |
 | --- | --- | --- |
@@ -74,7 +82,7 @@ readonly orderedBlocks = computed(() =>
 ```
 
 Import `NgComponentOutlet` from `@angular/common` for this template. The demo's
-**Show read-only preview** renders the add-ons from editor snapshots. Quiz answers
+**Read only** pane renders the lesson from editor snapshots. Quiz answers
 are local to each client instance and do not change the saved quiz. CodeMirror
 supports highlighting and selection/copy, without editing.
 
@@ -99,7 +107,7 @@ To use the blocks in your project, clone the repository and install the dependen
 
 ```sh
 # Clone the repo
-git clone https://github.com/your-repo/ngx-editor-js2-blocks.git
+git clone https://github.com/Ba5ik7/ngx-editor-js2-blocks.git
 
 # Navigate to the project directory
 cd ngx-editor-js2-blocks
@@ -113,7 +121,7 @@ npm run build-all-libraries
 # Serve Demo Application
 npm run watch-demo
 
-# Visit localhost:4200
+# Visit localhost:4201
 ```
 
 ## Creating a Custom Block

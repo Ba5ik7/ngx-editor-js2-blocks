@@ -13,29 +13,13 @@ const panelIcons = {
   imports: [MatIcon],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-    <aside [class]="variant()">
-      <mat-icon>{{ icon() }}</mat-icon>
-      <div [innerHTML]="value()"></div>
-    </aside>
+    <strong [class]="variant()"
+      ><mat-icon>{{ icon() }}</mat-icon
+      >{{ variant() }}</strong
+    >
+    <p [class]="variant()" [innerHTML]="value()"></p>
   `,
-  styles: `
-    :host { display: block; }
-    aside {
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-      margin: 1rem 0;
-      padding: 8px 12px;
-      line-height: 1.6;
-      border-left: 5px solid currentColor;
-      border-radius: 4px;
-    }
-    mat-icon { flex-shrink: 0; }
-    .info { background: #e8f0fe; color: #1a73e8; }
-    .note { background: #ece7f6; color: #673ab7; }
-    .tip { background: #e6f4ea; color: #107c41; }
-    .warning { background: #fff4e5; color: #f57c00; }
-  `,
+  styleUrls: ['../../../shared/block.css', './panel.css'],
 })
 export class NgxEditorJs2PanelClientComponent {
   readonly value = input.required<string>();

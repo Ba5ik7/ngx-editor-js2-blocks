@@ -1,116 +1,45 @@
 import { CdkDrag } from '@angular/cdk/drag-drop';
-import { NgClass } from '@angular/common';
 import { Component, input, signal } from '@angular/core';
-import { FormGroup, ReactiveFormsModule } from '@angular/forms';
-import { MatFabButton } from '@angular/material/button';
-import { MatIcon } from '@angular/material/icon';
-import {
-  AutofocusDirective,
-  BlockComponent,
-  BlockOptionAction,
-  ControlAccessorDirective,
-  ToolbarFabDirective,
-} from '@tmdjr/ngx-editor-js2';
-import { ImageConfigComponent } from './image-config/image-config.component';
-
-type Value = { url: string; title: string };
-
+import { FormGroup } from '@angular/forms';
+import { BlockComponent, BlockOptionAction, ToolbarFabDirective } from '@tmdjr/ngx-editor-js2';
+import { ImageConfigComponent, ImageValue } from './image-config/image-config.component';
+import { NgxEditorJs2ImageClientComponent } from './ngx-editor-js2-image-client.component';
 @Component({
   selector: 'ngx-editor-js2-image',
   host: { class: 'cdk-drag-animating no-toolbar-inline' },
   hostDirectives: [CdkDrag],
-  imports: [
-    ReactiveFormsModule,
-    ControlAccessorDirective,
-    AutofocusDirective,
-    ToolbarFabDirective,
-    ImageConfigComponent,
-    MatFabButton,
-    MatIcon,
-    NgClass,
-  ],
+  imports: [ToolbarFabDirective, ImageConfigComponent, NgxEditorJs2ImageClientComponent],
   template: `
-    <ng-container [formGroup]="formGroup()">
-      <span
-        controlAccessor
-        toolbarFab
-        class="image-container-overlay"
-        [actionCallback]="actionCallbackBind"
-        [autofocus]="autofocus()"
-        [blockOptionActions]="blockOptionActions()"
-        [formControlName]="formControlName()"
-        [componentContextPositionIndex]="sortIndex()"
-      ></span>
-      @if (!openOverlay()) {
-      <div class="image-container" [ngClass]="savedAction()">
-        <img
-          class="image-block"
-          [src]="value().url"
-          [title]="value().title"
-          onerror="this.onerror=null;this.src='https://dummyimage.com/600x400/000/fff'"
-        />
-        <button
-          mat-fab
-          class="image-block-button"
-          (click)="openEditUrlOverlay()"
-        >
-          <mat-icon>edit</mat-icon>
-        </button>
-      </div>
-      } @else {
+    <ng-container
+      toolbarFab
+      [actionCallback]="actionCallbackBind"
+      [blockOptionActions]="blockOptionActions()"
+      [formControlName]="formControlName()"
+      [componentContextPositionIndex]="sortIndex()"
+    />
+    @if (editing()) {
       <image-config
         [value]="value()"
-        (imageValue)="updateImage($event)"
-      ></image-config>
+        [alignment]="savedAction()"
+        (alignmentChange)="savedAction.set($event)"
+        (cancel)="cancel()"
+        (imageValue)="save($event)"
+      />
+    } @else {
+      @if (value().url) {
+        <ngx-editor-js2-image-client
+          [value]="formGroup().get(formControlName())?.value"
+          [savedAction]="savedAction()"
+        />
       }
-    </ng-container>
+      <div class="actions">
+        <button class="secondary" type="button" (click)="edit()">
+          {{ value().url ? 'Edit image' : 'Add image' }}
+        </button>
+      </div>
+    }
   `,
-  styles: [
-    `
-      :host {
-        position: relative;
-        display: flex;
-        flex-direction: column;
-        margin: 1.5rem 0;
-        .flex-start {
-          justify-content: flex-start;
-        }
-        .flex-end {
-          justify-content: flex-end;
-        }
-        .center {
-          justify-content: center;
-        }
-        .stretch img {
-          width: 100%;
-        }
-        .image-container-overlay {
-          display: flex;
-          height: 100%;
-          width: 100%;
-          position: absolute;
-        }
-        .image-container-overlay:hover ~ .image-container .image-block-button,
-        .image-block-button:hover {
-          display: block;
-        }
-
-        .image-container {
-          display: flex;
-          .image-block {
-            min-width: 0;
-          }
-        }
-
-        .image-block-button {
-          position: absolute;
-          top: 6px;
-          left: 6px;
-          display: none;
-        }
-      }
-    `,
-  ],
+  styleUrl: '../../../shared/block.css',
 })
 export class NgxEditorJs2ImageComponent implements BlockComponent {
   sortIndex = input<number>(0);
@@ -124,40 +53,37 @@ export class NgxEditorJs2ImageComponent implements BlockComponent {
     { action: 'flex-end', icon: 'format_align_right' },
     { action: 'stretch', icon: 'format_align_justify' },
   ]);
-
-  value = signal<Value>({ url: '', title: '' });
-  savedAction = signal<string>('flex-start');
+  savedAction = signal<string>('center');
   actionCallbackBind = this.actionCallback.bind(this);
-
-  openOverlay = signal<boolean>(true);
+  actionCallback(action: string, updateFormValue = true) {
+    this.savedAction.set(action);
+    if (updateFormValue && !this.editing()) this.formGroup().updateValueAndValidity();
+  }
+  readonly value = signal<ImageValue>({ url: '', title: '' });
+  readonly editing = signal(false);
+  private originalAlignment = 'center';
 
   ngOnInit() {
     try {
-      const possibleSavedValue = this.formGroup().get(this.formControlName());
-
-      this.value.set(
-        JSON.parse(possibleSavedValue?.value ? possibleSavedValue.value : '{}')
-      );
-      this.value()?.url && this.openOverlay.set(false);
-    } catch (error) {
-      console.warn('Error parseing Image setting value', error);
+      const data = JSON.parse(this.formGroup().get(this.formControlName())?.value || '{}');
+      if (typeof data?.url === 'string')
+        this.value.set({ url: data.url, title: typeof data.title === 'string' ? data.title : '' });
+    } catch {
+      /* Invalid images can be repaired in the form. */
     }
+    if (!this.value().url) this.edit();
   }
-
-  actionCallback(action: string, updateFormValue = true) {
-    this.savedAction.update(() => action);
-    updateFormValue && this.formGroup().updateValueAndValidity();
+  edit() {
+    this.originalAlignment = this.savedAction();
+    this.editing.set(true);
   }
-
-  openEditUrlOverlay() {
-    this.openOverlay.set(true);
+  cancel() {
+    this.savedAction.set(this.originalAlignment);
+    this.editing.set(false);
   }
-
-  updateImage(value: Value) {
+  save(value: ImageValue) {
     this.value.set(value);
-    this.formGroup()
-      .get(this.formControlName())
-      ?.setValue(JSON.stringify(value));
-    this.openOverlay.set(false);
+    this.formGroup().get(this.formControlName())?.setValue(JSON.stringify(value));
+    this.editing.set(false);
   }
 }

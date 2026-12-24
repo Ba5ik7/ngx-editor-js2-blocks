@@ -27,9 +27,10 @@ import {
   ],
   template: `
     <ng-container [formGroup]="formGroup()">
-      <mat-icon class="panel-icon" [ngClass]="savedAction()">
-        {{ panelIcons[savedAction()] }}
-      </mat-icon>
+      <strong [class]="savedAction()"
+        ><mat-icon>{{ panelIcons[savedAction()] }}</mat-icon
+        >{{ savedAction() }}</strong
+      >
       <p
         class="panel"
         [ngClass]="savedAction()"
@@ -46,44 +47,7 @@ import {
       ></p>
     </ng-container>
   `,
-  styles: [
-    `
-      :host {
-        display: block;
-        position: relative;
-        p {
-          line-height: 1.6em;
-        }
-        .panel {
-          margin: 1rem 0;
-          padding: 8px 0 8px 40px;
-          border-left: 5px solid currentColor;
-          border-radius: 4px;
-        }
-        .panel-icon {
-          position: absolute;
-          left: 16px;
-          top: 8px;
-        }
-        .info {
-          background: #e8f0fe;
-          color: #1a73e8;
-        }
-        .note {
-          background: #ece7f6;
-          color: #673ab7;
-        }
-        .tip {
-          background: #e6f4ea;
-          color: #107c41;
-        }
-        .warning {
-          background: #fff4e5;
-          color: #f57c00;
-        }
-      }
-    `,
-  ],
+  styleUrls: ['../../../shared/block.css', './panel.css'],
 })
 export class NgxEditorJs2PanelComponent implements BlockComponent {
   sortIndex = input<number>(0);

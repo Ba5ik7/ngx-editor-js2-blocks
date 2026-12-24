@@ -1,3 +1,4 @@
+import { MatIcon } from '@angular/material/icon';
 import { NgComponentOutlet } from '@angular/common';
 import {
   afterRenderEffect,
@@ -17,30 +18,35 @@ export interface MfeClientRemote {
 }
 
 export type MfeClientResolver = (
-  remote: MfeClientRemote,
+  remote: MfeClientRemote
 ) => Type<unknown> | undefined | Promise<Type<unknown> | undefined>;
 
-export const NGX_EDITOR_JS2_MFE_CLIENT_RESOLVER =
-  new InjectionToken<MfeClientResolver>('NGX_EDITOR_JS2_MFE_CLIENT_RESOLVER');
+export const NGX_EDITOR_JS2_MFE_CLIENT_RESOLVER = new InjectionToken<MfeClientResolver>(
+  'NGX_EDITOR_JS2_MFE_CLIENT_RESOLVER'
+);
 
 @Component({
   selector: 'ngx-editor-js2-mfe-loader-client',
-  imports: [NgComponentOutlet],
+  imports: [MatIcon, NgComponentOutlet],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-    @if (value()) {
-      @if (!resolveRemote) {
-        <p role="status">Embedded component not enabled.</p>
-      } @else if (result(); as remote) {
-        @if (remote.component; as component) {
-          <ng-container *ngComponentOutlet="component" />
-        } @else {
-          <p role="status">Embedded component unavailable.</p>
-        }
+    @if (!value() || !resolveRemote) {
+      <p class="unavailable" role="status">
+        <mat-icon>info</mat-icon>Embedded component unavailable.
+      </p>
+    } @else if (result(); as remote) {
+      @if (remote.component; as component) {
+        <ng-container *ngComponentOutlet="component" />
+      } @else {
+        <p class="unavailable" role="status">
+          <mat-icon>info</mat-icon>Embedded component unavailable.
+        </p>
       }
+    } @else {
+      <p role="status">Loading embedded component…</p>
     }
   `,
-  styles: `:host { display: block; margin: 1.5rem 0; }`,
+  styleUrls: ['../../../shared/block.css'],
 })
 export class NgxEditorJs2MfeLoaderClientComponent {
   readonly value = input.required<string>();
@@ -58,7 +64,9 @@ export class NgxEditorJs2MfeLoaderClientComponent {
       const resolve = this.resolveRemote;
       if (!source || !resolve) return;
       let active = true;
-      onCleanup(() => { active = false; });
+      onCleanup(() => {
+        active = false;
+      });
       void this.loadRemote(source, resolve, () => active && this.value() === source);
     });
   }
@@ -78,8 +86,17 @@ export class NgxEditorJs2MfeLoaderClientComponent {
 }
 
 function isMfeClientRemote(remote: unknown): remote is MfeClientRemote {
-  return !!remote && typeof remote === 'object' &&
-    'url' in remote && typeof remote.url === 'string' && !!remote.url &&
-    'remoteName' in remote && typeof remote.remoteName === 'string' && !!remote.remoteName &&
-    'exposedModule' in remote && typeof remote.exposedModule === 'string' && !!remote.exposedModule;
+  return (
+    !!remote &&
+    typeof remote === 'object' &&
+    'url' in remote &&
+    typeof remote.url === 'string' &&
+    !!remote.url &&
+    'remoteName' in remote &&
+    typeof remote.remoteName === 'string' &&
+    !!remote.remoteName &&
+    'exposedModule' in remote &&
+    typeof remote.exposedModule === 'string' &&
+    !!remote.exposedModule
+  );
 }
