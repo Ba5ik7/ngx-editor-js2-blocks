@@ -42,7 +42,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   classRenderer_v3_unified_default: () => (/* binding */ classRenderer_v3_unified_default),
 /* harmony export */   styles_default: () => (/* binding */ styles_default)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _chunk_FMBD7UC4_mjs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./chunk-FMBD7UC4.mjs */ 97787);
 /* harmony import */ var _chunk_55IACEB6_mjs__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./chunk-55IACEB6.mjs */ 5675);
 /* harmony import */ var _chunk_QN33PNHL_mjs__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./chunk-QN33PNHL.mjs */ 8086);
@@ -2910,7 +2910,7 @@ var getClasses = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_
   return diagramObj.db.getClasses();
 }, "getClasses");
 var draw = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, id, _version, diag) {
+  var _ref = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, id, _version, diag) {
     _chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.log.info("REF0:");
     _chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.log.info("Drawing class diagram (v3)", id);
     const {

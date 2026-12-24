@@ -15319,7 +15319,7 @@ function toFastProperties(toBecomeFast) {
 
 /***/ },
 
-/***/ 14791
+/***/ 37172
 /*!********************************************************************************************!*\
   !*** ./node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/chunk-76Q3JFCE.mjs ***!
   \********************************************************************************************/
@@ -16650,10 +16650,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   isTreemap: () => (/* reexport safe */ _chunks_mermaid_parser_core_chunk_FPAJGGOC_mjs__WEBPACK_IMPORTED_MODULE_8__.isTreemap),
 /* harmony export */   parse: () => (/* binding */ parse)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _chunks_mermaid_parser_core_chunk_S6J4BHB3_mjs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./chunks/mermaid-parser.core/chunk-S6J4BHB3.mjs */ 69733);
 /* harmony import */ var _chunks_mermaid_parser_core_chunk_LBM3YZW2_mjs__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./chunks/mermaid-parser.core/chunk-LBM3YZW2.mjs */ 59499);
-/* harmony import */ var _chunks_mermaid_parser_core_chunk_76Q3JFCE_mjs__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./chunks/mermaid-parser.core/chunk-76Q3JFCE.mjs */ 14791);
+/* harmony import */ var _chunks_mermaid_parser_core_chunk_76Q3JFCE_mjs__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./chunks/mermaid-parser.core/chunk-76Q3JFCE.mjs */ 37172);
 /* harmony import */ var _chunks_mermaid_parser_core_chunk_T53DSG4Q_mjs__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./chunks/mermaid-parser.core/chunk-T53DSG4Q.mjs */ 1348);
 /* harmony import */ var _chunks_mermaid_parser_core_chunk_O7ZBX7Z2_mjs__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./chunks/mermaid-parser.core/chunk-O7ZBX7Z2.mjs */ 74658);
 /* harmony import */ var _chunks_mermaid_parser_core_chunk_LHMN2FUI_mjs__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./chunks/mermaid-parser.core/chunk-LHMN2FUI.mjs */ 35284);
@@ -16672,49 +16672,49 @@ __webpack_require__.r(__webpack_exports__);
 // src/parse.ts
 var parsers = {};
 var initializers = {
-  info: /* @__PURE__ */(0,_chunks_mermaid_parser_core_chunk_FPAJGGOC_mjs__WEBPACK_IMPORTED_MODULE_8__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+  info: /* @__PURE__ */(0,_chunks_mermaid_parser_core_chunk_FPAJGGOC_mjs__WEBPACK_IMPORTED_MODULE_8__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
     const {
       createInfoServices: createInfoServices2
     } = yield __webpack_require__.e(/*! import() */ 4020).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid-parser.core/info-NVLQJR56.mjs */ 71639));
     const parser = createInfoServices2().Info.parser.LangiumParser;
     parsers.info = parser;
   }), "info"),
-  packet: /* @__PURE__ */(0,_chunks_mermaid_parser_core_chunk_FPAJGGOC_mjs__WEBPACK_IMPORTED_MODULE_8__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+  packet: /* @__PURE__ */(0,_chunks_mermaid_parser_core_chunk_FPAJGGOC_mjs__WEBPACK_IMPORTED_MODULE_8__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
     const {
       createPacketServices: createPacketServices2
     } = yield __webpack_require__.e(/*! import() */ 1615).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid-parser.core/packet-BFZMPI3H.mjs */ 41615));
     const parser = createPacketServices2().Packet.parser.LangiumParser;
     parsers.packet = parser;
   }), "packet"),
-  pie: /* @__PURE__ */(0,_chunks_mermaid_parser_core_chunk_FPAJGGOC_mjs__WEBPACK_IMPORTED_MODULE_8__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+  pie: /* @__PURE__ */(0,_chunks_mermaid_parser_core_chunk_FPAJGGOC_mjs__WEBPACK_IMPORTED_MODULE_8__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
     const {
       createPieServices: createPieServices2
     } = yield __webpack_require__.e(/*! import() */ 6371).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid-parser.core/pie-7BOR55EZ.mjs */ 76371));
     const parser = createPieServices2().Pie.parser.LangiumParser;
     parsers.pie = parser;
   }), "pie"),
-  architecture: /* @__PURE__ */(0,_chunks_mermaid_parser_core_chunk_FPAJGGOC_mjs__WEBPACK_IMPORTED_MODULE_8__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+  architecture: /* @__PURE__ */(0,_chunks_mermaid_parser_core_chunk_FPAJGGOC_mjs__WEBPACK_IMPORTED_MODULE_8__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
     const {
       createArchitectureServices: createArchitectureServices2
     } = yield __webpack_require__.e(/*! import() */ 3076).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid-parser.core/architecture-U656AL7Q.mjs */ 13076));
     const parser = createArchitectureServices2().Architecture.parser.LangiumParser;
     parsers.architecture = parser;
   }), "architecture"),
-  gitGraph: /* @__PURE__ */(0,_chunks_mermaid_parser_core_chunk_FPAJGGOC_mjs__WEBPACK_IMPORTED_MODULE_8__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+  gitGraph: /* @__PURE__ */(0,_chunks_mermaid_parser_core_chunk_FPAJGGOC_mjs__WEBPACK_IMPORTED_MODULE_8__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
     const {
       createGitGraphServices: createGitGraphServices2
     } = yield __webpack_require__.e(/*! import() */ 9703).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid-parser.core/gitGraph-F6HP7TQM.mjs */ 69703));
     const parser = createGitGraphServices2().GitGraph.parser.LangiumParser;
     parsers.gitGraph = parser;
   }), "gitGraph"),
-  radar: /* @__PURE__ */(0,_chunks_mermaid_parser_core_chunk_FPAJGGOC_mjs__WEBPACK_IMPORTED_MODULE_8__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+  radar: /* @__PURE__ */(0,_chunks_mermaid_parser_core_chunk_FPAJGGOC_mjs__WEBPACK_IMPORTED_MODULE_8__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
     const {
       createRadarServices: createRadarServices2
     } = yield __webpack_require__.e(/*! import() */ 6102).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid-parser.core/radar-NHE76QYJ.mjs */ 16102));
     const parser = createRadarServices2().Radar.parser.LangiumParser;
     parsers.radar = parser;
   }), "radar"),
-  treemap: /* @__PURE__ */(0,_chunks_mermaid_parser_core_chunk_FPAJGGOC_mjs__WEBPACK_IMPORTED_MODULE_8__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+  treemap: /* @__PURE__ */(0,_chunks_mermaid_parser_core_chunk_FPAJGGOC_mjs__WEBPACK_IMPORTED_MODULE_8__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
     const {
       createTreemapServices: createTreemapServices2
     } = yield __webpack_require__.e(/*! import() */ 4995).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid-parser.core/treemap-KMMF4GRG.mjs */ 84995));
@@ -16726,7 +16726,7 @@ function parse(_x, _x2) {
   return _parse.apply(this, arguments);
 }
 function _parse() {
-  _parse = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (diagramType, text) {
+  _parse = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (diagramType, text) {
     const initializer = initializers[diagramType];
     if (!initializer) {
       throw new Error(`Unknown diagram type: ${diagramType}`);
@@ -24980,7 +24980,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ });
 /* harmony import */ var _MapCache_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./_MapCache.js */ 1330);
 /* harmony import */ var _setCacheAdd_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./_setCacheAdd.js */ 13);
-/* harmony import */ var _setCacheHas_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./_setCacheHas.js */ 21505);
+/* harmony import */ var _setCacheHas_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./_setCacheHas.js */ 43886);
 
 
 
@@ -30626,7 +30626,7 @@ function setCacheAdd(value) {
 
 /***/ },
 
-/***/ 21505
+/***/ 43886
 /*!************************************************************************!*\
   !*** ./node_modules/chevrotain/node_modules/lodash-es/_setCacheHas.js ***!
   \************************************************************************/
@@ -36150,7 +36150,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   DefaultAsyncParser: () => (/* binding */ DefaultAsyncParser),
 /* harmony export */   ParserWorker: () => (/* binding */ ParserWorker)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _utils_promise_utils_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../utils/promise-utils.js */ 91704);
 /* harmony import */ var _utils_event_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../utils/event.js */ 52240);
 
@@ -36208,7 +36208,7 @@ class AbstractThreadedAsyncParser {
   }
   parse(text, cancelToken) {
     var _this = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       const worker = yield _this.acquireParserWorker(cancelToken);
       const deferred = new _utils_promise_utils_js__WEBPACK_IMPORTED_MODULE_1__.Deferred();
       let timeout;
@@ -36241,7 +36241,7 @@ class AbstractThreadedAsyncParser {
   }
   acquireParserWorker(cancelToken) {
     var _this2 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       _this2.initializeWorkers();
       for (const worker of _this2.workerPool) {
         if (worker.ready) {
@@ -37887,7 +37887,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   DefaultLinker: () => (/* binding */ DefaultLinker)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../utils/cancellation.js */ 73302);
 /* harmony import */ var _syntax_tree_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../syntax-tree.js */ 17449);
 /* harmony import */ var _utils_ast_utils_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../utils/ast-utils.js */ 60265);
@@ -37914,7 +37914,7 @@ class DefaultLinker {
   }
   link(_x) {
     var _this = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (document, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (document, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
       for (const node of (0,_utils_ast_utils_js__WEBPACK_IMPORTED_MODULE_3__.streamAst)(document.parseResult.value)) {
         yield (0,_utils_promise_utils_js__WEBPACK_IMPORTED_MODULE_4__.interruptAndCheck)(cancelToken);
         (0,_utils_ast_utils_js__WEBPACK_IMPORTED_MODULE_3__.streamReferences)(node).forEach(ref => _this.doLink(ref, document));
@@ -38223,7 +38223,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   DefaultScopeComputation: () => (/* binding */ DefaultScopeComputation)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../utils/cancellation.js */ 73302);
 /* harmony import */ var _utils_ast_utils_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../utils/ast-utils.js */ 60265);
 /* harmony import */ var _utils_collections_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../utils/collections.js */ 64732);
@@ -38256,7 +38256,7 @@ class DefaultScopeComputation {
   }
   computeExports(_x) {
     var _this = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (document, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (document, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
       return _this.computeExportsForNode(document.parseResult.value, document, undefined, cancelToken);
     }).apply(this, arguments);
   }
@@ -38274,7 +38274,7 @@ class DefaultScopeComputation {
    */
   computeExportsForNode(_x2, _x3) {
     var _this2 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parentNode, document, children = _utils_ast_utils_js__WEBPACK_IMPORTED_MODULE_2__.streamContents, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parentNode, document, children = _utils_ast_utils_js__WEBPACK_IMPORTED_MODULE_2__.streamContents, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
       const exports = [];
       _this2.exportNode(parentNode, exports, document);
       for (const node of children(parentNode)) {
@@ -38296,7 +38296,7 @@ class DefaultScopeComputation {
   }
   computeLocalScopes(_x4) {
     var _this3 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (document, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (document, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
       const rootNode = document.parseResult.value;
       const scopes = new _utils_collections_js__WEBPACK_IMPORTED_MODULE_3__.MultiMap();
       // Here we navigate the full AST - local scopes shall be available in the whole document
@@ -40240,7 +40240,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   Disposable: () => (/* binding */ Disposable)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 
 /******************************************************************************
  * Copyright 2021 TypeFox GmbH
@@ -40252,7 +40252,7 @@ var Disposable;
   function create(callback) {
     return {
       dispose: function () {
-        var _ref = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+        var _ref = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
           return yield callback();
         });
         return function dispose() {
@@ -40949,7 +40949,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   setInterruptionPeriod: () => (/* binding */ setInterruptionPeriod),
 /* harmony export */   startCancelableOperation: () => (/* binding */ startCancelableOperation)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../utils/cancellation.js */ 73302);
 
 /******************************************************************************
@@ -41021,7 +41021,7 @@ function interruptAndCheck(_x) {
  * An object that exposes a promise and functions to resolve and reject it.
  */
 function _interruptAndCheck() {
-  _interruptAndCheck = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (token) {
+  _interruptAndCheck = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (token) {
     if (token === _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
       // Early exit in case cancellation was disabled by the caller
       return;
@@ -41997,7 +41997,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   toDiagnosticData: () => (/* binding */ toDiagnosticData),
 /* harmony export */   toDiagnosticSeverity: () => (/* binding */ toDiagnosticSeverity)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../utils/cancellation.js */ 73302);
 /* harmony import */ var _utils_grammar_utils_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../utils/grammar-utils.js */ 83528);
 /* harmony import */ var _utils_ast_utils_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../utils/ast-utils.js */ 60265);
@@ -42023,7 +42023,7 @@ class DefaultDocumentValidator {
   }
   validateDocument(_x) {
     var _this = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (document, options = {}, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (document, options = {}, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
       const parseResult = document.parseResult;
       const diagnostics = [];
       yield (0,_utils_promise_utils_js__WEBPACK_IMPORTED_MODULE_5__.interruptAndCheck)(cancelToken);
@@ -42156,7 +42156,7 @@ class DefaultDocumentValidator {
   }
   validateAst(_x2, _x3) {
     var _this2 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (rootNode, options, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (rootNode, options, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
       const validationItems = [];
       const acceptor = (severity, message, info) => {
         validationItems.push(_this2.toDiagnostic(severity, message, info));
@@ -42169,7 +42169,7 @@ class DefaultDocumentValidator {
   }
   validateAstBefore(_x4, _x5, _x6) {
     var _this3 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (rootNode, options, acceptor, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (rootNode, options, acceptor, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
       var _a;
       const checksBefore = _this3.validationRegistry.checksBefore;
       for (const checkBefore of checksBefore) {
@@ -42180,9 +42180,9 @@ class DefaultDocumentValidator {
   }
   validateAstNodes(_x7, _x8, _x9) {
     var _this4 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (rootNode, options, acceptor, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (rootNode, options, acceptor, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
       yield Promise.all((0,_utils_ast_utils_js__WEBPACK_IMPORTED_MODULE_3__.streamAst)(rootNode).map(/*#__PURE__*/function () {
-        var _ref = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (node) {
+        var _ref = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (node) {
           yield (0,_utils_promise_utils_js__WEBPACK_IMPORTED_MODULE_5__.interruptAndCheck)(cancelToken);
           const checks = _this4.validationRegistry.getChecks(node.$type, options.categories);
           for (const check of checks) {
@@ -42197,7 +42197,7 @@ class DefaultDocumentValidator {
   }
   validateAstAfter(_x1, _x10, _x11) {
     var _this5 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (rootNode, options, acceptor, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (rootNode, options, acceptor, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
       var _a;
       const checksAfter = _this5.validationRegistry.checksAfter;
       for (const checkAfter of checksAfter) {
@@ -42306,7 +42306,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   ValidationRegistry: () => (/* binding */ ValidationRegistry),
 /* harmony export */   diagnosticData: () => (/* binding */ diagnosticData)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _index_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../index.js */ 88586);
 /* harmony import */ var _utils_collections_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../utils/collections.js */ 64732);
 /* harmony import */ var _utils_promise_utils_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../utils/promise-utils.js */ 91704);
@@ -42379,7 +42379,7 @@ class ValidationRegistry {
   wrapValidationException(check, thisObj) {
     var _this = this;
     return /*#__PURE__*/function () {
-      var _ref = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (node, accept, cancelToken) {
+      var _ref = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (node, accept, cancelToken) {
         yield _this.handleException(() => check.call(thisObj, node, accept, cancelToken), 'An error occurred during validation', accept, node);
       });
       return function (_x, _x2, _x3) {
@@ -42388,7 +42388,7 @@ class ValidationRegistry {
     }();
   }
   handleException(functionality, messageContext, accept, node) {
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       try {
         yield functionality();
       } catch (err) {
@@ -42463,7 +42463,7 @@ class ValidationRegistry {
   wrapPreparationException(check, messageContext, thisObj) {
     var _this2 = this;
     return /*#__PURE__*/function () {
-      var _ref2 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (rootNode, accept, categories, cancelToken) {
+      var _ref2 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (rootNode, accept, categories, cancelToken) {
         yield _this2.handleException(() => check.call(thisObj, rootNode, accept, categories, cancelToken), messageContext, accept, rootNode);
       });
       return function (_x4, _x5, _x6, _x7) {
@@ -42492,7 +42492,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   DefaultAstNodeDescriptionProvider: () => (/* binding */ DefaultAstNodeDescriptionProvider),
 /* harmony export */   DefaultReferenceDescriptionProvider: () => (/* binding */ DefaultReferenceDescriptionProvider)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../utils/cancellation.js */ 73302);
 /* harmony import */ var _syntax_tree_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../syntax-tree.js */ 17449);
 /* harmony import */ var _utils_ast_utils_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../utils/ast-utils.js */ 60265);
@@ -42547,7 +42547,7 @@ class DefaultReferenceDescriptionProvider {
   }
   createDescriptions(_x) {
     var _this = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (document, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (document, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
       const descr = [];
       const rootNode = document.parseResult.value;
       for (const astNode of (0,_utils_ast_utils_js__WEBPACK_IMPORTED_MODULE_3__.streamAst)(rootNode)) {
@@ -42654,7 +42654,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   DefaultConfigurationProvider: () => (/* binding */ DefaultConfigurationProvider)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _utils_event_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../utils/event.js */ 52240);
 /* harmony import */ var _utils_promise_utils_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../utils/promise-utils.js */ 91704);
 
@@ -42685,7 +42685,7 @@ class DefaultConfigurationProvider {
   }
   initialized(params) {
     var _this = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       if (_this.workspaceConfig) {
         if (params.register) {
           // params.register(...) is a function to be provided by the calling language server for the sake of
@@ -42743,7 +42743,7 @@ class DefaultConfigurationProvider {
   */
   getConfiguration(language, configuration) {
     var _this2 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       yield _this2.ready;
       const sectionName = _this2.toSectionName(language);
       if (_this2.settings[sectionName]) {
@@ -42771,7 +42771,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   DefaultDocumentBuilder: () => (/* binding */ DefaultDocumentBuilder)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../utils/cancellation.js */ 73302);
 /* harmony import */ var _utils_disposable_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../utils/disposable.js */ 64223);
 /* harmony import */ var _utils_collections_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../utils/collections.js */ 64732);
@@ -42814,7 +42814,7 @@ class DefaultDocumentBuilder {
   }
   build(_x) {
     var _this = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (documents, options = {}, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (documents, options = {}, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
       var _a, _b;
       for (const document of documents) {
         const key = document.uri.toString();
@@ -42858,7 +42858,7 @@ class DefaultDocumentBuilder {
   }
   update(_x2, _x3) {
     var _this2 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (changed, deleted, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (changed, deleted, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
       _this2.currentState = _documents_js__WEBPACK_IMPORTED_MODULE_7__.DocumentState.Changed;
       // Remove all metadata of documents that are reported as deleted
       for (const deletedUri of deleted) {
@@ -42906,7 +42906,7 @@ class DefaultDocumentBuilder {
   }
   emitUpdate(changed, deleted) {
     var _this3 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       yield Promise.all(_this3.updateListeners.map(listener => listener(changed, deleted)));
     })();
   }
@@ -42968,7 +42968,7 @@ class DefaultDocumentBuilder {
    */
   buildDocuments(documents, options, cancelToken) {
     var _this4 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       _this4.prepareBuild(documents, options);
       // 0. Parse content
       yield _this4.runCancelable(documents, _documents_js__WEBPACK_IMPORTED_MODULE_7__.DocumentState.Parsed, cancelToken, doc => _this4.langiumDocumentFactory.update(doc, cancelToken));
@@ -42976,7 +42976,7 @@ class DefaultDocumentBuilder {
       yield _this4.runCancelable(documents, _documents_js__WEBPACK_IMPORTED_MODULE_7__.DocumentState.IndexedContent, cancelToken, doc => _this4.indexManager.updateContent(doc, cancelToken));
       // 2. Compute scopes
       yield _this4.runCancelable(documents, _documents_js__WEBPACK_IMPORTED_MODULE_7__.DocumentState.ComputedScopes, cancelToken, /*#__PURE__*/function () {
-        var _ref = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (doc) {
+        var _ref = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (doc) {
           const scopeComputation = _this4.serviceRegistry.getServices(doc.uri).references.ScopeComputation;
           doc.precomputedScopes = yield scopeComputation.computeLocalScopes(doc, cancelToken);
         });
@@ -43037,7 +43037,7 @@ class DefaultDocumentBuilder {
    */
   runCancelable(documents, targetState, cancelToken, callback) {
     var _this5 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       const filtered = documents.filter(doc => doc.state < targetState);
       for (const document of filtered) {
         yield (0,_utils_promise_utils_js__WEBPACK_IMPORTED_MODULE_4__.interruptAndCheck)(cancelToken);
@@ -43104,7 +43104,7 @@ class DefaultDocumentBuilder {
   }
   notifyDocumentPhase(document, state, cancelToken) {
     var _this6 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       const listeners = _this6.documentPhaseListeners.get(state);
       const listenersCopy = listeners.slice();
       for (const listener of listenersCopy) {
@@ -43122,7 +43122,7 @@ class DefaultDocumentBuilder {
   }
   notifyBuildPhase(documents, state, cancelToken) {
     var _this7 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       if (documents.length === 0) {
         // Don't notify when no document has been processed
         return;
@@ -43149,7 +43149,7 @@ class DefaultDocumentBuilder {
    */
   validate(document, cancelToken) {
     var _this8 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       var _a, _b;
       const validator = _this8.serviceRegistry.getServices(document.uri).validation.DocumentValidator;
       const validationSetting = _this8.getBuildOptions(document).validation;
@@ -43194,7 +43194,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   DocumentState: () => (/* binding */ DocumentState),
 /* harmony export */   TextDocument: () => (/* reexport safe */ vscode_languageserver_textdocument__WEBPACK_IMPORTED_MODULE_1__.TextDocument)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var vscode_languageserver_textdocument__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./documents.js */ 99166);
 /* harmony import */ var _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../utils/cancellation.js */ 73302);
 /* harmony import */ var _utils_stream_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../utils/stream.js */ 14193);
@@ -43272,7 +43272,7 @@ class DefaultLangiumDocumentFactory {
   }
   fromUri(_x) {
     var _this = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (uri, cancellationToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_2__.CancellationToken.None) {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (uri, cancellationToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_2__.CancellationToken.None) {
       const content = yield _this.fileSystemProvider.readFile(uri);
       return _this.createAsync(uri, content, cancellationToken);
     }).apply(this, arguments);
@@ -43315,7 +43315,7 @@ class DefaultLangiumDocumentFactory {
   }
   createAsync(uri, content, cancelToken) {
     var _this2 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       if (typeof content === 'string') {
         const parseResult = yield _this2.parseAsync(uri, content, cancelToken);
         return _this2.createLangiumDocument(parseResult, uri, undefined, content);
@@ -43363,7 +43363,7 @@ class DefaultLangiumDocumentFactory {
   }
   update(document, cancellationToken) {
     var _this3 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       var _a, _b;
       // The CST full text property contains the original text that was used to create the AST.
       const oldText = (_a = document.parseResult.value.$cstNode) === null || _a === void 0 ? void 0 : _a.root.fullText;
@@ -43427,7 +43427,7 @@ class DefaultLangiumDocuments {
   }
   getOrCreateDocument(uri, cancellationToken) {
     var _this4 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       let document = _this4.getDocument(uri);
       if (document) {
         return document;
@@ -43488,7 +43488,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   EmptyFileSystem: () => (/* binding */ EmptyFileSystem),
 /* harmony export */   EmptyFileSystemProvider: () => (/* binding */ EmptyFileSystemProvider)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 
 /******************************************************************************
  * Copyright 2022 TypeFox GmbH
@@ -43500,7 +43500,7 @@ class EmptyFileSystemProvider {
     throw new Error('No file system is available.');
   }
   readDirectory() {
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       return [];
     })();
   }
@@ -43521,7 +43521,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   DefaultIndexManager: () => (/* binding */ DefaultIndexManager)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _utils_ast_utils_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../utils/ast-utils.js */ 60265);
 /* harmony import */ var _utils_caching_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../utils/caching.js */ 58900);
 /* harmony import */ var _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../utils/cancellation.js */ 73302);
@@ -43599,7 +43599,7 @@ class DefaultIndexManager {
   }
   updateContent(_x) {
     var _this = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (document, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_3__.CancellationToken.None) {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (document, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_3__.CancellationToken.None) {
       const services = _this.serviceRegistry.getServices(document.uri);
       const exports = yield services.references.ScopeComputation.computeExports(document, cancelToken);
       const uri = document.uri.toString();
@@ -43609,7 +43609,7 @@ class DefaultIndexManager {
   }
   updateReferences(_x2) {
     var _this2 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (document, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_3__.CancellationToken.None) {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (document, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_3__.CancellationToken.None) {
       const services = _this2.serviceRegistry.getServices(document.uri);
       const indexData = yield services.workspace.ReferenceDescriptionProvider.createDescriptions(document, cancelToken);
       _this2.referenceIndex.set(document.uri.toString(), indexData);
@@ -43636,7 +43636,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   DefaultWorkspaceLock: () => (/* binding */ DefaultWorkspaceLock)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../utils/cancellation.js */ 73302);
 /* harmony import */ var _utils_promise_utils_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../utils/promise-utils.js */ 91704);
 
@@ -43676,7 +43676,7 @@ class DefaultWorkspaceLock {
   }
   performNextOperation() {
     var _this = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       if (!_this.done) {
         return;
       }
@@ -43692,7 +43692,7 @@ class DefaultWorkspaceLock {
       }
       _this.done = false;
       yield Promise.all(entries.map(/*#__PURE__*/function () {
-        var _ref = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* ({
+        var _ref = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* ({
           action,
           deferred,
           cancellationToken
@@ -43735,7 +43735,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   DefaultWorkspaceManager: () => (/* binding */ DefaultWorkspaceManager)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../utils/cancellation.js */ 73302);
 /* harmony import */ var _utils_promise_utils_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../utils/promise-utils.js */ 91704);
 /* harmony import */ var _utils_uri_utils_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../utils/uri-utils.js */ 35343);
@@ -43779,7 +43779,7 @@ class DefaultWorkspaceManager {
   }
   initializeWorkspace(_x) {
     var _this = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (folders, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (folders, cancelToken = _utils_cancellation_js__WEBPACK_IMPORTED_MODULE_1__.CancellationToken.None) {
       const documents = yield _this.performStartup(folders);
       // Only after creating all documents do we check whether we need to cancel the initialization
       // The document builder will later pick up on all unprocessed documents
@@ -43793,7 +43793,7 @@ class DefaultWorkspaceManager {
    */
   performStartup(folders) {
     var _this2 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       const fileExtensions = _this2.serviceRegistry.all.flatMap(e => e.LanguageMetaData.fileExtensions);
       const documents = [];
       const collector = document => {
@@ -43807,7 +43807,7 @@ class DefaultWorkspaceManager {
       // The mutex prevents anything from performing a workspace build until we check the cancellation token
       yield _this2.loadAdditionalDocuments(folders, collector);
       yield Promise.all(folders.map(wf => [wf, _this2.getRootFolder(wf)]).map(/*#__PURE__*/function () {
-        var _ref = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (entry) {
+        var _ref = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (entry) {
           return _this2.traverseFolder(...entry, fileExtensions, collector);
         });
         return function (_x2) {
@@ -43840,10 +43840,10 @@ class DefaultWorkspaceManager {
    */
   traverseFolder(workspaceFolder, folderPath, fileExtensions, collector) {
     var _this3 = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       const content = yield _this3.fileSystemProvider.readDirectory(folderPath);
       yield Promise.all(content.map(/*#__PURE__*/function () {
-        var _ref2 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (entry) {
+        var _ref2 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (entry) {
           if (_this3.includeEntry(workspaceFolder, entry, fileExtensions)) {
             if (entry.isDirectory) {
               yield _this3.traverseFolder(workspaceFolder, entry.uri, fileExtensions, collector);
@@ -46985,7 +46985,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   diagram: () => (/* binding */ diagram)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _chunk_XAJISQIX_mjs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./chunk-XAJISQIX.mjs */ 72774);
 /* harmony import */ var _chunk_EXTU4WIE_mjs__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./chunk-EXTU4WIE.mjs */ 69664);
 /* harmony import */ var _chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./chunk-ABZYJK2D.mjs */ 79006);
@@ -47001,7 +47001,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var parser = {
   parse: /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_4__.__name)(/*#__PURE__*/function () {
-    var _ref = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (input) {
+    var _ref = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (input) {
       const ast = yield (0,_mermaid_js_parser__WEBPACK_IMPORTED_MODULE_5__.parse)("info", input);
       _chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_4__.log.debug(ast);
     });

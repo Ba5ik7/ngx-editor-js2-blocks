@@ -12,16 +12,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   NgxEditorJs2ImageComponent: () => (/* binding */ NgxEditorJs2ImageComponent)
 /* harmony export */ });
 /* harmony import */ var _angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @angular/cdk/drag-drop */ 8778);
-/* harmony import */ var _angular_common__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @angular/common */ 11674);
-/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @angular/core */ 51356);
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @angular/core */ 51356);
+/* harmony import */ var _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @tmdjr/ngx-editor-js2 */ 97023);
 /* harmony import */ var _angular_forms__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @angular/forms */ 14332);
-/* harmony import */ var _angular_material_button__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @angular/material/button */ 31944);
-/* harmony import */ var _angular_material_icon__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @angular/material/icon */ 81836);
-/* harmony import */ var _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @tmdjr/ngx-editor-js2 */ 40623);
-/* harmony import */ var _angular_core_rxjs_interop__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @angular/core/rxjs-interop */ 51404);
-/* harmony import */ var _angular_material_form_field__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @angular/material/form-field */ 66080);
-/* harmony import */ var _angular_material_input__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @angular/material/input */ 91638);
-/* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! rxjs */ 44866);
+/* harmony import */ var _angular_material_icon__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @angular/material/icon */ 81836);
 
 
 
@@ -30,251 +24,262 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-
-
-
-
-
-
-
-function ImageConfigComponent_Conditional_1_Conditional_7_Template(rf, ctx) {
+const _forTrack0 = ($index, $item) => $item[0];
+function ImageConfigComponent_For_10_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "mat-error");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+    const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementStart"](0, "button", 13);
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵlistener"]("click", function ImageConfigComponent_For_10_Template_button_click_0_listener() {
+      const alignmentOption_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵrestoreView"](_r1).$implicit;
+      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵresetView"](ctx_r2.alignment.set(alignmentOption_r2[0]));
+    });
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
-    const vm_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](vm_r2.configFormErrorMessages["title"]);
+    const alignmentOption_r2 = ctx.$implicit;
+    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵattribute"]("aria-pressed", ctx_r2.alignment() === alignmentOption_r2[0]);
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵtextInterpolate1"](" ", alignmentOption_r2[1], " ");
   }
 }
-function ImageConfigComponent_Conditional_1_Conditional_12_Template(rf, ctx) {
+function ImageConfigComponent_Conditional_17_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "mat-error");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-  }
-  if (rf & 2) {
-    const vm_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](vm_r2.configFormErrorMessages["url"]);
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementStart"](0, "mat-icon");
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵtext"](1, "image");
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementEnd"]();
   }
 }
-function ImageConfigComponent_Conditional_1_Template(rf, ctx) {
+function ImageConfigComponent_Conditional_18_Template(rf, ctx) {
   if (rf & 1) {
-    const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "form", 1)(1, "h2", 2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](2, "Image Configurations");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](3, "mat-form-field")(4, "mat-label");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](5, "Title");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](6, "input", 3);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditionalCreate"](7, ImageConfigComponent_Conditional_1_Conditional_7_Template, 2, 1, "mat-error");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](8, "mat-form-field")(9, "mat-label");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](10, "URL");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](11, "input", 4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditionalCreate"](12, ImageConfigComponent_Conditional_1_Conditional_12_Template, 2, 1, "mat-error");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](13, "div", 5)(14, "button", 6);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("click", function ImageConfigComponent_Conditional_1_Template_button_click_14_listener() {
-      const vm_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r1);
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r2.updateImage(vm_r2.imageConfigForm));
-    });
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](15, " Update ");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](16, "button", 7);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("click", function ImageConfigComponent_Conditional_1_Template_button_click_16_listener() {
-      _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r1);
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r2.closeConfig());
-    });
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](17, " Cancel ");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()()();
-  }
-  if (rf & 2) {
-    let tmp_3_0;
-    let tmp_4_0;
-    const vm_r2 = ctx;
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("formGroup", vm_r2.imageConfigForm);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](7);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditional"](((tmp_3_0 = vm_r2.imageConfigForm.get("title")) == null ? null : tmp_3_0.errors) ? 7 : -1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](5);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditional"](((tmp_4_0 = vm_r2.imageConfigForm.get("url")) == null ? null : tmp_4_0.errors) ? 12 : -1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("disabled", vm_r2.imageConfigForm.invalid);
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementStart"](0, "span", 11);
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵtext"](1, "Image unavailable.");
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementEnd"]();
   }
 }
-function NgxEditorJs2ImageComponent_Conditional_2_Template(rf, ctx) {
+function ImageConfigComponent_Conditional_19_Template(rf, ctx) {
   if (rf & 1) {
-    const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](1, "img", 4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](2, "button", 5);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("click", function NgxEditorJs2ImageComponent_Conditional_2_Template_button_click_2_listener() {
-      _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r1);
-      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r1.openEditUrlOverlay());
+    const _r4 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementStart"](0, "img", 14);
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵlistener"]("error", function ImageConfigComponent_Conditional_19_Template_img_error_0_listener() {
+      _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵrestoreView"](_r4);
+      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵresetView"](ctx_r2.failed.set(true));
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](3, "mat-icon");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](4, "edit");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", ctx_r1.savedAction());
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("src", ctx_r1.value().url, _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵsanitizeUrl"])("title", ctx_r1.value().title);
-  }
-}
-function NgxEditorJs2ImageComponent_Conditional_3_Template(rf, ctx) {
-  if (rf & 1) {
-    const _r3 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "image-config", 6);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("imageValue", function NgxEditorJs2ImageComponent_Conditional_3_Template_image_config_imageValue_0_listener($event) {
-      _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r3);
-      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r1.updateImage($event));
-    });
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
-  }
-  if (rf & 2) {
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("value", ctx_r1.value());
+    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵproperty"]("src", ctx_r2.form.controls.url.value.trim(), _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵsanitizeUrl"])("alt", ctx_r2.form.controls.title.value);
   }
 }
 function NgxEditorJs2ImageClientComponent_Conditional_0_Conditional_0_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdomElementStart"](0, "p", 0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdomElementEnd"]();
-  }
-  if (rf & 2) {
-    const image_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate1"]("Image unavailable: ", image_r1.title);
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementStart"](0, "p", 0)(1, "mat-icon");
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵtext"](2, "info");
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵtext"](3, "Image unavailable.");
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementEnd"]();
   }
 }
 function NgxEditorJs2ImageClientComponent_Conditional_0_Conditional_1_Template(rf, ctx) {
   if (rf & 1) {
-    const _r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdomElementStart"](0, "div")(1, "img", 2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdomListener"]("error", function NgxEditorJs2ImageClientComponent_Conditional_0_Conditional_1_Template_img_error_1_listener() {
-      _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r2);
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](2);
-      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r2.failed.set(true));
+    const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementStart"](0, "div", 2)(1, "img", 3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵlistener"]("error", function NgxEditorJs2ImageClientComponent_Conditional_0_Conditional_1_Template_img_error_1_listener() {
+      _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵrestoreView"](_r1);
+      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵnextContext"](2);
+      return _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵresetView"](ctx_r1.failed.set(true));
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdomElementEnd"]()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementEnd"]()();
   }
   if (rf & 2) {
-    const image_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassMap"](ctx_r2.savedAction() || "flex-start");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdomProperty"]("src", image_r1.url, _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵsanitizeUrl"])("alt", image_r1.title)("title", image_r1.title);
+    const image_r3 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵnextContext"]();
+    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵclassMap"](ctx_r1.savedAction() || "flex-start");
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵproperty"]("src", image_r3.url, _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵsanitizeUrl"])("alt", image_r3.title)("title", image_r3.title);
   }
 }
 function NgxEditorJs2ImageClientComponent_Conditional_0_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditionalCreate"](0, NgxEditorJs2ImageClientComponent_Conditional_0_Conditional_0_Template, 2, 1, "p", 0)(1, NgxEditorJs2ImageClientComponent_Conditional_0_Conditional_1_Template, 2, 5, "div", 1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵconditionalCreate"](0, NgxEditorJs2ImageClientComponent_Conditional_0_Conditional_0_Template, 4, 0, "p", 0)(1, NgxEditorJs2ImageClientComponent_Conditional_0_Conditional_1_Template, 2, 5, "div", 1);
   }
   if (rf & 2) {
-    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditional"](ctx_r2.failed() ? 0 : 1);
+    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵconditional"](ctx_r1.failed() ? 0 : 1);
   }
 }
 function NgxEditorJs2ImageClientComponent_Conditional_1_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdomElementStart"](0, "p", 0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1, "Image unavailable.");
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdomElementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementStart"](0, "p", 0)(1, "mat-icon");
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵtext"](2, "info");
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵtext"](3, "Image unavailable.");
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementEnd"]();
+  }
+}
+const _c0 = "[_nghost-%COMP%]{display:block;min-width:0;overflow-wrap:anywhere;font:400 16px/1.5 var(--ngx-font-body, system-ui, sans-serif);color:var(--ngx-color-text, #152340);--edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-border, #dadddc);--field-edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-outline, #67728a);--radius: var(--ngx-radius, 10px);--surface: var(--ngx-color-surface, #fff);--ink: var(--ngx-color-text, #152340);--link: var(--ngx-color-secondary, #2148bd);--muted: var(--ngx-color-muted, #45546b);--tint: var(--ngx-color-tint, #e4ebfc);--mint: var(--ngx-color-mint, #dcece6);--deep: var(--ngx-color-deep, #142342);--on-tint: var(--ink)}[data-ngx-theme=\"rewind-dark\"][_nghost-%COMP%], [data-ngx-theme=\"rewind-dark\"]   [_nghost-%COMP%]{--on-tint: var(--deep)}*[_ngcontent-%COMP%]{box-sizing:border-box}.card[_ngcontent-%COMP%]{background:var(--surface);border:var(--edge);border-radius:var(--radius);padding:clamp(14px,3%,24px)}button[_ngcontent-%COMP%]{cursor:pointer;border:0;color:var(--link);background:transparent;font:600 15px/1.35 var(--ngx-font-body, system-ui, sans-serif);display:inline-flex;gap:8px;align-items:center;justify-content:center;min-height:40px;border-radius:var(--radius);padding:6px 12px}button[_ngcontent-%COMP%]:disabled{opacity:.55;cursor:default}button[_ngcontent-%COMP%]:enabled:hover{background:var(--tint);color:var(--on-tint)}.primary[_ngcontent-%COMP%], .secondary[_ngcontent-%COMP%]{min-width:min(112px,45%);padding-inline:20px;border:var(--field-edge)}.primary[_ngcontent-%COMP%]{color:var(--ngx-color-on-action, #fff);background:var(--ngx-color-action, #2249ca);border:var(--ngx-action-border, 1px solid transparent);box-shadow:var(--ngx-depth, none)}.primary[_ngcontent-%COMP%]:enabled:hover{background:var(--ngx-color-action-hover, #163596);color:var(--ngx-color-on-action, #fff)}.actions[_ngcontent-%COMP%]{display:flex;gap:14px;align-items:center;justify-content:flex-end;flex-wrap:wrap;margin-top:20px}mat-icon[_ngcontent-%COMP%]{flex:none;font-size:20px;width:20px;height:20px}.eyebrow[_ngcontent-%COMP%]{font:500 13px/20px var(--ngx-font-mono, monospace);text-transform:uppercase;color:var(--link);margin:0}.unavailable[_ngcontent-%COMP%]{margin:0;display:flex;gap:14px;align-items:center;min-height:68px;padding:16px 20px;background:var(--ngx-color-surface-low, #eef1f8);color:var(--muted);border:var(--edge);border-radius:var(--radius);font-size:15px}[_ngcontent-%COMP%]:focus-visible{outline:2px solid var(--link);outline-offset:3px}";
+function NgxEditorJs2ImageComponent_Conditional_1_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementStart"](0, "image-config", 2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵlistener"]("alignmentChange", function NgxEditorJs2ImageComponent_Conditional_1_Template_image_config_alignmentChange_0_listener($event) {
+      _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵrestoreView"](_r1);
+      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵresetView"](ctx_r1.savedAction.set($event));
+    })("cancel", function NgxEditorJs2ImageComponent_Conditional_1_Template_image_config_cancel_0_listener() {
+      _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵrestoreView"](_r1);
+      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵresetView"](ctx_r1.cancel());
+    })("imageValue", function NgxEditorJs2ImageComponent_Conditional_1_Template_image_config_imageValue_0_listener($event) {
+      _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵrestoreView"](_r1);
+      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵresetView"](ctx_r1.save($event));
+    });
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵproperty"]("value", ctx_r1.value())("alignment", ctx_r1.savedAction());
+  }
+}
+function NgxEditorJs2ImageComponent_Conditional_2_Conditional_0_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelement"](0, "ngx-editor-js2-image-client", 3);
+  }
+  if (rf & 2) {
+    let tmp_2_0;
+    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵnextContext"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵproperty"]("value", (tmp_2_0 = ctx_r1.formGroup().get(ctx_r1.formControlName())) == null ? null : tmp_2_0.value)("savedAction", ctx_r1.savedAction());
+  }
+}
+function NgxEditorJs2ImageComponent_Conditional_2_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r3 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵconditionalCreate"](0, NgxEditorJs2ImageComponent_Conditional_2_Conditional_0_Template, 1, 2, "ngx-editor-js2-image-client", 3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementStart"](1, "div", 4)(2, "button", 5);
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵlistener"]("click", function NgxEditorJs2ImageComponent_Conditional_2_Template_button_click_2_listener() {
+      _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵrestoreView"](_r3);
+      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵresetView"](ctx_r1.edit());
+    });
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵtext"](3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementEnd"]()();
+  }
+  if (rf & 2) {
+    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵconditional"](ctx_r1.value().url ? 0 : -1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵadvance"](3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵtextInterpolate1"](" ", ctx_r1.value().url ? "Edit image" : "Add image", " ");
   }
 }
 let ImageConfigComponent = /*#__PURE__*/(() => {
   class ImageConfigComponent {
-    formBuilder = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.inject)(_angular_forms__WEBPACK_IMPORTED_MODULE_3__.FormBuilder);
-    value = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)({
-      url: '',
-      title: ''
-    }, ...(ngDevMode ? [{
+    value = _angular_core__WEBPACK_IMPORTED_MODULE_1__.input.required(...(ngDevMode ? [{
       debugName: "value"
     }] : []));
-    value$ = (0,_angular_core_rxjs_interop__WEBPACK_IMPORTED_MODULE_7__.toObservable)(this.value);
-    imageValue = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.output)();
-    viewModel$ = this.value$.pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_10__.map)(value => ({
-      imageConfigForm: this.formBuilder.group({
-        url: [value.url, [_angular_forms__WEBPACK_IMPORTED_MODULE_3__.Validators.required]],
-        title: [value.title, [_angular_forms__WEBPACK_IMPORTED_MODULE_3__.Validators.required]]
+    alignment = _angular_core__WEBPACK_IMPORTED_MODULE_1__.model.required(...(ngDevMode ? [{
+      debugName: "alignment"
+    }] : []));
+    imageValue = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.output)();
+    cancel = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.output)();
+    failed = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.signal)(false, ...(ngDevMode ? [{
+      debugName: "failed"
+    }] : []));
+    options = [['flex-start', 'Left'], ['center', 'Center'], ['flex-end', 'Right'], ['stretch', 'Stretch']];
+    form = new _angular_forms__WEBPACK_IMPORTED_MODULE_3__.FormGroup({
+      url: new _angular_forms__WEBPACK_IMPORTED_MODULE_3__.FormControl('', {
+        nonNullable: true,
+        validators: [_angular_forms__WEBPACK_IMPORTED_MODULE_3__.Validators.required, _angular_forms__WEBPACK_IMPORTED_MODULE_3__.Validators.pattern(/\S/)]
       }),
-      errorMessages: {
-        required: 'Required'
-      },
-      configFormErrorMessages: {
-        url: '',
-        title: ''
-      }
-    })), (0,rxjs__WEBPACK_IMPORTED_MODULE_10__.mergeMap)(viewModel => this.watchStatusChanges(viewModel).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_10__.startWith)(null), (0,rxjs__WEBPACK_IMPORTED_MODULE_10__.withLatestFrom)((0,rxjs__WEBPACK_IMPORTED_MODULE_10__.of)(viewModel)), (0,rxjs__WEBPACK_IMPORTED_MODULE_10__.map)(([_status, vm]) => vm))));
-    watchStatusChanges(viewModel) {
-      return viewModel.imageConfigForm.statusChanges.pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_10__.tap)(() => this.setErrorsMessages(viewModel)));
+      title: new _angular_forms__WEBPACK_IMPORTED_MODULE_3__.FormControl('', {
+        nonNullable: true,
+        validators: [_angular_forms__WEBPACK_IMPORTED_MODULE_3__.Validators.required, _angular_forms__WEBPACK_IMPORTED_MODULE_3__.Validators.pattern(/\S/)]
+      })
+    });
+    ngOnInit() {
+      this.form.setValue(this.value());
     }
-    updateImage(imageConfigForm) {
-      this.imageValue.emit(imageConfigForm.value);
-    }
-    closeConfig() {
-      this.imageValue.emit(this.value().url ? this.value() : {
-        url: '',
-        title: ''
-      });
-    }
-    // ! Quick and Drity way to set error messages
-    // ! Breaks all my believes in "clean code"
-    setErrorsMessages({
-      imageConfigForm,
-      configFormErrorMessages,
-      errorMessages
-    }) {
-      Object.keys(imageConfigForm.controls).forEach(element => {
-        const errors = imageConfigForm.get(element)?.errors;
-        if (errors) {
-          const error = Object.keys(errors)[0];
-          configFormErrorMessages[element] = errorMessages[error];
-        }
+    save() {
+      if (this.form.invalid) return;
+      const {
+        url,
+        title
+      } = this.form.getRawValue();
+      this.imageValue.emit({
+        url: url.trim(),
+        title: title.trim()
       });
     }
     static ɵfac = function ImageConfigComponent_Factory(__ngFactoryType__) {
       return new (__ngFactoryType__ || ImageConfigComponent)();
     };
-    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdefineComponent"]({
+    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵdefineComponent"]({
       type: ImageConfigComponent,
       selectors: [["image-config"]],
       inputs: {
-        value: [1, "value"]
+        value: [1, "value"],
+        alignment: [1, "alignment"]
       },
       outputs: {
-        imageValue: "imageValue"
+        alignment: "alignmentChange",
+        imageValue: "imageValue",
+        cancel: "cancel"
       },
-      decls: 3,
-      vars: 3,
-      consts: [[1, "image-block-modal"], [3, "formGroup"], ["mat-dialog-title", ""], ["matInput", "", "type", "text", "formControlName", "title"], ["matInput", "", "type", "text", "formControlName", "url"], [1, "action-group"], ["type", "button", "mat-flat-button", "", 3, "click", "disabled"], ["type", "button", "mat-button", "", 3, "click"]],
+      decls: 20,
+      vars: 5,
+      consts: [[1, "card"], [3, "ngSubmit", "formGroup"], [1, "field"], ["formControlName", "url", "placeholder", "/assets/image.svg", 3, "input"], ["formControlName", "title", "placeholder", "Describe this image"], [1, "alignments"], ["type", "button"], [1, "actions"], ["type", "button", 1, "secondary", 3, "click"], ["type", "submit", 1, "primary", 3, "disabled"], [1, "preview"], ["role", "status"], [3, "src", "alt"], ["type", "button", 3, "click"], [3, "error", "src", "alt"]],
       template: function ImageConfigComponent_Template(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 0);
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditionalCreate"](1, ImageConfigComponent_Conditional_1_Template, 18, 4, "form", 1);
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpipe"](2, "async");
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementStart"](0, "div", 0)(1, "form", 1);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵlistener"]("ngSubmit", function ImageConfigComponent_Template_form_ngSubmit_1_listener() {
+            return ctx.save();
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementStart"](2, "label", 2);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵtext"](3, "Image URL");
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementStart"](4, "input", 3);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵlistener"]("input", function ImageConfigComponent_Template_input_input_4_listener() {
+            return ctx.failed.set(false);
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementStart"](5, "label", 2);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵtext"](6, "Title");
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelement"](7, "input", 4);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementStart"](8, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵrepeaterCreate"](9, ImageConfigComponent_For_10_Template, 2, 2, "button", 6, _forTrack0);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementStart"](11, "div", 7)(12, "button", 8);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵlistener"]("click", function ImageConfigComponent_Template_button_click_12_listener() {
+            return ctx.cancel.emit();
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵtext"](13, "Cancel");
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementStart"](14, "button", 9);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵtext"](15, "Save");
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementStart"](16, "div", 10);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵconditionalCreate"](17, ImageConfigComponent_Conditional_17_Template, 2, 0, "mat-icon")(18, ImageConfigComponent_Conditional_18_Template, 2, 0, "span", 11)(19, ImageConfigComponent_Conditional_19_Template, 1, 2, "img", 12);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementEnd"]()();
         }
         if (rf & 2) {
-          let tmp_0_0;
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditional"]((tmp_0_0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpipeBind1"](2, 1, ctx.viewModel$)) ? 1 : -1, tmp_0_0);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵadvance"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵproperty"]("formGroup", ctx.form);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵadvance"](8);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵrepeater"](ctx.options);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵproperty"]("disabled", ctx.form.invalid);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵadvance"](2);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵclassMap"](ctx.alignment());
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵadvance"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵconditional"](!ctx.form.controls.url.value.trim() ? 17 : ctx.failed() ? 18 : 19);
         }
       },
-      dependencies: [_angular_material_input__WEBPACK_IMPORTED_MODULE_9__.MatInput, _angular_material_button__WEBPACK_IMPORTED_MODULE_4__.MatButton, _angular_material_form_field__WEBPACK_IMPORTED_MODULE_8__.MatFormFieldModule, _angular_material_form_field__WEBPACK_IMPORTED_MODULE_8__.MatFormField, _angular_material_form_field__WEBPACK_IMPORTED_MODULE_8__.MatLabel, _angular_material_form_field__WEBPACK_IMPORTED_MODULE_8__.MatError, _angular_forms__WEBPACK_IMPORTED_MODULE_3__.ReactiveFormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_3__["ɵNgNoValidate"], _angular_forms__WEBPACK_IMPORTED_MODULE_3__.DefaultValueAccessor, _angular_forms__WEBPACK_IMPORTED_MODULE_3__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_3__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_3__.FormGroupDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_3__.FormControlName, _angular_common__WEBPACK_IMPORTED_MODULE_1__.AsyncPipe],
-      styles: ["[_nghost-%COMP%]{border:1px solid #ccc;border-radius:var( --mat-card-outlined-container-shape, var(--mat-sys-corner-medium) );padding:20px}[_nghost-%COMP%]   form[_ngcontent-%COMP%]{display:flex;flex-direction:column}[_nghost-%COMP%]   form[_ngcontent-%COMP%]   .action-group[_ngcontent-%COMP%]{display:flex;justify-content:flex-end;gap:10px}"]
+      dependencies: [_angular_forms__WEBPACK_IMPORTED_MODULE_3__.ReactiveFormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_3__["ɵNgNoValidate"], _angular_forms__WEBPACK_IMPORTED_MODULE_3__.DefaultValueAccessor, _angular_forms__WEBPACK_IMPORTED_MODULE_3__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_3__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_3__.FormGroupDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_3__.FormControlName, _angular_material_icon__WEBPACK_IMPORTED_MODULE_4__.MatIcon],
+      styles: ["[_nghost-%COMP%]{display:block;min-width:0;overflow-wrap:anywhere;font:400 16px/1.5 var(--ngx-font-body, system-ui, sans-serif);color:var(--ngx-color-text, #152340);--edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-border, #dadddc);--field-edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-outline, #67728a);--radius: var(--ngx-radius, 10px);--surface: var(--ngx-color-surface, #fff);--ink: var(--ngx-color-text, #152340);--link: var(--ngx-color-secondary, #2148bd);--muted: var(--ngx-color-muted, #45546b);--tint: var(--ngx-color-tint, #e4ebfc);--mint: var(--ngx-color-mint, #dcece6);--deep: var(--ngx-color-deep, #142342);--on-tint: var(--ink)}[data-ngx-theme=\"rewind-dark\"][_nghost-%COMP%], [data-ngx-theme=\"rewind-dark\"]   [_nghost-%COMP%]{--on-tint: var(--deep)}*[_ngcontent-%COMP%]{box-sizing:border-box}.card[_ngcontent-%COMP%]{background:var(--surface);border:var(--edge);border-radius:var(--radius);padding:clamp(14px,3%,24px)}button[_ngcontent-%COMP%]{cursor:pointer;border:0;color:var(--link);background:transparent;font:600 15px/1.35 var(--ngx-font-body, system-ui, sans-serif);display:inline-flex;gap:8px;align-items:center;justify-content:center;min-height:40px;border-radius:var(--radius);padding:6px 12px}button[_ngcontent-%COMP%]:disabled{opacity:.55;cursor:default}button[_ngcontent-%COMP%]:enabled:hover{background:var(--tint);color:var(--on-tint)}.primary[_ngcontent-%COMP%], .secondary[_ngcontent-%COMP%]{min-width:min(112px,45%);padding-inline:20px;border:var(--field-edge)}.primary[_ngcontent-%COMP%]{color:var(--ngx-color-on-action, #fff);background:var(--ngx-color-action, #2249ca);border:var(--ngx-action-border, 1px solid transparent);box-shadow:var(--ngx-depth, none)}.primary[_ngcontent-%COMP%]:enabled:hover{background:var(--ngx-color-action-hover, #163596);color:var(--ngx-color-on-action, #fff)}.actions[_ngcontent-%COMP%]{display:flex;gap:14px;align-items:center;justify-content:flex-end;flex-wrap:wrap;margin-top:20px}mat-icon[_ngcontent-%COMP%]{flex:none;font-size:20px;width:20px;height:20px}.eyebrow[_ngcontent-%COMP%]{font:500 13px/20px var(--ngx-font-mono, monospace);text-transform:uppercase;color:var(--link);margin:0}.unavailable[_ngcontent-%COMP%]{margin:0;display:flex;gap:14px;align-items:center;min-height:68px;padding:16px 20px;background:var(--ngx-color-surface-low, #eef1f8);color:var(--muted);border:var(--edge);border-radius:var(--radius);font-size:15px}[_ngcontent-%COMP%]:focus-visible{outline:2px solid var(--link);outline-offset:3px}", ".fields[_ngcontent-%COMP%]{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px 22px}.field[_ngcontent-%COMP%]{display:grid;gap:2px;min-width:0;color:var(--muted);font-size:13px;font-weight:600;border:var(--field-edge);border-radius:var(--radius);padding:7px 13px;min-height:62px}.field[_ngcontent-%COMP%]:focus-within{outline:2px solid var(--link);outline-offset:2px}.field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%], .field[_ngcontent-%COMP%]   select[_ngcontent-%COMP%], .field[_ngcontent-%COMP%]   textarea[_ngcontent-%COMP%]{width:100%;min-width:0;outline:none;padding:0;border:none;font:400 16px/1.45 var(--ngx-font-body, system-ui, sans-serif);background:var(--surface);color:var(--ink)}textarea[_ngcontent-%COMP%]{resize:vertical}.error[_ngcontent-%COMP%]{color:var(--ngx-color-error, #ad2539);margin:8px 0 0;font-size:14px}", "[_nghost-%COMP%]{container-type:inline-size}.card[_ngcontent-%COMP%]{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px}form[_ngcontent-%COMP%]{display:grid;gap:16px}.alignments[_ngcontent-%COMP%]{display:flex;flex-wrap:wrap;gap:8px}.alignments[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]{border:var(--edge);color:var(--ink);flex:1}.alignments[_ngcontent-%COMP%]   button[aria-pressed=true][_ngcontent-%COMP%]{background:var(--tint);border-color:var(--link);color:var(--on-tint)}.actions[_ngcontent-%COMP%]{margin-top:8px}.preview[_ngcontent-%COMP%]{background:var(--tint);color:var(--on-tint);border-radius:var(--radius);padding:14px;display:flex;align-items:center;justify-content:center;min-height:140px}.flex-start[_ngcontent-%COMP%]{justify-content:flex-start}.flex-end[_ngcontent-%COMP%]{justify-content:flex-end}img[_ngcontent-%COMP%]{max-width:100%;max-height:230px;object-fit:contain}.stretch[_ngcontent-%COMP%]   img[_ngcontent-%COMP%]{width:100%}@container (max-width:670px){.card[_ngcontent-%COMP%]{grid-template-columns:minmax(0,1fr);gap:14px}}"]
     });
   }
   return ImageConfigComponent;
@@ -282,121 +287,15 @@ let ImageConfigComponent = /*#__PURE__*/(() => {
 (() => {
   (typeof ngDevMode === "undefined" || ngDevMode) && void 0;
 })();
-let NgxEditorJs2ImageComponent = /*#__PURE__*/(() => {
-  class NgxEditorJs2ImageComponent {
-    sortIndex = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)(0, ...(ngDevMode ? [{
-      debugName: "sortIndex"
-    }] : []));
-    componentInstanceName = 'NgxEditorJs2ImageComponent';
-    autofocus = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)(true, ...(ngDevMode ? [{
-      debugName: "autofocus"
-    }] : []));
-    formGroup = _angular_core__WEBPACK_IMPORTED_MODULE_2__.input.required(...(ngDevMode ? [{
-      debugName: "formGroup"
-    }] : []));
-    formControlName = _angular_core__WEBPACK_IMPORTED_MODULE_2__.input.required(...(ngDevMode ? [{
-      debugName: "formControlName"
-    }] : []));
-    blockOptionActions = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)([{
-      action: 'flex-start',
-      icon: 'format_align_left'
-    }, {
-      action: 'center',
-      icon: 'format_align_center'
-    }, {
-      action: 'flex-end',
-      icon: 'format_align_right'
-    }, {
-      action: 'stretch',
-      icon: 'format_align_justify'
-    }], ...(ngDevMode ? [{
-      debugName: "blockOptionActions"
-    }] : []));
-    value = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.signal)({
-      url: '',
-      title: ''
-    }, ...(ngDevMode ? [{
-      debugName: "value"
-    }] : []));
-    savedAction = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.signal)('flex-start', ...(ngDevMode ? [{
-      debugName: "savedAction"
-    }] : []));
-    actionCallbackBind = this.actionCallback.bind(this);
-    openOverlay = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.signal)(true, ...(ngDevMode ? [{
-      debugName: "openOverlay"
-    }] : []));
-    ngOnInit() {
-      try {
-        const possibleSavedValue = this.formGroup().get(this.formControlName());
-        this.value.set(JSON.parse(possibleSavedValue?.value ? possibleSavedValue.value : '{}'));
-        this.value()?.url && this.openOverlay.set(false);
-      } catch (error) {
-        console.warn('Error parseing Image setting value', error);
-      }
-    }
-    actionCallback(action, updateFormValue = true) {
-      this.savedAction.update(() => action);
-      updateFormValue && this.formGroup().updateValueAndValidity();
-    }
-    openEditUrlOverlay() {
-      this.openOverlay.set(true);
-    }
-    updateImage(value) {
-      this.value.set(value);
-      this.formGroup().get(this.formControlName())?.setValue(JSON.stringify(value));
-      this.openOverlay.set(false);
-    }
-    static ɵfac = function NgxEditorJs2ImageComponent_Factory(__ngFactoryType__) {
-      return new (__ngFactoryType__ || NgxEditorJs2ImageComponent)();
-    };
-    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdefineComponent"]({
-      type: NgxEditorJs2ImageComponent,
-      selectors: [["ngx-editor-js2-image"]],
-      hostAttrs: [1, "cdk-drag-animating", "no-toolbar-inline"],
-      inputs: {
-        sortIndex: [1, "sortIndex"],
-        autofocus: [1, "autofocus"],
-        formGroup: [1, "formGroup"],
-        formControlName: [1, "formControlName"],
-        blockOptionActions: [1, "blockOptionActions"]
-      },
-      features: [_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵHostDirectivesFeature"]([_angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_0__.CdkDrag])],
-      decls: 4,
-      vars: 7,
-      consts: [[3, "formGroup"], ["controlAccessor", "", "toolbarFab", "", 1, "image-container-overlay", 3, "actionCallback", "autofocus", "blockOptionActions", "formControlName", "componentContextPositionIndex"], [1, "image-container", 3, "ngClass"], [3, "value"], ["onerror", "this.onerror=null;this.src='https://dummyimage.com/600x400/000/fff'", 1, "image-block", 3, "src", "title"], ["mat-fab", "", 1, "image-block-button", 3, "click"], [3, "imageValue", "value"]],
-      template: function NgxEditorJs2ImageComponent_Template(rf, ctx) {
-        if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementContainerStart"](0, 0);
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](1, "span", 1);
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditionalCreate"](2, NgxEditorJs2ImageComponent_Conditional_2_Template, 5, 3, "div", 2)(3, NgxEditorJs2ImageComponent_Conditional_3_Template, 1, 1, "image-config", 3);
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementContainerEnd"]();
-        }
-        if (rf & 2) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("formGroup", ctx.formGroup());
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("actionCallback", ctx.actionCallbackBind)("autofocus", ctx.autofocus())("blockOptionActions", ctx.blockOptionActions())("formControlName", ctx.formControlName())("componentContextPositionIndex", ctx.sortIndex());
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditional"](!ctx.openOverlay() ? 2 : 3);
-        }
-      },
-      dependencies: [_angular_forms__WEBPACK_IMPORTED_MODULE_3__.ReactiveFormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_3__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_3__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_3__.FormGroupDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_3__.FormControlName, _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_6__.ControlAccessorDirective, _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_6__.AutofocusDirective, _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_6__.ToolbarFabDirective, ImageConfigComponent, _angular_material_button__WEBPACK_IMPORTED_MODULE_4__.MatFabButton, _angular_material_icon__WEBPACK_IMPORTED_MODULE_5__.MatIcon, _angular_common__WEBPACK_IMPORTED_MODULE_1__.NgClass],
-      styles: ["[_nghost-%COMP%]{position:relative;display:flex;flex-direction:column;margin:1.5rem 0}[_nghost-%COMP%]   .flex-start[_ngcontent-%COMP%]{justify-content:flex-start}[_nghost-%COMP%]   .flex-end[_ngcontent-%COMP%]{justify-content:flex-end}[_nghost-%COMP%]   .center[_ngcontent-%COMP%]{justify-content:center}[_nghost-%COMP%]   .stretch[_ngcontent-%COMP%]   img[_ngcontent-%COMP%]{width:100%}[_nghost-%COMP%]   .image-container-overlay[_ngcontent-%COMP%]{display:flex;height:100%;width:100%;position:absolute}[_nghost-%COMP%]   .image-container-overlay[_ngcontent-%COMP%]:hover ~ .image-container[_ngcontent-%COMP%]   .image-block-button[_ngcontent-%COMP%], [_nghost-%COMP%]   .image-block-button[_ngcontent-%COMP%]:hover{display:block}[_nghost-%COMP%]   .image-container[_ngcontent-%COMP%]{display:flex}[_nghost-%COMP%]   .image-container[_ngcontent-%COMP%]   .image-block[_ngcontent-%COMP%]{min-width:0}[_nghost-%COMP%]   .image-block-button[_ngcontent-%COMP%]{position:absolute;top:6px;left:6px;display:none}"]
-    });
-  }
-  return NgxEditorJs2ImageComponent;
-})();
-(() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && void 0;
-})();
 let NgxEditorJs2ImageClientComponent = /*#__PURE__*/(() => {
   class NgxEditorJs2ImageClientComponent {
-    value = _angular_core__WEBPACK_IMPORTED_MODULE_2__.input.required(...(ngDevMode ? [{
+    value = _angular_core__WEBPACK_IMPORTED_MODULE_1__.input.required(...(ngDevMode ? [{
       debugName: "value"
     }] : []));
-    savedAction = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)(...(ngDevMode ? [undefined, {
+    savedAction = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.input)(...(ngDevMode ? [undefined, {
       debugName: "savedAction"
     }] : []));
-    image = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.computed)(() => {
+    image = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.computed)(() => {
       const value = this.value();
       if (!value) return undefined;
       try {
@@ -414,7 +313,7 @@ let NgxEditorJs2ImageClientComponent = /*#__PURE__*/(() => {
     }, ...(ngDevMode ? [{
       debugName: "image"
     }] : []));
-    failed = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.linkedSignal)({
+    failed = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.linkedSignal)({
       ...(ngDevMode ? {
         debugName: "failed"
       } : {}),
@@ -424,7 +323,7 @@ let NgxEditorJs2ImageClientComponent = /*#__PURE__*/(() => {
     static ɵfac = function NgxEditorJs2ImageClientComponent_Factory(__ngFactoryType__) {
       return new (__ngFactoryType__ || NgxEditorJs2ImageClientComponent)();
     };
-    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdefineComponent"]({
+    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵdefineComponent"]({
       type: NgxEditorJs2ImageClientComponent,
       selectors: [["ngx-editor-js2-image-client"]],
       inputs: {
@@ -433,21 +332,133 @@ let NgxEditorJs2ImageClientComponent = /*#__PURE__*/(() => {
       },
       decls: 2,
       vars: 1,
-      consts: [["role", "status"], [3, "class"], [3, "error", "src", "alt", "title"]],
+      consts: [["role", "status", 1, "unavailable"], [1, "picture", 3, "class"], [1, "picture"], [3, "error", "src", "alt", "title"]],
       template: function NgxEditorJs2ImageClientComponent_Template(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditionalCreate"](0, NgxEditorJs2ImageClientComponent_Conditional_0_Template, 2, 1)(1, NgxEditorJs2ImageClientComponent_Conditional_1_Template, 2, 0, "p", 0);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵconditionalCreate"](0, NgxEditorJs2ImageClientComponent_Conditional_0_Template, 2, 1)(1, NgxEditorJs2ImageClientComponent_Conditional_1_Template, 4, 0, "p", 0);
         }
         if (rf & 2) {
           let tmp_0_0;
-          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditional"]((tmp_0_0 = ctx.image()) ? 0 : ctx.value() ? 1 : -1, tmp_0_0);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵconditional"]((tmp_0_0 = ctx.image()) ? 0 : 1, tmp_0_0);
         }
       },
-      styles: ["[_nghost-%COMP%]{display:block;margin:1.5rem 0}div[_ngcontent-%COMP%]{display:flex}.center[_ngcontent-%COMP%]{justify-content:center}.flex-end[_ngcontent-%COMP%]{justify-content:flex-end}.stretch[_ngcontent-%COMP%]   img[_ngcontent-%COMP%]{width:100%}img[_ngcontent-%COMP%]{min-width:0;max-width:100%;height:auto}"],
+      dependencies: [_angular_material_icon__WEBPACK_IMPORTED_MODULE_4__.MatIcon],
+      styles: [_c0, "div[_ngcontent-%COMP%]{display:flex;align-items:center;min-width:0;border-radius:var(--radius);padding:22px}.picture[_ngcontent-%COMP%]{background:var(--tint);min-height:180px}.diagram[_ngcontent-%COMP%]{background:var(--surface);border:var(--edge)}.center[_ngcontent-%COMP%]{justify-content:center}.flex-end[_ngcontent-%COMP%]{justify-content:flex-end}img[_ngcontent-%COMP%]{max-width:100%;min-width:0;height:auto;object-fit:contain}.stretch[_ngcontent-%COMP%]   img[_ngcontent-%COMP%]{width:100%}"],
       changeDetection: 0
     });
   }
   return NgxEditorJs2ImageClientComponent;
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && void 0;
+})();
+let NgxEditorJs2ImageComponent = /*#__PURE__*/(() => {
+  class NgxEditorJs2ImageComponent {
+    sortIndex = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.input)(0, ...(ngDevMode ? [{
+      debugName: "sortIndex"
+    }] : []));
+    componentInstanceName = 'NgxEditorJs2ImageComponent';
+    autofocus = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.input)(true, ...(ngDevMode ? [{
+      debugName: "autofocus"
+    }] : []));
+    formGroup = _angular_core__WEBPACK_IMPORTED_MODULE_1__.input.required(...(ngDevMode ? [{
+      debugName: "formGroup"
+    }] : []));
+    formControlName = _angular_core__WEBPACK_IMPORTED_MODULE_1__.input.required(...(ngDevMode ? [{
+      debugName: "formControlName"
+    }] : []));
+    blockOptionActions = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.input)([{
+      action: 'flex-start',
+      icon: 'format_align_left'
+    }, {
+      action: 'center',
+      icon: 'format_align_center'
+    }, {
+      action: 'flex-end',
+      icon: 'format_align_right'
+    }, {
+      action: 'stretch',
+      icon: 'format_align_justify'
+    }], ...(ngDevMode ? [{
+      debugName: "blockOptionActions"
+    }] : []));
+    savedAction = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.signal)('center', ...(ngDevMode ? [{
+      debugName: "savedAction"
+    }] : []));
+    actionCallbackBind = this.actionCallback.bind(this);
+    actionCallback(action, updateFormValue = true) {
+      this.savedAction.set(action);
+      if (updateFormValue && !this.editing()) this.formGroup().updateValueAndValidity();
+    }
+    value = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.signal)({
+      url: '',
+      title: ''
+    }, ...(ngDevMode ? [{
+      debugName: "value"
+    }] : []));
+    editing = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.signal)(false, ...(ngDevMode ? [{
+      debugName: "editing"
+    }] : []));
+    originalAlignment = 'center';
+    ngOnInit() {
+      try {
+        const data = JSON.parse(this.formGroup().get(this.formControlName())?.value || '{}');
+        if (typeof data?.url === 'string') this.value.set({
+          url: data.url,
+          title: typeof data.title === 'string' ? data.title : ''
+        });
+      } catch {
+        /* Invalid images can be repaired in the form. */
+      }
+      if (!this.value().url) this.edit();
+    }
+    edit() {
+      this.originalAlignment = this.savedAction();
+      this.editing.set(true);
+    }
+    cancel() {
+      this.savedAction.set(this.originalAlignment);
+      this.editing.set(false);
+    }
+    save(value) {
+      this.value.set(value);
+      this.formGroup().get(this.formControlName())?.setValue(JSON.stringify(value));
+      this.editing.set(false);
+    }
+    static ɵfac = function NgxEditorJs2ImageComponent_Factory(__ngFactoryType__) {
+      return new (__ngFactoryType__ || NgxEditorJs2ImageComponent)();
+    };
+    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵdefineComponent"]({
+      type: NgxEditorJs2ImageComponent,
+      selectors: [["ngx-editor-js2-image"]],
+      hostAttrs: [1, "cdk-drag-animating", "no-toolbar-inline"],
+      inputs: {
+        sortIndex: [1, "sortIndex"],
+        autofocus: [1, "autofocus"],
+        formGroup: [1, "formGroup"],
+        formControlName: [1, "formControlName"],
+        blockOptionActions: [1, "blockOptionActions"]
+      },
+      features: [_angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵHostDirectivesFeature"]([_angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_0__.CdkDrag])],
+      decls: 3,
+      vars: 5,
+      consts: [["toolbarFab", "", 3, "actionCallback", "blockOptionActions", "formControlName", "componentContextPositionIndex"], [3, "value", "alignment"], [3, "alignmentChange", "cancel", "imageValue", "value", "alignment"], [3, "value", "savedAction"], [1, "actions"], ["type", "button", 1, "secondary", 3, "click"]],
+      template: function NgxEditorJs2ImageComponent_Template(rf, ctx) {
+        if (rf & 1) {
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementContainer"](0, 0);
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵconditionalCreate"](1, NgxEditorJs2ImageComponent_Conditional_1_Template, 1, 2, "image-config", 1)(2, NgxEditorJs2ImageComponent_Conditional_2_Template, 4, 2);
+        }
+        if (rf & 2) {
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵproperty"]("actionCallback", ctx.actionCallbackBind)("blockOptionActions", ctx.blockOptionActions())("formControlName", ctx.formControlName())("componentContextPositionIndex", ctx.sortIndex());
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵadvance"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵconditional"](ctx.editing() ? 1 : 2);
+        }
+      },
+      dependencies: [_tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_2__.ToolbarFabDirective, ImageConfigComponent, NgxEditorJs2ImageClientComponent],
+      styles: [_c0]
+    });
+  }
+  return NgxEditorJs2ImageComponent;
 })();
 (() => {
   (typeof ngDevMode === "undefined" || ngDevMode) && void 0;
@@ -465,10 +476,10 @@ let NgxEditorJs2ImageClientComponent = /*#__PURE__*/(() => {
 
 /***/ },
 
-/***/ 40623
-/*!******************************************************************************!*\
-  !*** ./node_modules/@tmdjr/ngx-editor-js2/fesm2022/tmdjr-ngx-editor-js2.mjs ***!
-  \******************************************************************************/
+/***/ 97023
+/*!*****************************************************!*\
+  !*** ./dist/workshop-core/tmdjr-ngx-editor-js2.mjs ***!
+  \*****************************************************/
 (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 
 __webpack_require__.r(__webpack_exports__);
@@ -485,18 +496,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   ToolbarFabDirective: () => (/* binding */ ToolbarFabDirective)
 /* harmony export */ });
 /* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @angular/core */ 51356);
-/* harmony import */ var _angular_forms__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @angular/forms */ 14332);
-/* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! rxjs */ 44866);
-/* harmony import */ var _angular_material_core__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @angular/material/core */ 61488);
-/* harmony import */ var _angular_material_icon__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @angular/material/icon */ 81836);
-/* harmony import */ var _angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @angular/cdk/drag-drop */ 8778);
-/* harmony import */ var _angular_cdk_overlay__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @angular/cdk/overlay */ 20026);
-/* harmony import */ var _angular_common__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @angular/common */ 11674);
-/* harmony import */ var _angular_core_rxjs_interop__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @angular/core/rxjs-interop */ 51404);
-/* harmony import */ var _angular_material_form_field__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @angular/material/form-field */ 66080);
-/* harmony import */ var _angular_material_input__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! @angular/material/input */ 91638);
-/* harmony import */ var _angular_material_list__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! @angular/material/list */ 53092);
-/* harmony import */ var _angular_cdk_portal__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! @angular/cdk/portal */ 5978);
+/* harmony import */ var _angular_platform_browser__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @angular/platform-browser */ 2649);
+/* harmony import */ var _angular_forms__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @angular/forms */ 14332);
+/* harmony import */ var _angular_core_rxjs_interop__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @angular/core/rxjs-interop */ 51404);
+/* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! rxjs */ 44866);
+/* harmony import */ var _angular_material_icon__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @angular/material/icon */ 81836);
+/* harmony import */ var _angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @angular/cdk/drag-drop */ 8778);
+/* harmony import */ var _angular_cdk_overlay__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @angular/cdk/overlay */ 20026);
+/* harmony import */ var _angular_cdk_a11y__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @angular/cdk/a11y */ 45562);
+/* harmony import */ var _angular_common__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @angular/common */ 11674);
+/* harmony import */ var _angular_cdk_portal__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! @angular/cdk/portal */ 5978);
 
 
 
@@ -513,155 +522,215 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-
-
-function ToolbarBlockOptionsComponent_For_11_Conditional_1_Template(rf, ctx) {
+const _c0 = ["search"];
+const _forTrack0 = ($index, $item) => $item.componentInstanceName;
+function ToolbarBlocksComponent_For_11_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "mat-icon");
+    const _r3 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "button", 7);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarBlocksComponent_For_11_Template_button_click_0_listener() {
+      const block_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r3).$implicit;
+      const ctx_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r4.addBlockEmitter.emit(block_r4.component));
+    });
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "mat-icon");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const block_r4 = ctx.$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](block_r4.icon);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"]("", block_r4.label, " ");
+  }
+}
+function ToolbarBlocksComponent_ForEmpty_12_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "p", 6);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1, "No matching blocks");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+  }
+}
+const _c1 = ["add"];
+const _forTrack1 = ($index, $item) => $item.action;
+const _forTrack2 = ($index, $item) => $item[0];
+function ToolbarComponent_Conditional_9_Conditional_2_For_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "option", 15);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
-    const blockOptionAction_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
+    const option_r6 = ctx.$implicit;
+    const ctx_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("value", option_r6.action)("selected", ctx_r4.selected() === option_r6.action);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](blockOptionAction_r2.icon);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r4.describe(option_r6), " ");
   }
 }
-function ToolbarBlockOptionsComponent_For_11_Conditional_2_Template(rf, ctx) {
+function ToolbarComponent_Conditional_9_Conditional_2_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](0, "i");
-  }
-  if (rf & 2) {
-    const blockOptionAction_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵclassMap"](blockOptionAction_r2.devIcon);
-  }
-}
-function ToolbarBlockOptionsComponent_For_11_Conditional_3_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](0);
-  }
-  if (rf & 2) {
-    const blockOptionAction_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", blockOptionAction_r2.text, " ");
-  }
-}
-function ToolbarBlockOptionsComponent_For_11_Template(rf, ctx) {
-  if (rf & 1) {
-    const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarBlockOptionsComponent_For_11_Template_div_click_0_listener() {
-      const blockOptionAction_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r1).$implicit;
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r2.handleAction(blockOptionAction_r2.action));
+    const _r3 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "select", 14, 1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("change", function ToolbarComponent_Conditional_9_Conditional_2_Template_select_change_0_listener() {
+      _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r3);
+      const style_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](1);
+      const ctx_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r4.handleAction(style_r4.value));
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditionalCreate"](1, ToolbarBlockOptionsComponent_For_11_Conditional_1_Template, 2, 1, "mat-icon")(2, ToolbarBlockOptionsComponent_For_11_Conditional_2_Template, 1, 2, "i", 3)(3, ToolbarBlockOptionsComponent_For_11_Conditional_3_Template, 1, 1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeaterCreate"](2, ToolbarComponent_Conditional_9_Conditional_2_For_3_Template, 2, 3, "option", 15, _forTrack1);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
-    const blockOptionAction_r2 = ctx.$implicit;
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditional"](blockOptionAction_r2.icon ? 1 : blockOptionAction_r2.devIcon ? 2 : 3);
+    const ctx_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeater"](ctx_r4.blockOptionActions());
   }
 }
-function ToolbarBlocksComponent_Conditional_5_Conditional_1_Template(rf, ctx) {
+function ToolbarComponent_Conditional_9_Conditional_3_For_2_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "mat-list-item", 4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1, " No Results ");
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-  }
-}
-function ToolbarBlocksComponent_Conditional_5_Conditional_2_For_1_Template(rf, ctx) {
-  if (rf & 1) {
-    const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "mat-list-item", 5);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarBlocksComponent_Conditional_5_Conditional_2_For_1_Template_mat_list_item_click_0_listener() {
-      const block_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r1).$implicit;
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](3);
-      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r2.addBlock(block_r2));
+    const _r7 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "button", 17);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("mousedown", function ToolbarComponent_Conditional_9_Conditional_3_For_2_Template_button_mousedown_0_listener($event) {
+      _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r7);
+      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"]($event.preventDefault());
+    })("click", function ToolbarComponent_Conditional_9_Conditional_3_For_2_Template_button_click_0_listener() {
+      const command_r8 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r7).$implicit;
+      const ctx_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](3);
+      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r4.format(command_r8[0]));
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "mat-icon");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
+  }
+  if (rf & 2) {
+    const command_r8 = ctx.$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("title", command_r8[2]);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵattribute"]("aria-label", command_r8[2]);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](command_r8[1]);
+  }
+}
+function ToolbarComponent_Conditional_9_Conditional_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 9);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeaterCreate"](1, ToolbarComponent_Conditional_9_Conditional_3_For_2_Template, 3, 3, "button", 16, _forTrack2);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
-    const block_r2 = ctx.$implicit;
+    const ctx_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", block_r2.name, " ");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeater"](ctx_r4.commands);
   }
 }
-function ToolbarBlocksComponent_Conditional_5_Conditional_2_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeaterCreate"](0, ToolbarBlocksComponent_Conditional_5_Conditional_2_For_1_Template, 2, 1, "mat-list-item", 4, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeaterTrackByIndex"]);
-  }
-  if (rf & 2) {
-    const filteredBlocks_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeater"](filteredBlocks_r4);
-  }
-}
-function ToolbarBlocksComponent_Conditional_5_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "mat-list", 3);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditionalCreate"](1, ToolbarBlocksComponent_Conditional_5_Conditional_1_Template, 2, 0, "mat-list-item", 4)(2, ToolbarBlocksComponent_Conditional_5_Conditional_2_Template, 2, 0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-  }
-  if (rf & 2) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditional"](ctx.length <= 0 ? 1 : 2);
-  }
-}
-function ToolbarComponent_ng_template_9_Template(rf, ctx) {
+function ToolbarComponent_Conditional_9_Template(rf, ctx) {
   if (rf & 1) {
     const _r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "toolbar-blocks", 7);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("addBlock", function ToolbarComponent_ng_template_9_Template_toolbar_blocks_addBlock_0_listener($event) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "span", 7);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditionalCreate"](2, ToolbarComponent_Conditional_9_Conditional_2_Template, 4, 0, "select", 8);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditionalCreate"](3, ToolbarComponent_Conditional_9_Conditional_3_Template, 3, 0, "div", 9);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](4, "div", 10)(5, "button", 11);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarComponent_Conditional_9_Template_button_click_5_listener() {
       _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r2);
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r2.addBlock($event));
+      const ctx_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r4.move(ctx_r4.Position.UP));
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-  }
-  if (rf & 2) {
-    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("supportedBlocks", ctx_r2.supportedBlocks());
-  }
-}
-function ToolbarComponent_ng_template_10_Template(rf, ctx) {
-  if (rf & 1) {
-    const _r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "toolbar-block-options", 8);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("handleAction", function ToolbarComponent_ng_template_10_Template_toolbar_block_options_handleAction_0_listener($event) {
-      _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r4);
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r2.handleAction($event));
-    })("moveBlockPosition", function ToolbarComponent_ng_template_10_Template_toolbar_block_options_moveBlockPosition_0_listener($event) {
-      _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r4);
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r2.moveBlockPosition($event));
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "mat-icon");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](7, "arrow_upward");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](8, "button", 12);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarComponent_Conditional_9_Template_button_click_8_listener() {
+      _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r2);
+      const ctx_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r4.move(ctx_r4.Position.DOWN));
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](9, "mat-icon");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](10, "arrow_downward");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](11, "button", 13);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarComponent_Conditional_9_Template_button_click_11_listener() {
+      _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r2);
+      const ctx_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r4.move(ctx_r4.Position.DELETE));
+    });
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](12, "mat-icon");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](13, "delete");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()()();
   }
   if (rf & 2) {
-    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("blockOptionActions", ctx_r2.blockOptionActions());
-  }
-}
-function HeaderBlockComponent_Case_0_ng_container_1_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementContainer"](0);
-  }
-}
-function HeaderBlockComponent_Case_0_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "h1");
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, HeaderBlockComponent_Case_0_ng_container_1_Template, 1, 0, "ng-container", 2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-  }
-  if (rf & 2) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
-    const sharedHeaderTemplate_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](7);
+    const ctx_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngTemplateOutlet", sharedHeaderTemplate_r1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](ctx_r4.label());
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditional"](ctx_r4.blockOptionActions().length ? 2 : -1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditional"](ctx_r4.blockType() === "ParagraphBlockComponent" ? 3 : -1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("disabled", ctx_r4.componentContextPositionIndex() <= 1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("disabled", ctx_r4.componentContextPositionIndex() >= ctx_r4.count());
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("disabled", ctx_r4.count() <= 1);
   }
 }
+function ToolbarComponent_Conditional_10_For_2_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r9 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "button", 19);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarComponent_Conditional_10_For_2_Template_button_click_0_listener() {
+      const option_r10 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r9).$implicit;
+      const ctx_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r4.handleAction(option_r10.action));
+    });
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const option_r10 = ctx.$implicit;
+    const ctx_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵattribute"]("aria-pressed", ctx_r4.selected() === option_r10.action);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r4.describe(option_r10), " ");
+  }
+}
+function ToolbarComponent_Conditional_10_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 5);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeaterCreate"](1, ToolbarComponent_Conditional_10_For_2_Template, 2, 2, "button", 18, _forTrack1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const ctx_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeater"](ctx_r4.blockOptionActions());
+  }
+}
+function ToolbarComponent_ng_template_11_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r11 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "toolbar-blocks", 20);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("close", function ToolbarComponent_ng_template_11_Template_toolbar_blocks_close_0_listener() {
+      _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r11);
+      const ctx_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r4.close());
+    })("addBlock", function ToolbarComponent_ng_template_11_Template_toolbar_blocks_addBlock_0_listener($event) {
+      _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r11);
+      const ctx_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r4.addBlock($event));
+    });
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const ctx_r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("supportedBlocks", ctx_r4.supportedBlocks());
+  }
+}
+const _c2 = "[_nghost-%COMP%]{display:block;min-width:0;color:var(--ngx-color-text, #152340);font:600 15px/1.35 var(--ngx-font-body, system-ui, sans-serif);--border: var(--ngx-rule-width, 1px) solid var(--ngx-color-border, #dadddc);--radius: var(--ngx-radius, 10px);--link: var(--ngx-color-secondary, #2148bd);--surface: var(--ngx-color-surface, #fff)}*[_ngcontent-%COMP%]{box-sizing:border-box}button[_ngcontent-%COMP%], select[_ngcontent-%COMP%], input[_ngcontent-%COMP%]{color:inherit;font:inherit;background:none;border:0;min-width:0}button[_ngcontent-%COMP%], select[_ngcontent-%COMP%]{cursor:pointer;border-radius:var(--radius)}button[_ngcontent-%COMP%]{display:inline-flex;justify-content:center;align-items:center;padding:6px;min-height:36px;min-width:36px;gap:8px}mat-icon[_ngcontent-%COMP%]{font-size:20px;width:20px;height:20px;flex:none}button[_ngcontent-%COMP%]:disabled{opacity:.4;cursor:default}button[_ngcontent-%COMP%]:enabled:hover, button[aria-pressed=true][_ngcontent-%COMP%], button[_ngcontent-%COMP%]:focus-visible{background:var(--ngx-color-tint, #e4ebfc);color:var(--ngx-color-text, #152340)}[data-ngx-theme=\"rewind-dark\"][_nghost-%COMP%]   button[_ngcontent-%COMP%]:is(:enabled:hover,[aria-pressed=true],:focus-visible), [data-ngx-theme=\"rewind-dark\"]   [_nghost-%COMP%]   button[_ngcontent-%COMP%]:is(:enabled:hover,[aria-pressed=true],:focus-visible){color:var(--ngx-color-deep, #201749)}[_ngcontent-%COMP%]:focus-visible{outline:2px solid var(--link);outline-offset:1px}.popup[_ngcontent-%COMP%]{background:var(--ngx-color-surface-high, #fff);border:var(--ngx-rule-width, 1px) solid var(--ngx-color-outline, #67728a);box-shadow:0 4px 12px #15234022;border-radius:var(--radius)}[data-ngx-theme^=\"rewind\"][_nghost-%COMP%]   .popup[_ngcontent-%COMP%], [data-ngx-theme^=\"rewind\"]   [_nghost-%COMP%]   .popup[_ngcontent-%COMP%]{box-shadow:var(--ngx-depth)}";
 function HeaderBlockComponent_Case_1_ng_container_1_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementContainer"](0);
@@ -669,13 +738,13 @@ function HeaderBlockComponent_Case_1_ng_container_1_Template(rf, ctx) {
 }
 function HeaderBlockComponent_Case_1_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "h2");
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, HeaderBlockComponent_Case_1_ng_container_1_Template, 1, 0, "ng-container", 2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "h1");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, HeaderBlockComponent_Case_1_ng_container_1_Template, 1, 0, "ng-container", 3);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
-    const sharedHeaderTemplate_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](7);
+    const sharedHeaderTemplate_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](8);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngTemplateOutlet", sharedHeaderTemplate_r1);
   }
@@ -687,13 +756,13 @@ function HeaderBlockComponent_Case_2_ng_container_1_Template(rf, ctx) {
 }
 function HeaderBlockComponent_Case_2_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "h3");
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, HeaderBlockComponent_Case_2_ng_container_1_Template, 1, 0, "ng-container", 2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "h2");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, HeaderBlockComponent_Case_2_ng_container_1_Template, 1, 0, "ng-container", 3);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
-    const sharedHeaderTemplate_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](7);
+    const sharedHeaderTemplate_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](8);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngTemplateOutlet", sharedHeaderTemplate_r1);
   }
@@ -705,13 +774,13 @@ function HeaderBlockComponent_Case_3_ng_container_1_Template(rf, ctx) {
 }
 function HeaderBlockComponent_Case_3_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "h4");
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, HeaderBlockComponent_Case_3_ng_container_1_Template, 1, 0, "ng-container", 2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "h3");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, HeaderBlockComponent_Case_3_ng_container_1_Template, 1, 0, "ng-container", 3);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
-    const sharedHeaderTemplate_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](7);
+    const sharedHeaderTemplate_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](8);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngTemplateOutlet", sharedHeaderTemplate_r1);
   }
@@ -723,13 +792,13 @@ function HeaderBlockComponent_Case_4_ng_container_1_Template(rf, ctx) {
 }
 function HeaderBlockComponent_Case_4_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "h5");
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, HeaderBlockComponent_Case_4_ng_container_1_Template, 1, 0, "ng-container", 2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "h4");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, HeaderBlockComponent_Case_4_ng_container_1_Template, 1, 0, "ng-container", 3);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
-    const sharedHeaderTemplate_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](7);
+    const sharedHeaderTemplate_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](8);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngTemplateOutlet", sharedHeaderTemplate_r1);
   }
@@ -741,72 +810,122 @@ function HeaderBlockComponent_Case_5_ng_container_1_Template(rf, ctx) {
 }
 function HeaderBlockComponent_Case_5_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "h6");
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, HeaderBlockComponent_Case_5_ng_container_1_Template, 1, 0, "ng-container", 2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "h5");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, HeaderBlockComponent_Case_5_ng_container_1_Template, 1, 0, "ng-container", 3);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
-    const sharedHeaderTemplate_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](7);
+    const sharedHeaderTemplate_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](8);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngTemplateOutlet", sharedHeaderTemplate_r1);
   }
 }
-function HeaderBlockComponent_ng_template_6_Template(rf, ctx) {
+function HeaderBlockComponent_Case_6_ng_container_1_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](0, "span", 3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementContainer"](0);
+  }
+}
+function HeaderBlockComponent_Case_6_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "h6");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, HeaderBlockComponent_Case_6_ng_container_1_Template, 1, 0, "ng-container", 3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+    const sharedHeaderTemplate_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](8);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngTemplateOutlet", sharedHeaderTemplate_r1);
+  }
+}
+function HeaderBlockComponent_ng_template_7_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](0, "span", 4);
   }
   if (rf & 2) {
     let tmp_2_0;
     const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("defaultValue", (tmp_2_0 = ctx_r1.formGroup().get(ctx_r1.formControlName())) == null ? null : tmp_2_0.value)("actionCallback", ctx_r1.actionCallbackBind)("blockOptionActions", ctx_r1.blockOptionActions())("autofocus", ctx_r1.autofocus())("formControlName", ctx_r1.formControlName())("componentContextPositionIndex", ctx_r1.sortIndex());
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("defaultValue", (tmp_2_0 = ctx_r1.formGroup().get(ctx_r1.formControlName())) == null ? null : tmp_2_0.value)("autofocus", ctx_r1.autofocus())("formControlName", ctx_r1.formControlName());
   }
 }
-const _c0 = ["ngxEditor"];
-function ToolbarInlineComponent_For_2_Template(rf, ctx) {
+const _c3 = ["ngxEditor"];
+function ToolbarInlineComponent_Conditional_0_Template(rf, ctx) {
   if (rf & 1) {
     const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarInlineComponent_For_2_Template_div_click_0_listener() {
-      const item_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r1).$implicit;
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r2.addInlineTag(item_r2.action));
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "form", 2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("ngSubmit", function ToolbarInlineComponent_Conditional_0_Template_form_ngSubmit_0_listener() {
+      _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r1);
+      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r1.applyLink());
+    });
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "label");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](2, "Link URL");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](3, "input", 3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtwoWayListener"]("ngModelChange", function ToolbarInlineComponent_Conditional_0_Template_input_ngModelChange_3_listener($event) {
+      _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r1);
+      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+      _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtwoWayBindingSet"](ctx_r1.url, $event) || (ctx_r1.url = $event);
+      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"]($event);
+    });
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](4, "button", 4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](5, "Apply");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "button", 5);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarInlineComponent_Conditional_0_Template_button_click_6_listener() {
+      _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r1);
+      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r1.run("unlink"));
+    });
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](7, "Remove");
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
+  }
+  if (rf & 2) {
+    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtwoWayProperty"]("ngModel", ctx_r1.url);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("disabled", !ctx_r1.validLink());
+  }
+}
+function ToolbarInlineComponent_Conditional_1_For_2_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "button", 8);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarInlineComponent_Conditional_1_For_2_Template_button_click_0_listener() {
+      const item_r5 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r4).$implicit;
+      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r1.run(item_r5[0]));
     });
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "mat-icon");
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
   }
   if (rf & 2) {
-    const item_r2 = ctx.$implicit;
+    const item_r5 = ctx.$implicit;
+    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("title", item_r5[2]);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵattribute"]("aria-label", item_r5[2])("aria-pressed", ctx_r1.active(item_r5[0]));
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](item_r2.icon);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](item_r5[1]);
   }
 }
-function ToolbarInlineComponent_Conditional_12_Template(rf, ctx) {
+function ToolbarInlineComponent_Conditional_1_Template(rf, ctx) {
   if (rf & 1) {
-    const _r4 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 0)(1, "input", 3);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtwoWayListener"]("ngModelChange", function ToolbarInlineComponent_Conditional_12_Template_input_ngModelChange_1_listener($event) {
-      _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r4);
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
-      _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtwoWayBindingSet"](ctx_r2.url, $event) || (ctx_r2.url = $event);
-      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"]($event);
+    const _r3 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 6);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("mousedown", function ToolbarInlineComponent_Conditional_1_Template_div_mousedown_0_listener($event) {
+      _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r3);
+      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"]($event.preventDefault());
     });
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeaterCreate"](1, ToolbarInlineComponent_Conditional_1_For_2_Template, 3, 4, "button", 7, _forTrack2);
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](2, "div", 2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarInlineComponent_Conditional_12_Template_div_click_2_listener() {
-      _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r4);
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx_r2.createLink());
-    });
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](3, "mat-icon");
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](4, "add");
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()()();
   }
   if (rf & 2) {
-    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtwoWayProperty"]("ngModel", ctx_r2.url);
+    _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeater"](ctx_r1.options);
   }
 }
 function HeaderBlockClientComponent_Case_0_Template(rf, ctx) {
@@ -863,7 +982,9 @@ function HeaderBlockClientComponent_Case_5_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdomProperty"]("innerHTML", ctx_r0.value(), _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵsanitizeHtml"]);
   }
 }
-const _forTrack0 = ($index, $item) => $item.key;
+const _c4 = "[_nghost-%COMP%]{display:block;min-width:0;overflow-wrap:anywhere;color:var(--ngx-color-text, #152340)}:is(h1[_ngcontent-%COMP%], h2[_ngcontent-%COMP%], h3[_ngcontent-%COMP%], h4[_ngcontent-%COMP%], h5[_ngcontent-%COMP%], h6[_ngcontent-%COMP%]){margin:0;font:400 var(--size) / 1.25 var(--ngx-font-heading, Georgia, serif)}h1[_ngcontent-%COMP%]{--size: 2.75rem}h2[_ngcontent-%COMP%]{--size: 2.5rem}h3[_ngcontent-%COMP%]{--size: 2rem}h4[_ngcontent-%COMP%]{--size: 1.75rem}h5[_ngcontent-%COMP%]{--size: 1.5rem}h6[_ngcontent-%COMP%]{--size: 1.25rem}[contenteditable][_ngcontent-%COMP%]{display:block;min-height:1.28em;font:inherit}[contenteditable][_ngcontent-%COMP%]:focus-visible{outline:2px solid var(--ngx-color-secondary, #2148bd);outline-offset:4px}[data-ngx-theme^=\"rewind\"][_nghost-%COMP%]   h2[_ngcontent-%COMP%], [data-ngx-theme^=\"rewind\"]   [_nghost-%COMP%]   h2[_ngcontent-%COMP%]{--size: 2.125rem;line-height:1.47}";
+const _c5 = "[_nghost-%COMP%]{display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere;color:var(--ngx-color-text, #152340)}p[_ngcontent-%COMP%]{margin:0;min-height:1.55em;font:400 1.125rem/1.55 var(--ngx-font-body, system-ui, sans-serif)}.small[_ngcontent-%COMP%]{font-size:1rem}.large[_ngcontent-%COMP%]{font-size:1.25rem}.title-small[_ngcontent-%COMP%], .title-medium[_ngcontent-%COMP%], .title-large[_ngcontent-%COMP%]{font-weight:600}.title-medium[_ngcontent-%COMP%]{font-size:1.25rem}.title-large[_ngcontent-%COMP%]{font-size:1.5rem}[contenteditable][_ngcontent-%COMP%]:focus-visible{outline:2px solid var(--ngx-color-secondary, #2148bd);outline-offset:4px}";
+const _forTrack3 = ($index, $item) => $item.key;
 function NgxEditorJs2ViewerComponent_For_1_Conditional_0_Conditional_0_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementContainer"](0, 1);
@@ -910,14 +1031,15 @@ function NgxEditorJs2ViewerComponent_For_1_Template(rf, ctx) {
 }
 let ControlAccessorDirective = /*#__PURE__*/(() => {
   class ControlAccessorDirective {
+    sanitizer = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(_angular_platform_browser__WEBPACK_IMPORTED_MODULE_1__.DomSanitizer);
     elementRef = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(_angular_core__WEBPACK_IMPORTED_MODULE_0__.ElementRef);
     defaultValue = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.input)(...(ngDevMode ? [undefined, {
       debugName: "defaultValue"
     }] : []));
     onChange = () => {};
     onTouched = () => {};
-    writeValue() {
-      this.elementRef.nativeElement.innerHTML = this.defaultValue() || '';
+    writeValue(value) {
+      this.elementRef.nativeElement.innerHTML = this.sanitizer.sanitize(_angular_core__WEBPACK_IMPORTED_MODULE_0__.SecurityContext.HTML, value ?? this.defaultValue() ?? '') ?? '';
     }
     registerOnChange(fn) {
       this.onChange = fn;
@@ -950,7 +1072,7 @@ let ControlAccessorDirective = /*#__PURE__*/(() => {
         defaultValue: [1, "defaultValue"]
       },
       features: [_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵProvidersFeature"]([{
-        provide: _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NG_VALUE_ACCESSOR,
+        provide: _angular_forms__WEBPACK_IMPORTED_MODULE_2__.NG_VALUE_ACCESSOR,
         useExisting: (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.forwardRef)(() => ControlAccessorDirective),
         multi: true
       }])]
@@ -992,284 +1114,33 @@ var MovePositionActions = /*#__PURE__*/function (MovePositionActions) {
   MovePositionActions["DELETE"] = "DELETE";
   return MovePositionActions;
 }(MovePositionActions || {});
-let ToolbarBlockOptionsComponent = /*#__PURE__*/(() => {
-  class ToolbarBlockOptionsComponent {
-    Position = MovePositionActions;
-    blockOptionActions = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.input)(...(ngDevMode ? [undefined, {
-      debugName: "blockOptionActions"
-    }] : []));
-    handleActionEmitter = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.output)({
-      alias: 'handleAction'
-    });
-    moveBlockPositionEmitter = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.output)({
-      alias: 'moveBlockPosition'
-    });
-    movePosition(action) {
-      this.moveBlockPositionEmitter.emit(action);
-    }
-    handleAction(action) {
-      this.handleActionEmitter.emit(action);
-    }
-    static ɵfac = function ToolbarBlockOptionsComponent_Factory(__ngFactoryType__) {
-      return new (__ngFactoryType__ || ToolbarBlockOptionsComponent)();
-    };
-    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineComponent"]({
-      type: ToolbarBlockOptionsComponent,
-      selectors: [["toolbar-block-options"]],
-      inputs: {
-        blockOptionActions: [1, "blockOptionActions"]
-      },
-      outputs: {
-        handleActionEmitter: "handleAction",
-        moveBlockPositionEmitter: "moveBlockPosition"
-      },
-      decls: 12,
-      vars: 0,
-      consts: [[1, "actions-panel"], ["matRipple", "", 1, "action-btn", 3, "click"], ["matRipple", "", 1, "action-btn"], [3, "class"]],
-      template: function ToolbarBlockOptionsComponent_Template(rf, ctx) {
-        if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 0)(1, "div", 1);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarBlockOptionsComponent_Template_div_click_1_listener() {
-            return ctx.movePosition(ctx.Position.UP);
-          });
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](2, "mat-icon");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](3, "arrow_upward");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](4, "div", 1);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarBlockOptionsComponent_Template_div_click_4_listener() {
-            return ctx.movePosition(ctx.Position.DELETE);
-          });
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](5, "mat-icon");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](6, "delete");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](7, "div", 1);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarBlockOptionsComponent_Template_div_click_7_listener() {
-            return ctx.movePosition(ctx.Position.DOWN);
-          });
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](8, "mat-icon");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](9, "arrow_downward");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeaterCreate"](10, ToolbarBlockOptionsComponent_For_11_Template, 4, 1, "div", 2, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeaterTrackByIndex"]);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-        }
-        if (rf & 2) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](10);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeater"](ctx.blockOptionActions());
-        }
-      },
-      dependencies: [_angular_material_icon__WEBPACK_IMPORTED_MODULE_4__.MatIcon, _angular_material_core__WEBPACK_IMPORTED_MODULE_3__.MatRipple],
-      styles: ["[_nghost-%COMP%]   .actions-panel[_ngcontent-%COMP%]{display:flex;flex-direction:row;flex-wrap:wrap;gap:1px;width:128px;max-height:128px;border-radius:4px;overflow:auto;background:var(--mat-sys-secondary);box-shadow:var(--mat-sys-level5)}[_nghost-%COMP%]   .actions-panel[_ngcontent-%COMP%]   .action-btn[_ngcontent-%COMP%]{cursor:pointer;width:42px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:4px;color:var(--mat-sys-on-secondary);background:var(--mat-sys-secondary)}[_nghost-%COMP%]   .actions-panel[_ngcontent-%COMP%]   .action-btn[_ngcontent-%COMP%]:hover, [_nghost-%COMP%]   .actions-panel[_ngcontent-%COMP%]   .action-btn[_ngcontent-%COMP%]:focus{color:var(--mat-sys-secondary);background:var(--mat-sys-on-secondary)}"]
-    });
-  }
-  return ToolbarBlockOptionsComponent;
-})();
-(() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && void 0;
-})();
-let ToolbarBlocksComponent = /*#__PURE__*/(() => {
-  class ToolbarBlocksComponent {
-    addBlockEmitter = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.output)({
-      alias: 'addBlock'
-    });
-    supportedBlocks = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.input)([], ...(ngDevMode ? [{
-      debugName: "supportedBlocks"
-    }] : []));
-    supportedBlocks$ = (0,_angular_core_rxjs_interop__WEBPACK_IMPORTED_MODULE_8__.toObservable)(this.supportedBlocks);
-    blockCtrl = new _angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormControl([]);
-    filter$ = this.blockCtrl.valueChanges.pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.startWith)(''));
-    filteredBlocks$ = (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.combineLatest)([this.supportedBlocks$, this.filter$]).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(([blocks, filterString]) => {
-      if (typeof filterString !== 'string') filterString = '';
-      filterString = filterString.replace(/\\/g, '');
-      const pattern = filterString?.split('').map(v => `(?=.*${v})`).join('');
-      const regex = new RegExp(`${pattern}`, 'gi');
-      // return blocks.filter(block => regex.exec(block));
-      return blocks.filter(block => block.name.match(regex));
-    }));
-    addBlock(block) {
-      this.addBlockEmitter.emit(block?.component);
-    }
-    static ɵfac = function ToolbarBlocksComponent_Factory(__ngFactoryType__) {
-      return new (__ngFactoryType__ || ToolbarBlocksComponent)();
-    };
-    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineComponent"]({
-      type: ToolbarBlocksComponent,
-      selectors: [["toolbar-blocks"]],
-      inputs: {
-        supportedBlocks: [1, "supportedBlocks"]
-      },
-      outputs: {
-        addBlockEmitter: "addBlock"
-      },
-      decls: 7,
-      vars: 5,
-      consts: [[1, "block-list-container"], ["appearance", "fill", "color", "accent"], ["matInput", "", 1, "filter-text", 3, "formControl", "autofocus"], [1, "block-list-panel"], ["matRipple", "", "mat-list-item", ""], ["matRipple", "", "mat-list-item", "", 3, "click"]],
-      template: function ToolbarBlocksComponent_Template(rf, ctx) {
-        if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 0)(1, "mat-form-field", 1)(2, "mat-label");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](3, "Filter");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](4, "input", 2);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditionalCreate"](5, ToolbarBlocksComponent_Conditional_5_Template, 3, 1, "mat-list", 3);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](6, "async");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-        }
-        if (rf & 2) {
-          let tmp_2_0;
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("formControl", ctx.blockCtrl)("autofocus", true);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditional"]((tmp_2_0 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](6, 3, ctx.filteredBlocks$)) ? 5 : -1, tmp_2_0);
-        }
-      },
-      dependencies: [_angular_material_form_field__WEBPACK_IMPORTED_MODULE_9__.MatFormField, _angular_material_input__WEBPACK_IMPORTED_MODULE_10__.MatInput, _angular_material_list__WEBPACK_IMPORTED_MODULE_11__.MatList, _angular_material_list__WEBPACK_IMPORTED_MODULE_11__.MatListItem, _angular_material_core__WEBPACK_IMPORTED_MODULE_3__.MatRipple, _angular_material_form_field__WEBPACK_IMPORTED_MODULE_9__.MatLabel, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.ReactiveFormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.DefaultValueAccessor, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormControlDirective, _angular_common__WEBPACK_IMPORTED_MODULE_7__.AsyncPipe],
-      styles: ["[_nghost-%COMP%]   .mat-mdc-list-base[_ngcontent-%COMP%]{padding-top:0;margin-top:-14px}[_nghost-%COMP%]   .block-list-container[_ngcontent-%COMP%]{border-radius:4px;background:var(--mat-sys-secondary-container);box-shadow:var(--mat-sys-level5)}[_nghost-%COMP%]   .block-list-panel[_ngcontent-%COMP%]{max-width:280px;max-height:240px;border-bottom-left-radius:4px;border-bottom-right-radius:4px;overflow:auto;color:var(--mat-sys-on-secondary-container)}[_nghost-%COMP%]   mat-list-item[_ngcontent-%COMP%]{cursor:pointer;-webkit-user-select:none;user-select:none}[_nghost-%COMP%]   mat-list-item[_ngcontent-%COMP%]:hover, [_nghost-%COMP%]   mat-list-item[_ngcontent-%COMP%]:focus{background:var(--mat-sys-surface-bright)}"]
-    });
-  }
-  return ToolbarBlocksComponent;
-})();
-(() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && void 0;
-})();
-let ToolbarComponent = /*#__PURE__*/(() => {
-  class ToolbarComponent {
-    componentContextPositionIndex = _angular_core__WEBPACK_IMPORTED_MODULE_0__.input.required(...(ngDevMode ? [{
-      debugName: "componentContextPositionIndex"
-    }] : []));
-    supportedBlocks = _angular_core__WEBPACK_IMPORTED_MODULE_0__.input.required(...(ngDevMode ? [{
-      debugName: "supportedBlocks"
-    }] : []));
-    blockOptionActions = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.input)(...(ngDevMode ? [undefined, {
-      debugName: "blockOptionActions"
-    }] : []));
-    actionCallback = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.input)(() => () => {}, ...(ngDevMode ? [{
-      debugName: "actionCallback"
-    }] : []));
-    formControlName = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.input)(...(ngDevMode ? [undefined, {
-      debugName: "formControlName"
-    }] : []));
-    addBlockCallback = _angular_core__WEBPACK_IMPORTED_MODULE_0__.input.required(...(ngDevMode ? [{
-      debugName: "addBlockCallback"
-    }] : []));
-    moveBlockPositionCallback = _angular_core__WEBPACK_IMPORTED_MODULE_0__.input.required(...(ngDevMode ? [{
-      debugName: "moveBlockPositionCallback"
-    }] : []));
-    openBlocks = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.signal)(false, ...(ngDevMode ? [{
-      debugName: "openBlocks"
-    }] : []));
-    openBlocksOption = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.signal)(false, ...(ngDevMode ? [{
-      debugName: "openBlocksOption"
-    }] : []));
-    openBlocksList() {
-      this.openBlocks.update(prev => !prev);
-    }
-    openBlockOptionList() {
-      this.openBlocksOption.update(prev => !prev);
-    }
-    moveBlockPosition(action) {
-      this.closeLists();
-      this.moveBlockPositionCallback()(action, this.componentContextPositionIndex());
-    }
-    handleAction(action) {
-      this.closeLists();
-      this.actionCallback()(action);
-    }
-    addBlock(block) {
-      this.closeLists();
-      (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.firstValueFrom)(this.addBlockCallback()(block, this.componentContextPositionIndex()));
-    }
-    closeLists() {
-      this.openBlocks.set(false);
-      this.openBlocksOption.set(false);
-    }
-    static ɵfac = function ToolbarComponent_Factory(__ngFactoryType__) {
-      return new (__ngFactoryType__ || ToolbarComponent)();
-    };
-    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineComponent"]({
-      type: ToolbarComponent,
-      selectors: [["toolbar"]],
-      inputs: {
-        componentContextPositionIndex: [1, "componentContextPositionIndex"],
-        supportedBlocks: [1, "supportedBlocks"],
-        blockOptionActions: [1, "blockOptionActions"],
-        actionCallback: [1, "actionCallback"],
-        formControlName: [1, "formControlName"],
-        addBlockCallback: [1, "addBlockCallback"],
-        moveBlockPositionCallback: [1, "moveBlockPositionCallback"]
-      },
-      decls: 11,
-      vars: 11,
-      consts: [["blockListTigger", "cdkOverlayOrigin"], ["blockOptionListTigger", "cdkOverlayOrigin"], [1, "toolbar-buttons-container"], ["cdkOverlayOrigin", "", "matRipple", "", 1, "toolbar-buttons", 3, "click"], ["cdkDragHandle", "", "cdkOverlayOrigin", "", "matRipple", "", 1, "toolbar-buttons", 3, "click"], ["cdkConnectedOverlay", "", 3, "overlayOutsideClick", "cdkConnectedOverlayOrigin", "cdkConnectedOverlayOpen", "cdkConnectedOverlayHasBackdrop", "cdkConnectedOverlayOffsetY", "cdkConnectedOverlayBackdropClass"], ["cdkConnectedOverlay", "", 3, "overlayOutsideClick", "cdkConnectedOverlayOrigin", "cdkConnectedOverlayOpen", "cdkConnectedOverlayHasBackdrop", "cdkConnectedOverlayOffsetX", "cdkConnectedOverlayOffsetY", "cdkConnectedOverlayBackdropClass"], [3, "addBlock", "supportedBlocks"], [3, "handleAction", "moveBlockPosition", "blockOptionActions"]],
-      template: function ToolbarComponent_Template(rf, ctx) {
-        if (rf & 1) {
-          const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 2)(1, "div", 3, 0);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarComponent_Template_div_click_1_listener() {
-            _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r1);
-            return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx.openBlocksList());
-          });
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](3, "mat-icon");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](4, "add");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](5, "div", 4, 1);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarComponent_Template_div_click_5_listener() {
-            _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r1);
-            return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx.openBlockOptionList());
-          });
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](7, "mat-icon");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](8, "drag_indicator");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()()();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](9, ToolbarComponent_ng_template_9_Template, 1, 1, "ng-template", 5);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("overlayOutsideClick", function ToolbarComponent_Template_ng_template_overlayOutsideClick_9_listener() {
-            _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r1);
-            return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx.openBlocks.set(false));
-          });
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](10, ToolbarComponent_ng_template_10_Template, 1, 1, "ng-template", 6);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("overlayOutsideClick", function ToolbarComponent_Template_ng_template_overlayOutsideClick_10_listener() {
-            _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r1);
-            return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx.openBlocksOption.set(false));
-          });
-        }
-        if (rf & 2) {
-          const blockListTigger_r5 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](2);
-          const blockOptionListTigger_r6 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](6);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](9);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("cdkConnectedOverlayOrigin", blockListTigger_r5)("cdkConnectedOverlayOpen", ctx.openBlocks())("cdkConnectedOverlayHasBackdrop", true)("cdkConnectedOverlayOffsetY", 15)("cdkConnectedOverlayBackdropClass", "cdk-overlay-transparent-backdrop");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("cdkConnectedOverlayOrigin", blockOptionListTigger_r6)("cdkConnectedOverlayOpen", ctx.openBlocksOption())("cdkConnectedOverlayHasBackdrop", true)("cdkConnectedOverlayOffsetX", -49)("cdkConnectedOverlayOffsetY", 15)("cdkConnectedOverlayBackdropClass", "cdk-overlay-transparent-backdrop");
-        }
-      },
-      dependencies: [_angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_5__.CdkDragHandle, _angular_material_icon__WEBPACK_IMPORTED_MODULE_4__.MatIcon, _angular_material_core__WEBPACK_IMPORTED_MODULE_3__.MatRipple, _angular_cdk_overlay__WEBPACK_IMPORTED_MODULE_6__.OverlayModule, _angular_cdk_overlay__WEBPACK_IMPORTED_MODULE_6__.CdkConnectedOverlay, _angular_cdk_overlay__WEBPACK_IMPORTED_MODULE_6__.CdkOverlayOrigin, ToolbarBlockOptionsComponent, ToolbarBlocksComponent],
-      styles: ["[_nghost-%COMP%]   .toolbar-buttons-container[_ngcontent-%COMP%]{position:relative;display:flex;gap:10px}[_nghost-%COMP%]   .toolbar-buttons[_ngcontent-%COMP%]{cursor:pointer;width:30px;height:30px;display:flex;justify-content:center;align-items:center;border-radius:4px;margin-bottom:14px;-webkit-user-select:none;user-select:none;color:var(--mat-sys-on-tertiary-container);background:var(--mat-sys-tertiary-container);box-shadow:var(--mat-sys-level2)}[_nghost-%COMP%]   .toolbar-buttons[_ngcontent-%COMP%]:hover, [_nghost-%COMP%]   .toolbar-buttons[_ngcontent-%COMP%]:focus{background:var(--mat-sys-surface-bright)}@media(min-width:768px){[_nghost-%COMP%]{position:absolute;margin-left:-80px;top:0}}"]
-    });
-  }
-  return ToolbarComponent;
-})();
-(() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && void 0;
-})();
 let BlockMovementService = /*#__PURE__*/(() => {
   class BlockMovementService {
     componentRefMap = new Map();
+    count = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.signal)(0, ...(ngDevMode ? [{
+      debugName: "count"
+    }] : []));
     clearComponentRefs() {
+      this.count.set(0);
       this.componentRefMap.clear();
     }
     getNgxEditorJsBlocks() {
-      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.of)(Array.from(this.componentRefMap.values()));
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.of)(Array.from(this.componentRefMap.values()));
     }
     newComponentAttached(componentRef) {
-      this.componentRefMap.set(componentRef.instance, componentRef);
+      this.componentRefMap.set(componentRef.instance.formControlName(), componentRef);
+      this.count.set(this.componentRefMap.size);
     }
     updateComponentIndices(ngxEditor) {
-      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.from)(this.componentRefMap.values()).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.tap)(componentRef => componentRef.setInput('sortIndex', ngxEditor.indexOf(componentRef.hostView))));
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.from)(this.componentRefMap.values()).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.tap)(componentRef => componentRef.setInput('sortIndex', ngxEditor.indexOf(componentRef.hostView))));
     }
     moveBlockComponentPosition(ngxEditor, action, index) {
-      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.of)(Array.from(this.componentRefMap.values())).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(componentRefs => componentRefs.find(componentRef => ngxEditor.indexOf(componentRef.hostView) === index - 1)), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.filter)(componentRef => !!componentRef), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(componentRef => ({
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.of)(Array.from(this.componentRefMap.values())).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(componentRefs => componentRefs.find(componentRef => ngxEditor.indexOf(componentRef.hostView) === index - 1)), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.filter)(componentRef => !!componentRef), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(componentRef => ({
         componentRef,
         totalComponents: ngxEditor.length - 1,
         currentIndex: ngxEditor.indexOf(componentRef.hostView),
         newIndex: index => action === MovePositionActions.UP ? index - 1 : index + 1
-      })), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(({
+      })), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(({
         componentRef,
         totalComponents,
         currentIndex,
@@ -1278,20 +1149,24 @@ let BlockMovementService = /*#__PURE__*/(() => {
         componentRef,
         currentIndex,
         newIndex: Math.max(0, Math.min(newIndex(currentIndex), totalComponents))
-      })), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.filter)(({
+      })), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.filter)(({
         currentIndex,
         newIndex
-      }) => currentIndex !== newIndex), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.tap)(({
+      }) => currentIndex !== newIndex), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.tap)(({
         componentRef,
         newIndex
       }) => {
         ngxEditor.move(componentRef.hostView, newIndex);
         componentRef.setInput('sortIndex', newIndex);
         componentRef.setInput('autofocus', true);
-      }), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.defaultIfEmpty)(false));
+      }), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.defaultIfEmpty)(false));
     }
     removeBlockComponent(ngxEditor, index, clear = false) {
-      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.of)(Array.from(this.componentRefMap.values())).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.filter)(componentRefs => clear || componentRefs.length !== 1), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(componentRefs => componentRefs.find(componentRef => ngxEditor.indexOf(componentRef.hostView) === index - 1)), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(componentRef => this.componentRefMap.delete(componentRef?.instance ?? {})), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.tap)(successful => successful && ngxEditor.remove(index - 1)), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.defaultIfEmpty)(false));
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.of)(Array.from(this.componentRefMap.values())).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.filter)(componentRefs => clear || componentRefs.length !== 1), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(componentRefs => componentRefs.find(componentRef => ngxEditor.indexOf(componentRef.hostView) === index - 1)), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(componentRef => {
+        if (!componentRef || !this.componentRefMap.delete(componentRef.instance.formControlName())) return false;
+        this.count.set(this.componentRefMap.size);
+        return true;
+      }), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.tap)(successful => successful && ngxEditor.remove(index - 1)), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.defaultIfEmpty)(false));
     }
     static ɵfac = function BlockMovementService_Factory(__ngFactoryType__) {
       return new (__ngFactoryType__ || BlockMovementService)();
@@ -1310,9 +1185,8 @@ let BlockMovementService = /*#__PURE__*/(() => {
 const createUID = () => Math.random().toString(36).substring(7);
 let EditorJsService = /*#__PURE__*/(() => {
   class EditorJsService {
-    formBuilder = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(_angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormBuilder);
+    formBuilder = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(_angular_forms__WEBPACK_IMPORTED_MODULE_2__.FormBuilder);
     blockMovementService = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(BlockMovementService);
-    componentRefMap = new Map();
     ngxEditor;
     formGroup = this.formBuilder.group({});
     // TODO - Handle this idiomatically
@@ -1320,23 +1194,18 @@ let EditorJsService = /*#__PURE__*/(() => {
       this.ngxEditor = ngxEditor;
     }
     getBlocks$() {
-      return new rxjs__WEBPACK_IMPORTED_MODULE_2__.Observable(observer => {
-        (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.lastValueFrom)(this.blockMovementService.getNgxEditorJsBlocks().pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(componentRefs => componentRefs.map(({
-          instance
-        }) => ({
-          blockId: instance.formControlName(),
-          sortIndex: instance.sortIndex(),
-          componentInstanceName: instance.componentInstanceName,
-          savedAction: instance.savedAction(),
-          dataClean: instance.formGroup().get(instance.formControlName())?.value
-        }))), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(blocks => blocks.sort((a, b) => a.sortIndex - b.sortIndex)))).then(blocks => {
-          observer.next(blocks);
-          observer.complete();
-        });
-      });
+      return this.blockMovementService.getNgxEditorJsBlocks().pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(refs => refs.map(({
+        instance
+      }) => ({
+        blockId: instance.formControlName(),
+        sortIndex: instance.sortIndex(),
+        componentInstanceName: instance.componentInstanceName,
+        savedAction: instance.savedAction(),
+        dataClean: instance.formGroup().get(instance.formControlName())?.value
+      })).sort((a, b) => a.sortIndex - b.sortIndex)));
     }
     createNgxEditorJsBlockWithComponent(blockComponent, componentContextPositionIndex) {
-      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.of)({
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.of)({
         blockId: createUID(),
         sortIndex: componentContextPositionIndex,
         componentInstanceName: blockComponent.name,
@@ -1348,13 +1217,13 @@ let EditorJsService = /*#__PURE__*/(() => {
       });
     }
     addBlockComponent(ngxEditorJsBlock, emitEvent = true) {
-      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.forkJoin)([this.createFormGroupControl(ngxEditorJsBlock, emitEvent), this.attachComponent(ngxEditorJsBlock), this.blockMovementService.updateComponentIndices(this.ngxEditor)]).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(() => void 0));
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.forkJoin)([this.createFormGroupControl(ngxEditorJsBlock, emitEvent), this.attachComponent(ngxEditorJsBlock), this.blockMovementService.updateComponentIndices(this.ngxEditor)]).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(() => void 0));
     }
     createFormGroupControl({
       blockId,
       dataClean
     }, emitEvent = true) {
-      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.of)(this.formBuilder.control(dataClean, [])).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.tap)(formControl => this.formGroup.addControl(blockId, formControl, {
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.of)(this.formBuilder.control(dataClean, [])).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.tap)(formControl => this.formGroup.addControl(blockId, formControl, {
         emitEvent
       })));
     }
@@ -1365,7 +1234,7 @@ let EditorJsService = /*#__PURE__*/(() => {
       savedAction,
       sortIndex: index
     }) {
-      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.of)(blockId).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(controlName => {
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.of)(blockId).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(controlName => {
         const componentRef = this.ngxEditor.createComponent(component, {
           index
         });
@@ -1380,23 +1249,29 @@ let EditorJsService = /*#__PURE__*/(() => {
       }));
     }
     determineMovePositionAction(action, index, formControlName) {
-      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.iif)(() => action === MovePositionActions.DELETE, this.removeBlockComponent(index, formControlName), this.blockMovementService.moveBlockComponentPosition(this.ngxEditor, action, index)).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.switchMap)(() => this.blockMovementService.updateComponentIndices(this.ngxEditor)));
+      const deleting = action === MovePositionActions.DELETE;
+      const change = deleting ? this.removeBlockComponent(index, formControlName) : this.blockMovementService.moveBlockComponentPosition(this.ngxEditor, action, index);
+      return change.pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.tap)(changed => {
+        if (changed && !deleting) this.formGroup.updateValueAndValidity();
+      }), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.switchMap)(() => this.blockMovementService.updateComponentIndices(this.ngxEditor)));
     }
     moveBlockComponentPosition(previousIndex, currentIndex) {
-      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.of)(this.ngxEditor.get(previousIndex)).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.filter)(viewRef => !!viewRef), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.tap)(viewRef => {
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.of)(this.ngxEditor.get(previousIndex)).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.filter)(viewRef => !!viewRef), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.tap)(viewRef => {
         this.ngxEditor.move(viewRef, currentIndex);
-      }), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.switchMap)(() => this.blockMovementService.updateComponentIndices(this.ngxEditor)), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.defaultIfEmpty)(false));
+      }), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.switchMap)(() => this.blockMovementService.updateComponentIndices(this.ngxEditor)), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.defaultIfEmpty)(false));
     }
     removeBlockComponent(index, formControlName, clear = false) {
-      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.combineLatest)([this.blockMovementService.removeBlockComponent(this.ngxEditor, index, clear), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.of)(this.formGroup.removeControl(formControlName, {
-        emitEvent: !clear
-      }))]);
+      return this.blockMovementService.removeBlockComponent(this.ngxEditor, index, clear).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.tap)(removed => {
+        if (removed) this.formGroup.removeControl(formControlName, {
+          emitEvent: !clear
+        });
+      }));
     }
     clearBlocks() {
-      return this.blockMovementService.getNgxEditorJsBlocks().pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.filter)(componentRefs => componentRefs.length > 0), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(componentRefs => componentRefs.sort((a, b) => a.instance.sortIndex() - b.instance.sortIndex())), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.mergeMap)(componentRefs => (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.forkJoin)(Array.from(componentRefs.values()).map(componentRef => this.removeBlockComponent(componentRef.instance.sortIndex() + 1, componentRef.instance.formControlName(), true)))), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.switchMap)(() => this.blockMovementService.updateComponentIndices(this.ngxEditor)), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.tap)(() => {
+      return this.blockMovementService.getNgxEditorJsBlocks().pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.filter)(componentRefs => componentRefs.length > 0), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(componentRefs => componentRefs.sort((a, b) => b.instance.sortIndex() - a.instance.sortIndex())), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.mergeMap)(componentRefs => (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.forkJoin)(Array.from(componentRefs.values()).map(componentRef => this.removeBlockComponent(componentRef.instance.sortIndex() + 1, componentRef.instance.formControlName(), true)))), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.switchMap)(() => this.blockMovementService.updateComponentIndices(this.ngxEditor)), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.tap)(() => {
         this.blockMovementService.clearComponentRefs();
         this.ngxEditor.clear();
-      }), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.defaultIfEmpty)(false));
+      }), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.defaultIfEmpty)(false));
     }
     static ɵfac = function EditorJsService_Factory(__ngFactoryType__) {
       return new (__ngFactoryType__ || EditorJsService)();
@@ -1414,46 +1289,13 @@ let EditorJsService = /*#__PURE__*/(() => {
 })();
 let ToolFabService = /*#__PURE__*/(() => {
   class ToolFabService {
-    ngxEditorJs2Service = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(NgxEditorJs2Service);
-    editorJsService = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(EditorJsService);
-    // I need to explain this in detail so the future me can understand this.
-    componentContext = new rxjs__WEBPACK_IMPORTED_MODULE_2__.BehaviorSubject(null);
-    toolbarComponentRef$ = (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.combineLatest)({
-      componentContext: this.componentContext.asObservable(),
-      supportedBlocks: this.ngxEditorJs2Service.supportedBlocks$
-    }).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.filter)(({
-      componentContext
-    }) => componentContext !== null), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.distinctUntilChanged)(({
-      componentContext: previous
-    }, {
-      componentContext: current
-    }) => previous.index !== current.index || previous.viewContainerRef !== current.viewContainerRef ? (previous.viewContainerRef.clear(), false) : true), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(({
-      componentContext,
-      supportedBlocks
-    }) => {
-      const {
-        index,
-        viewContainerRef,
-        blockOptionActions,
-        actionCallback,
-        formControlName
-      } = componentContext;
-      // TODO We will need to create a ToolbarBottomRailComponent to handle the mobile view
-      const componentRef = viewContainerRef.createComponent(ToolbarComponent);
-      componentRef.setInput('componentContextPositionIndex', index + 1);
-      componentRef.setInput('supportedBlocks', supportedBlocks);
-      componentRef.setInput('blockOptionActions', blockOptionActions);
-      componentRef.setInput('actionCallback', actionCallback);
-      componentRef.setInput('formControlName', formControlName);
-      componentRef.setInput('addBlockCallback', this.addBlock.bind(this));
-      componentRef.setInput('moveBlockPositionCallback', this.movePositionAction.bind(this));
-      return componentRef;
-    }));
-    addBlock(block, index) {
-      return this.editorJsService.createNgxEditorJsBlockWithComponent(block, index).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.switchMap)(block => this.editorJsService.addBlockComponent(block)));
-    }
-    movePositionAction(action, index, formControlName) {
-      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.lastValueFrom)(this.editorJsService.determineMovePositionAction(action, index, formControlName));
+    editor = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(EditorJsService);
+    blocks = (0,_angular_core_rxjs_interop__WEBPACK_IMPORTED_MODULE_3__.toSignal)((0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(NgxEditorJs2Service).supportedBlocks$, {
+      requireSync: true
+    });
+    addBlock = (block, index) => this.editor.createNgxEditorJsBlockWithComponent(block, index).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.switchMap)(value => this.editor.addBlockComponent(value)));
+    move(action, index, id) {
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.lastValueFrom)(this.editor.determineMovePositionAction(action, index, id));
     }
     static ɵfac = function ToolFabService_Factory(__ngFactoryType__) {
       return new (__ngFactoryType__ || ToolFabService)();
@@ -1469,10 +1311,302 @@ let ToolFabService = /*#__PURE__*/(() => {
 (() => {
   (typeof ngDevMode === "undefined" || ngDevMode) && void 0;
 })();
+const catalog = {
+  HeaderBlockComponent: ['Header', 'title'],
+  ParagraphBlockComponent: ['Paragraph', 'text_fields'],
+  NgxEditorJs2BlockquotesComponent: ['Blockquotes', 'format_quote'],
+  NgxEditorJs2PanelComponent: ['Panel', 'info'],
+  NgxEditorJs2CodemirrorComponent: ['CodeMirror', 'code'],
+  NgxEditorJs2ImageComponent: ['Image', 'image'],
+  NgxEditorJs2MermaidjsComponent: ['MermaidJS', 'device_hub'],
+  NgxEditorJs2MfeLoaderComponent: ['MFE Loader', 'apps'],
+  NgxEditorJs2PopQuizComponent: ['Pop Quiz', 'help']
+};
+function describeBlock(block) {
+  const [label, icon] = catalog[block.componentInstanceName] ?? [block.name, 'widgets'];
+  const rank = Object.keys(catalog).indexOf(block.componentInstanceName);
+  return {
+    ...block,
+    label,
+    icon,
+    rank: rank < 0 ? Infinity : rank
+  };
+}
+const labels = {
+  typescript: 'TypeScript',
+  javascript: 'JavaScript',
+  json: 'JSON',
+  css: 'CSS',
+  html: 'HTML',
+  'flex-start': 'Left',
+  'flex-end': 'Right',
+  'title-small': 'Title small',
+  'title-medium': 'Title medium',
+  'title-large': 'Title large'
+};
+function actionLabel({
+  action,
+  text
+}) {
+  return labels[action] ?? text ?? action.charAt(0).toUpperCase() + action.slice(1).replaceAll('-', ' ');
+}
+let ToolbarBlocksComponent = /*#__PURE__*/(() => {
+  class ToolbarBlocksComponent {
+    addBlockEmitter = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.output)({
+      alias: 'addBlock'
+    });
+    close = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.output)();
+    supportedBlocks = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.input)([], ...(ngDevMode ? [{
+      debugName: "supportedBlocks"
+    }] : []));
+    query = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.signal)('', ...(ngDevMode ? [{
+      debugName: "query"
+    }] : []));
+    search = _angular_core__WEBPACK_IMPORTED_MODULE_0__.viewChild.required('search');
+    matches = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.computed)(() => {
+      const term = this.query().trim().toLowerCase();
+      return this.supportedBlocks().map(describeBlock).filter(block => [block.name, block.label].some(name => name.toLowerCase().includes(term))).sort((a, b) => a.rank - b.rank);
+    }, ...(ngDevMode ? [{
+      debugName: "matches"
+    }] : []));
+    constructor() {
+      (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.afterNextRender)(() => this.search().nativeElement.focus());
+    }
+    chooseFirst(event) {
+      event.preventDefault();
+      const first = this.matches()[0];
+      if (first) this.addBlockEmitter.emit(first.component);
+    }
+    static ɵfac = function ToolbarBlocksComponent_Factory(__ngFactoryType__) {
+      return new (__ngFactoryType__ || ToolbarBlocksComponent)();
+    };
+    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineComponent"]({
+      type: ToolbarBlocksComponent,
+      selectors: [["toolbar-blocks"]],
+      viewQuery: function ToolbarBlocksComponent_Query(rf, ctx) {
+        if (rf & 1) {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵviewQuerySignal"](ctx.search, _c0, 5);
+        }
+        if (rf & 2) {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵqueryAdvance"]();
+        }
+      },
+      inputs: {
+        supportedBlocks: [1, "supportedBlocks"]
+      },
+      outputs: {
+        addBlockEmitter: "addBlock",
+        close: "close"
+      },
+      decls: 13,
+      vars: 1,
+      consts: [["search", ""], ["role", "dialog", "aria-label", "Insert block", "cdkTrapFocus", "", 1, "popup"], ["placeholder", "Filter blocks", "aria-label", "Filter blocks", 3, "input", "keydown.enter"], ["type", "button", "aria-label", "Close block picker", 3, "click"], [1, "grid"], ["type", "button"], ["role", "status"], ["type", "button", 3, "click"]],
+      template: function ToolbarBlocksComponent_Template(rf, ctx) {
+        if (rf & 1) {
+          const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "section", 1)(1, "header")(2, "mat-icon");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](3, "search");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](4, "input", 2, 0);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("input", function ToolbarBlocksComponent_Template_input_input_4_listener() {
+            _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r1);
+            const search_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](5);
+            return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx.query.set(search_r2.value));
+          })("keydown.enter", function ToolbarBlocksComponent_Template_input_keydown_enter_4_listener($event) {
+            _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r1);
+            return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx.chooseFirst($event));
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "button", 3);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarBlocksComponent_Template_button_click_6_listener() {
+            _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r1);
+            return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx.close.emit());
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](7, "mat-icon");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](8, "close");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](9, "div", 4);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeaterCreate"](10, ToolbarBlocksComponent_For_11_Template, 4, 2, "button", 5, _forTrack0, false, ToolbarBlocksComponent_ForEmpty_12_Template, 2, 0, "p", 6);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
+        }
+        if (rf & 2) {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](10);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeater"](ctx.matches());
+        }
+      },
+      dependencies: [_angular_material_icon__WEBPACK_IMPORTED_MODULE_5__.MatIcon, _angular_cdk_a11y__WEBPACK_IMPORTED_MODULE_8__.A11yModule, _angular_cdk_a11y__WEBPACK_IMPORTED_MODULE_8__.CdkTrapFocus],
+      styles: ["[_nghost-%COMP%]{display:block;min-width:0;color:var(--ngx-color-text, #152340);font:600 15px/1.35 var(--ngx-font-body, system-ui, sans-serif);--border: var(--ngx-rule-width, 1px) solid var(--ngx-color-border, #dadddc);--radius: var(--ngx-radius, 10px);--link: var(--ngx-color-secondary, #2148bd);--surface: var(--ngx-color-surface, #fff)}*[_ngcontent-%COMP%]{box-sizing:border-box}button[_ngcontent-%COMP%], select[_ngcontent-%COMP%], input[_ngcontent-%COMP%]{color:inherit;font:inherit;background:none;border:0;min-width:0}button[_ngcontent-%COMP%], select[_ngcontent-%COMP%]{cursor:pointer;border-radius:var(--radius)}button[_ngcontent-%COMP%]{display:inline-flex;justify-content:center;align-items:center;padding:6px;min-height:36px;min-width:36px;gap:8px}mat-icon[_ngcontent-%COMP%]{font-size:20px;width:20px;height:20px;flex:none}button[_ngcontent-%COMP%]:disabled{opacity:.4;cursor:default}button[_ngcontent-%COMP%]:enabled:hover, button[aria-pressed=true][_ngcontent-%COMP%], button[_ngcontent-%COMP%]:focus-visible{background:var(--ngx-color-tint, #e4ebfc);color:var(--ngx-color-text, #152340)}[data-ngx-theme=\"rewind-dark\"][_nghost-%COMP%]   button[_ngcontent-%COMP%]:is(:enabled:hover,[aria-pressed=true],:focus-visible), [data-ngx-theme=\"rewind-dark\"]   [_nghost-%COMP%]   button[_ngcontent-%COMP%]:is(:enabled:hover,[aria-pressed=true],:focus-visible){color:var(--ngx-color-deep, #201749)}[_ngcontent-%COMP%]:focus-visible{outline:2px solid var(--link);outline-offset:1px}.popup[_ngcontent-%COMP%]{background:var(--ngx-color-surface-high, #fff);border:var(--ngx-rule-width, 1px) solid var(--ngx-color-outline, #67728a);box-shadow:0 4px 12px #15234022;border-radius:var(--radius)}[data-ngx-theme^=\"rewind\"][_nghost-%COMP%]   .popup[_ngcontent-%COMP%], [data-ngx-theme^=\"rewind\"]   [_nghost-%COMP%]   .popup[_ngcontent-%COMP%]{box-shadow:var(--ngx-depth)}", "section[_ngcontent-%COMP%]{width:min(844px,calc(100vw - 32px));max-height:min(480px,75dvh);overflow:auto}header[_ngcontent-%COMP%]{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:var(--border)}input[_ngcontent-%COMP%]{flex:1;font-weight:400;font-size:16px}input[_ngcontent-%COMP%]::placeholder{color:var(--ngx-color-muted, #45546b)}.grid[_ngcontent-%COMP%]{padding:16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;min-height:244px;align-content:start}@media(max-width:640px){.grid[_ngcontent-%COMP%]{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:430px){.grid[_ngcontent-%COMP%]{grid-template-columns:minmax(0,1fr)}}.grid[_ngcontent-%COMP%]   p[_ngcontent-%COMP%]{grid-column:1 / -1}section[_ngcontent-%COMP%]:has(input:focus)   .grid[_ngcontent-%COMP%]:not(:hover)   button[_ngcontent-%COMP%]:first-child{background:var(--ngx-color-tint, #e4ebfc);color:var(--ngx-color-text, #152340)}[data-ngx-theme=\"rewind-dark\"][_nghost-%COMP%]   section[_ngcontent-%COMP%]:has(input:focus)   .grid[_ngcontent-%COMP%]:not(:hover)   button[_ngcontent-%COMP%]:first-child, [data-ngx-theme=\"rewind-dark\"]   [_nghost-%COMP%]   section[_ngcontent-%COMP%]:has(input:focus)   .grid[_ngcontent-%COMP%]:not(:hover)   button[_ngcontent-%COMP%]:first-child{color:var(--ngx-color-deep, #201749)}section[_ngcontent-%COMP%]:has(input:focus)   .grid[_ngcontent-%COMP%]:not(:hover)   button[_ngcontent-%COMP%]:first-child   mat-icon[_ngcontent-%COMP%]{color:inherit}.grid[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]{justify-content:flex-start;padding:12px 16px;gap:16px;min-height:64px;overflow-wrap:anywhere}.grid[_ngcontent-%COMP%]   mat-icon[_ngcontent-%COMP%]{color:var(--link);font-size:24px;width:24px;height:24px}.grid[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]:is(:hover,:focus-visible)   mat-icon[_ngcontent-%COMP%]{color:inherit}"]
+    });
+  }
+  return ToolbarBlocksComponent;
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && void 0;
+})();
+let ToolbarComponent = /*#__PURE__*/(() => {
+  class ToolbarComponent {
+    host = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(_angular_core__WEBPACK_IMPORTED_MODULE_0__.ElementRef);
+    trigger = _angular_core__WEBPACK_IMPORTED_MODULE_0__.viewChild.required('add');
+    Position = MovePositionActions;
+    componentContextPositionIndex = _angular_core__WEBPACK_IMPORTED_MODULE_0__.input.required(...(ngDevMode ? [{
+      debugName: "componentContextPositionIndex"
+    }] : []));
+    supportedBlocks = _angular_core__WEBPACK_IMPORTED_MODULE_0__.input.required(...(ngDevMode ? [{
+      debugName: "supportedBlocks"
+    }] : []));
+    blockOptionActions = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.input)([], ...(ngDevMode ? [{
+      debugName: "blockOptionActions"
+    }] : []));
+    actionCallback = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.input)(() => () => {}, ...(ngDevMode ? [{
+      debugName: "actionCallback"
+    }] : []));
+    addBlockCallback = _angular_core__WEBPACK_IMPORTED_MODULE_0__.input.required(...(ngDevMode ? [{
+      debugName: "addBlockCallback"
+    }] : []));
+    moveBlockPositionCallback = _angular_core__WEBPACK_IMPORTED_MODULE_0__.input.required(...(ngDevMode ? [{
+      debugName: "moveBlockPositionCallback"
+    }] : []));
+    blockType = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.input)(...(ngDevMode ? [undefined, {
+      debugName: "blockType"
+    }] : []));
+    selected = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.input)(...(ngDevMode ? [undefined, {
+      debugName: "selected"
+    }] : []));
+    count = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.input)(0, ...(ngDevMode ? [{
+      debugName: "count"
+    }] : []));
+    openBlocks = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.signal)(false, ...(ngDevMode ? [{
+      debugName: "openBlocks"
+    }] : []));
+    describe = actionLabel;
+    label = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.computed)(() => {
+      const block = this.supportedBlocks().find(item => item.componentInstanceName === this.blockType());
+      return block ? describeBlock(block).label : 'Block';
+    }, ...(ngDevMode ? [{
+      debugName: "label"
+    }] : []));
+    showPresets = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.computed)(() => ['HeaderBlockComponent', 'NgxEditorJs2PanelComponent', 'NgxEditorJs2CodemirrorComponent'].includes(this.blockType() ?? ''), ...(ngDevMode ? [{
+      debugName: "showPresets"
+    }] : []));
+    commands = [['justifyLeft', 'format_align_left', 'Align left'], ['justifyCenter', 'format_align_center', 'Center'], ['justifyRight', 'format_align_right', 'Align right'], ['justifyFull', 'format_align_justify', 'Justify'], ['insertUnorderedList', 'format_list_bulleted', 'Bulleted list'], ['insertOrderedList', 'format_list_numbered', 'Numbered list']];
+    format(command) {
+      const editor = this.host.nativeElement.closest('.ngx-editor-js2-block')?.querySelector('[contenteditable]');
+      if (!editor) return;
+      editor.focus();
+      document.execCommand(command);
+      // Angular strips inline style attributes when rendering saved rich text.
+      for (const element of [editor, ...editor.querySelectorAll('[style]')]) {
+        if (!element.style.textAlign) continue;
+        const alignment = element.style.textAlign;
+        element.style.removeProperty('text-align');
+        if (element === editor) {
+          const wrapper = document.createElement('div');
+          wrapper.setAttribute('align', alignment);
+          wrapper.append(...editor.childNodes);
+          editor.append(wrapper);
+        } else element.setAttribute('align', alignment);
+      }
+      editor.dispatchEvent(new Event('input', {
+        bubbles: true
+      }));
+    }
+    move(action) {
+      void this.moveBlockPositionCallback()(action, this.componentContextPositionIndex());
+    }
+    handleAction(action) {
+      this.actionCallback()(action);
+    }
+    addBlock(block) {
+      this.openBlocks.set(false);
+      void (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.firstValueFrom)(this.addBlockCallback()(block, this.componentContextPositionIndex()));
+    }
+    close() {
+      this.openBlocks.set(false);
+      this.trigger().nativeElement.focus();
+    }
+    static ɵfac = function ToolbarComponent_Factory(__ngFactoryType__) {
+      return new (__ngFactoryType__ || ToolbarComponent)();
+    };
+    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineComponent"]({
+      type: ToolbarComponent,
+      selectors: [["toolbar"]],
+      viewQuery: function ToolbarComponent_Query(rf, ctx) {
+        if (rf & 1) {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵviewQuerySignal"](ctx.trigger, _c1, 5);
+        }
+        if (rf & 2) {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵqueryAdvance"]();
+        }
+      },
+      inputs: {
+        componentContextPositionIndex: [1, "componentContextPositionIndex"],
+        supportedBlocks: [1, "supportedBlocks"],
+        blockOptionActions: [1, "blockOptionActions"],
+        actionCallback: [1, "actionCallback"],
+        addBlockCallback: [1, "addBlockCallback"],
+        moveBlockPositionCallback: [1, "moveBlockPositionCallback"],
+        blockType: [1, "blockType"],
+        selected: [1, "selected"],
+        count: [1, "count"]
+      },
+      decls: 12,
+      vars: 10,
+      consts: [["add", "", "origin", "cdkOverlayOrigin"], ["style", ""], ["role", "group", 1, "bar"], ["type", "button", "cdkOverlayOrigin", "", "aria-label", "Add block below", "title", "Add block below", "aria-haspopup", "dialog", 3, "click"], ["cdkDragHandle", "", "title", "Drag to reorder", 1, "grip"], [1, "presets"], ["cdkConnectedOverlay", "", "cdkConnectedOverlayBackdropClass", "cdk-overlay-transparent-backdrop", 3, "backdropClick", "overlayKeydown", "detach", "cdkConnectedOverlayOrigin", "cdkConnectedOverlayOpen", "cdkConnectedOverlayHasBackdrop", "cdkConnectedOverlayPush", "cdkConnectedOverlayViewportMargin", "cdkConnectedOverlayOffsetY"], [1, "name"], ["aria-label", "Block style"], [1, "formats"], [1, "moves"], ["type", "button", "aria-label", "Move up", "title", "Move up", 3, "click", "disabled"], ["type", "button", "aria-label", "Move down", "title", "Move down", 3, "click", "disabled"], ["type", "button", "aria-label", "Delete block", "title", "Delete block", 1, "delete", 3, "click", "disabled"], ["aria-label", "Block style", 3, "change"], [3, "value", "selected"], ["type", "button", 3, "title"], ["type", "button", 3, "mousedown", "click", "title"], ["type", "button"], ["type", "button", 3, "click"], [3, "close", "addBlock", "supportedBlocks"]],
+      template: function ToolbarComponent_Template(rf, ctx) {
+        if (rf & 1) {
+          const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 2)(1, "button", 3, 0);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarComponent_Template_button_click_1_listener() {
+            _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r1);
+            return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx.openBlocks.set(true));
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](4, "mat-icon");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](5, "add");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "span", 4)(7, "mat-icon");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](8, "drag_indicator");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditionalCreate"](9, ToolbarComponent_Conditional_9_Template, 14, 6);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditionalCreate"](10, ToolbarComponent_Conditional_10_Template, 3, 0, "div", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](11, ToolbarComponent_ng_template_11_Template, 1, 1, "ng-template", 6);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("backdropClick", function ToolbarComponent_Template_ng_template_backdropClick_11_listener() {
+            _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r1);
+            return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx.close());
+          })("overlayKeydown", function ToolbarComponent_Template_ng_template_overlayKeydown_11_listener($event) {
+            _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r1);
+            return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"]($event.key === "Escape" && ctx.close());
+          })("detach", function ToolbarComponent_Template_ng_template_detach_11_listener() {
+            _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r1);
+            return _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵresetView"](ctx.openBlocks.set(false));
+          });
+        }
+        if (rf & 2) {
+          const origin_r12 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](3);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵattribute"]("aria-label", ctx.label() + " tools");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵattribute"]("aria-expanded", ctx.openBlocks());
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](8);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditional"](ctx.blockType() ? 9 : -1);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditional"](ctx.showPresets() ? 10 : -1);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("cdkConnectedOverlayOrigin", origin_r12)("cdkConnectedOverlayOpen", ctx.openBlocks())("cdkConnectedOverlayHasBackdrop", true)("cdkConnectedOverlayPush", true)("cdkConnectedOverlayViewportMargin", 12)("cdkConnectedOverlayOffsetY", 8);
+        }
+      },
+      dependencies: [_angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_6__.CdkDragHandle, _angular_material_icon__WEBPACK_IMPORTED_MODULE_5__.MatIcon, _angular_cdk_overlay__WEBPACK_IMPORTED_MODULE_7__.OverlayModule, _angular_cdk_overlay__WEBPACK_IMPORTED_MODULE_7__.CdkConnectedOverlay, _angular_cdk_overlay__WEBPACK_IMPORTED_MODULE_7__.CdkOverlayOrigin, ToolbarBlocksComponent],
+      styles: [_c2, "[_nghost-%COMP%]{order:-1;margin-bottom:18px;container-type:inline-size}.bar[_ngcontent-%COMP%], .presets[_ngcontent-%COMP%], .moves[_ngcontent-%COMP%], .formats[_ngcontent-%COMP%], .grip[_ngcontent-%COMP%]{display:flex;align-items:center;flex-wrap:wrap}.bar[_ngcontent-%COMP%]{background:var(--ngx-color-surface-low, #eef1f8);min-height:54px;padding:6px 8px;gap:4px;border:var(--border);border-radius:var(--radius);color:var(--ngx-color-muted, #45546b)}.bar[_ngcontent-%COMP%] > button[_ngcontent-%COMP%]{color:var(--link)}.grip[_ngcontent-%COMP%]{cursor:grab;touch-action:none;padding:6px 10px 6px 4px;border-right:var(--border)}.name[_ngcontent-%COMP%]{color:var(--ngx-color-text, #152340);padding-inline:12px;min-width:20%}select[_ngcontent-%COMP%], .presets[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]{background:var(--surface);border:var(--border);color:var(--ngx-color-text, #152340);padding:6px 12px}select[_ngcontent-%COMP%]{min-height:38px;width:min(186px,26%)}.moves[_ngcontent-%COMP%]{margin-left:auto;gap:6px}.delete[_ngcontent-%COMP%]{color:var(--ngx-color-error, #ad2539)}.presets[_ngcontent-%COMP%]{gap:8px;margin-top:12px}.presets[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]{flex:0 1 126px}.presets[_ngcontent-%COMP%]   button[aria-pressed=true][_ngcontent-%COMP%]{background:var(--ngx-color-tint, #e4ebfc)}.presets[_ngcontent-%COMP%]   button[aria-pressed=true][_ngcontent-%COMP%]{border-color:var(--link)}@container (max-width:795px){.formats[_ngcontent-%COMP%]{order:1;flex-basis:100%}}@container (max-width:560px){.name[_ngcontent-%COMP%]{min-width:0;padding-inline:4px}select[_ngcontent-%COMP%]{order:1;flex:1 0 100%}.presets[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]{flex:1 0 28%}.moves[_ngcontent-%COMP%]{gap:0}}"]
+    });
+  }
+  return ToolbarComponent;
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && void 0;
+})();
 let ToolbarFabDirective = /*#__PURE__*/(() => {
   class ToolbarFabDirective {
-    toolFabService = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(ToolFabService);
-    viewContainerRef = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(_angular_core__WEBPACK_IMPORTED_MODULE_0__.ViewContainerRef);
+    tools = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(ToolFabService);
+    container = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(_angular_core__WEBPACK_IMPORTED_MODULE_0__.ViewContainerRef);
     autofocus = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.input)(...(ngDevMode ? [undefined, {
       debugName: "autofocus"
     }] : []));
@@ -1485,21 +1619,27 @@ let ToolbarFabDirective = /*#__PURE__*/(() => {
     componentContextPositionIndex = _angular_core__WEBPACK_IMPORTED_MODULE_0__.input.required(...(ngDevMode ? [{
       debugName: "componentContextPositionIndex"
     }] : []));
-    formControlName = _angular_core__WEBPACK_IMPORTED_MODULE_0__.input.required(...(ngDevMode ? [{
+    formControlName = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.input)(...(ngDevMode ? [undefined, {
       debugName: "formControlName"
     }] : []));
-    onMouseEnter() {
-      this.toolFabService.componentContext.next({
-        viewContainerRef: this.viewContainerRef,
-        blockOptionActions: this.blockOptionActions() ?? [],
-        actionCallback: this.actionCallback(),
-        index: this.componentContextPositionIndex(),
-        formControlName: this.formControlName()
-      });
-    }
+    blockId = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.input)(...(ngDevMode ? [undefined, {
+      debugName: "blockId"
+    }] : []));
     constructor() {
+      // Keep the same view and focus when a block moves or its style changes.
+      const toolbar = this.container.createComponent(ToolbarComponent);
+      toolbar.setInput('addBlockCallback', this.tools.addBlock);
+      toolbar.setInput('moveBlockPositionCallback', (action, index) => this.tools.move(action, index, this.blockId() ?? this.formControlName()));
       (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.effect)(() => {
-        this.autofocus() && this.onMouseEnter();
+        const id = this.blockId() ?? this.formControlName();
+        const instance = this.tools.editor.blockMovementService.componentRefMap.get(id ?? '')?.instance;
+        toolbar.setInput('componentContextPositionIndex', this.componentContextPositionIndex() + 1);
+        toolbar.setInput('supportedBlocks', this.tools.blocks());
+        toolbar.setInput('blockOptionActions', this.blockOptionActions() ?? []);
+        toolbar.setInput('actionCallback', this.actionCallback());
+        toolbar.setInput('blockType', instance?.componentInstanceName);
+        toolbar.setInput('selected', instance?.savedAction());
+        toolbar.setInput('count', this.tools.editor.blockMovementService.count());
       });
     }
     static ɵfac = function ToolbarFabDirective_Factory(__ngFactoryType__) {
@@ -1508,19 +1648,13 @@ let ToolbarFabDirective = /*#__PURE__*/(() => {
     static ɵdir = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineDirective"]({
       type: ToolbarFabDirective,
       selectors: [["", "toolbarFab", ""]],
-      hostBindings: function ToolbarFabDirective_HostBindings(rf, ctx) {
-        if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("mouseenter", function ToolbarFabDirective_mouseenter_HostBindingHandler() {
-            return ctx.onMouseEnter();
-          });
-        }
-      },
       inputs: {
         autofocus: [1, "autofocus"],
         blockOptionActions: [1, "blockOptionActions"],
         actionCallback: [1, "actionCallback"],
         componentContextPositionIndex: [1, "componentContextPositionIndex"],
-        formControlName: [1, "formControlName"]
+        formControlName: [1, "formControlName"],
+        blockId: [1, "blockId"]
       }
     });
   }
@@ -1614,24 +1748,27 @@ let HeaderBlockComponent = /*#__PURE__*/(() => {
         formControlName: [1, "formControlName"],
         blockOptionActions: [1, "blockOptionActions"]
       },
-      features: [_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵHostDirectivesFeature"]([_angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_5__.CdkDrag])],
-      decls: 8,
-      vars: 2,
-      consts: [["sharedHeaderTemplate", ""], [3, "formGroup"], [4, "ngTemplateOutlet"], ["controlAccessor", "", "cleanPasteData", "", "contentEditable", "", "toolbarFab", "", 3, "defaultValue", "actionCallback", "blockOptionActions", "autofocus", "formControlName", "componentContextPositionIndex"]],
+      features: [_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵHostDirectivesFeature"]([_angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_6__.CdkDrag])],
+      decls: 9,
+      vars: 6,
+      consts: [["sharedHeaderTemplate", ""], ["toolbarFab", "", 3, "blockId", "actionCallback", "blockOptionActions", "componentContextPositionIndex"], [3, "formGroup"], [4, "ngTemplateOutlet"], ["controlAccessor", "", "cleanPasteData", "", "contentEditable", "", 3, "defaultValue", "autofocus", "formControlName"]],
       template: function HeaderBlockComponent_Template(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditionalCreate"](0, HeaderBlockComponent_Case_0_Template, 2, 1, "h1")(1, HeaderBlockComponent_Case_1_Template, 2, 1, "h2")(2, HeaderBlockComponent_Case_2_Template, 2, 1, "h3")(3, HeaderBlockComponent_Case_3_Template, 2, 1, "h4")(4, HeaderBlockComponent_Case_4_Template, 2, 1, "h5")(5, HeaderBlockComponent_Case_5_Template, 2, 1, "h6");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](6, HeaderBlockComponent_ng_template_6_Template, 1, 6, "ng-template", 1, 0, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplateRefExtractor"]);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementContainer"](0, 1);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditionalCreate"](1, HeaderBlockComponent_Case_1_Template, 2, 1, "h1")(2, HeaderBlockComponent_Case_2_Template, 2, 1, "h2")(3, HeaderBlockComponent_Case_3_Template, 2, 1, "h3")(4, HeaderBlockComponent_Case_4_Template, 2, 1, "h4")(5, HeaderBlockComponent_Case_5_Template, 2, 1, "h5")(6, HeaderBlockComponent_Case_6_Template, 2, 1, "h6");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](7, HeaderBlockComponent_ng_template_7_Template, 1, 3, "ng-template", 2, 0, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplateRefExtractor"]);
         }
         if (rf & 2) {
-          let tmp_1_0;
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditional"]((tmp_1_0 = ctx.savedAction()) === "h1" ? 0 : tmp_1_0 === "h2" ? 1 : tmp_1_0 === "h3" ? 2 : tmp_1_0 === "h4" ? 3 : tmp_1_0 === "h5" ? 4 : tmp_1_0 === "h6" ? 5 : -1);
+          let tmp_5_0;
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("blockId", ctx.formControlName())("actionCallback", ctx.actionCallbackBind)("blockOptionActions", ctx.blockOptionActions())("componentContextPositionIndex", ctx.sortIndex());
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditional"]((tmp_5_0 = ctx.savedAction()) === "h1" ? 1 : tmp_5_0 === "h2" ? 2 : tmp_5_0 === "h3" ? 3 : tmp_5_0 === "h4" ? 4 : tmp_5_0 === "h5" ? 5 : tmp_5_0 === "h6" ? 6 : -1);
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](6);
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("formGroup", ctx.formGroup());
         }
       },
-      dependencies: [_angular_forms__WEBPACK_IMPORTED_MODULE_1__.ReactiveFormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormGroupDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormControlName, ControlAccessorDirective, AutofocusDirective, ToolbarFabDirective, CleanPasteDataDirective, _angular_common__WEBPACK_IMPORTED_MODULE_7__.NgTemplateOutlet],
-      styles: ["[_nghost-%COMP%]{display:block;position:relative}[_nghost-%COMP%]   :is(h1[_ngcontent-%COMP%], h2[_ngcontent-%COMP%], h3[_ngcontent-%COMP%], h4[_ngcontent-%COMP%], h5[_ngcontent-%COMP%], h6[_ngcontent-%COMP%]){margin:0}[_nghost-%COMP%]   :is(h1[_ngcontent-%COMP%], h2[_ngcontent-%COMP%], h3[_ngcontent-%COMP%], h4[_ngcontent-%COMP%], h5[_ngcontent-%COMP%], h6[_ngcontent-%COMP%])   span[_ngcontent-%COMP%]{display:block;line-height:inherit}[_nghost-%COMP%]   h1[_ngcontent-%COMP%] > *[_ngcontent-%COMP%]{font:var(--mat-sys-display-large)}[_nghost-%COMP%]   h2[_ngcontent-%COMP%] > *[_ngcontent-%COMP%]{font:var(--mat-sys-display-medium)}[_nghost-%COMP%]   h3[_ngcontent-%COMP%] > *[_ngcontent-%COMP%]{font:var(--mat-sys-display-small)}[_nghost-%COMP%]   h4[_ngcontent-%COMP%] > *[_ngcontent-%COMP%]{font:var(--mat-sys-headline-large)}[_nghost-%COMP%]   h5[_ngcontent-%COMP%] > *[_ngcontent-%COMP%]{font:var(--mat-sys-headline-medium)}[_nghost-%COMP%]   h6[_ngcontent-%COMP%] > *[_ngcontent-%COMP%]{font:var(--mat-sys-headline-small)}"]
+      dependencies: [_angular_forms__WEBPACK_IMPORTED_MODULE_2__.ReactiveFormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_2__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_2__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_2__.FormGroupDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_2__.FormControlName, ControlAccessorDirective, AutofocusDirective, ToolbarFabDirective, CleanPasteDataDirective, _angular_common__WEBPACK_IMPORTED_MODULE_9__.NgTemplateOutlet],
+      styles: ["[_nghost-%COMP%]{display:block;min-width:0;overflow-wrap:anywhere;color:var(--ngx-color-text, #152340)}:is(h1[_ngcontent-%COMP%], h2[_ngcontent-%COMP%], h3[_ngcontent-%COMP%], h4[_ngcontent-%COMP%], h5[_ngcontent-%COMP%], h6[_ngcontent-%COMP%]){margin:0;font:400 var(--size) / 1.25 var(--ngx-font-heading, Georgia, serif)}h1[_ngcontent-%COMP%]{--size: 2.75rem}h2[_ngcontent-%COMP%]{--size: 2.5rem}h3[_ngcontent-%COMP%]{--size: 2rem}h4[_ngcontent-%COMP%]{--size: 1.75rem}h5[_ngcontent-%COMP%]{--size: 1.5rem}h6[_ngcontent-%COMP%]{--size: 1.25rem}[contenteditable][_ngcontent-%COMP%]{display:block;min-height:1.28em;font:inherit}[contenteditable][_ngcontent-%COMP%]:focus-visible{outline:2px solid var(--ngx-color-secondary, #2148bd);outline-offset:4px}[data-ngx-theme^=\"rewind\"][_nghost-%COMP%]   h2[_ngcontent-%COMP%], [data-ngx-theme^=\"rewind\"]   [_nghost-%COMP%]   h2[_ngcontent-%COMP%]{--size: 2.125rem;line-height:1.47}"]
     });
   }
   return HeaderBlockComponent;
@@ -1697,7 +1834,7 @@ let ParagraphBlockComponent = /*#__PURE__*/(() => {
         formControlName: [1, "formControlName"],
         blockOptionActions: [1, "blockOptionActions"]
       },
-      features: [_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵHostDirectivesFeature"]([_angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_5__.CdkDrag])],
+      features: [_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵHostDirectivesFeature"]([_angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_6__.CdkDrag])],
       decls: 2,
       vars: 8,
       consts: [[3, "formGroup"], ["controlAccessor", "", "contentEditable", "", "toolbarFab", "", "cleanPasteData", "", 3, "ngClass", "defaultValue", "actionCallback", "autofocus", "blockOptionActions", "formControlName", "componentContextPositionIndex"]],
@@ -1714,8 +1851,8 @@ let ParagraphBlockComponent = /*#__PURE__*/(() => {
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngClass", ctx.savedAction())("defaultValue", (tmp_2_0 = ctx.formGroup().get(ctx.formControlName())) == null ? null : tmp_2_0.value)("actionCallback", ctx.actionCallbackBind)("autofocus", ctx.autofocus())("blockOptionActions", ctx.blockOptionActions())("formControlName", ctx.formControlName())("componentContextPositionIndex", ctx.sortIndex());
         }
       },
-      dependencies: [_angular_forms__WEBPACK_IMPORTED_MODULE_1__.ReactiveFormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormGroupDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormControlName, ControlAccessorDirective, AutofocusDirective, ToolbarFabDirective, CleanPasteDataDirective, _angular_common__WEBPACK_IMPORTED_MODULE_7__.NgClass],
-      styles: ["[_nghost-%COMP%]{display:block;position:relative}[_nghost-%COMP%]   .small[_ngcontent-%COMP%]{font:var(--mat-sys-body-small)}[_nghost-%COMP%]   .medium[_ngcontent-%COMP%]{font:var(--mat-sys-body-medium)}[_nghost-%COMP%]   .large[_ngcontent-%COMP%]{font:var(--mat-sys-body-large)}[_nghost-%COMP%]   .title-small[_ngcontent-%COMP%]{font:var(--mat-sys-title-small)}[_nghost-%COMP%]   .title-medium[_ngcontent-%COMP%]{font:var(--mat-sys-title-medium)}[_nghost-%COMP%]   .title-large[_ngcontent-%COMP%]{font:var(--mat-sys-title-large)}"]
+      dependencies: [_angular_forms__WEBPACK_IMPORTED_MODULE_2__.ReactiveFormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_2__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_2__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_2__.FormGroupDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_2__.FormControlName, ControlAccessorDirective, AutofocusDirective, ToolbarFabDirective, CleanPasteDataDirective, _angular_common__WEBPACK_IMPORTED_MODULE_9__.NgClass],
+      styles: ["[_nghost-%COMP%]{display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere;color:var(--ngx-color-text, #152340)}p[_ngcontent-%COMP%]{margin:0;min-height:1.55em;font:400 1.125rem/1.55 var(--ngx-font-body, system-ui, sans-serif)}.small[_ngcontent-%COMP%]{font-size:1rem}.large[_ngcontent-%COMP%]{font-size:1.25rem}.title-small[_ngcontent-%COMP%], .title-medium[_ngcontent-%COMP%], .title-large[_ngcontent-%COMP%]{font-weight:600}.title-medium[_ngcontent-%COMP%]{font-size:1.25rem}.title-large[_ngcontent-%COMP%]{font-size:1.5rem}[contenteditable][_ngcontent-%COMP%]:focus-visible{outline:2px solid var(--ngx-color-secondary, #2148bd);outline-offset:4px}"]
     });
   }
   return ParagraphBlockComponent;
@@ -1727,10 +1864,10 @@ const NGX_EDITORJS_OPTIONS = /*#__PURE__*/new _angular_core__WEBPACK_IMPORTED_MO
 let NgxEditorJs2Service = /*#__PURE__*/(() => {
   class NgxEditorJs2Service {
     editorJsService = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(EditorJsService);
-    consumerSupportedBlocks = new rxjs__WEBPACK_IMPORTED_MODULE_2__.BehaviorSubject((0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(NGX_EDITORJS_OPTIONS, {
+    consumerSupportedBlocks = new rxjs__WEBPACK_IMPORTED_MODULE_4__.BehaviorSubject((0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(NGX_EDITORJS_OPTIONS, {
       optional: true
     })?.consumerSupportedBlocks ?? []);
-    internalSupportedBlocks = new rxjs__WEBPACK_IMPORTED_MODULE_2__.BehaviorSubject([{
+    internalSupportedBlocks = new rxjs__WEBPACK_IMPORTED_MODULE_4__.BehaviorSubject([{
       name: 'Paragraph',
       component: ParagraphBlockComponent,
       componentInstanceName: 'ParagraphBlockComponent'
@@ -1739,14 +1876,14 @@ let NgxEditorJs2Service = /*#__PURE__*/(() => {
       component: HeaderBlockComponent,
       componentInstanceName: 'HeaderBlockComponent'
     }]);
-    supportedBlocks$ = (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.combineLatest)([this.internalSupportedBlocks.asObservable(), this.consumerSupportedBlocks.asObservable()]).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(([internal, consumer]) => [...internal, ...consumer]));
-    blocksToLoad = new rxjs__WEBPACK_IMPORTED_MODULE_2__.BehaviorSubject([]);
-    loadBlocks$ = this.blocksToLoad.asObservable().pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.delay)(0), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.exhaustMap)(blocks => this.clearBlocksFromEditorJs(blocks)), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(([blocks]) => this.determineToloadDefaultBlocks(blocks)), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(blocks => this.removeDuplicateBlocksWithSameIds(blocks)), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(blocks => this.sortBlocks(blocks)), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.switchMap)(blocks => this.combineSupportBlocks(blocks)), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(([blocks, supportedBlocks]) => this.createALookupMapForSupportedBlocks(blocks, supportedBlocks)), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(({
+    supportedBlocks$ = (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.combineLatest)([this.internalSupportedBlocks.asObservable(), this.consumerSupportedBlocks.asObservable()]).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(([internal, consumer]) => [...internal, ...consumer]));
+    blocksToLoad = new rxjs__WEBPACK_IMPORTED_MODULE_4__.BehaviorSubject([]);
+    loadBlocks$ = this.blocksToLoad.asObservable().pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.delay)(0), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.exhaustMap)(blocks => this.clearBlocksFromEditorJs(blocks)), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(([blocks]) => this.determineToloadDefaultBlocks(blocks)), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(blocks => this.removeDuplicateBlocksWithSameIds(blocks)), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(blocks => this.sortBlocks(blocks)), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.switchMap)(blocks => this.combineSupportBlocks(blocks)), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(([blocks, supportedBlocks]) => this.createALookupMapForSupportedBlocks(blocks, supportedBlocks)), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(({
       blocks,
       supportedBlocksMap
-    }) => this.findAndMarshalBlocksComponent(blocks, supportedBlocksMap)), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.mergeMap)(blocks => this.addBlocksToEditorJs(blocks).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(() => blocks))));
+    }) => this.findAndMarshalBlocksComponent(blocks, supportedBlocksMap)), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.mergeMap)(blocks => this.addBlocksToEditorJs(blocks).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.map)(() => blocks))));
     clearBlocksFromEditorJs(blocks) {
-      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.forkJoin)([(0,rxjs__WEBPACK_IMPORTED_MODULE_2__.of)(blocks), this.editorJsService.clearBlocks()]);
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.forkJoin)([(0,rxjs__WEBPACK_IMPORTED_MODULE_4__.of)(blocks), this.editorJsService.clearBlocks()]);
     }
     determineToloadDefaultBlocks(blocks) {
       return blocks.length > 0 ? blocks : this.loadDefaultBlocks();
@@ -1767,7 +1904,7 @@ let NgxEditorJs2Service = /*#__PURE__*/(() => {
       return blocks.sort((a, b) => a.sortIndex - b.sortIndex);
     }
     combineSupportBlocks(blocks) {
-      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.combineLatest)([(0,rxjs__WEBPACK_IMPORTED_MODULE_2__.of)(blocks), this.supportedBlocks$]);
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.combineLatest)([(0,rxjs__WEBPACK_IMPORTED_MODULE_4__.of)(blocks), this.supportedBlocks$]);
     }
     createALookupMapForSupportedBlocks(blocks, supportedBlocks) {
       return {
@@ -1782,7 +1919,7 @@ let NgxEditorJs2Service = /*#__PURE__*/(() => {
       }));
     }
     addBlocksToEditorJs(blocks) {
-      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.combineLatest)(blocks.map(block => this.editorJsService.addBlockComponent(block, false)));
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.combineLatest)(blocks.map(block => this.editorJsService.addBlockComponent(block, false)));
     }
     static ɵfac = function NgxEditorJs2Service_Factory(__ngFactoryType__) {
       return new (__ngFactoryType__ || NgxEditorJs2Service)();
@@ -1820,7 +1957,7 @@ let EditorJsComponent = /*#__PURE__*/(() => {
       });
     }
     drop(event) {
-      void (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.lastValueFrom)(this.editorJsService.moveBlockComponentPosition(event.previousIndex, event.currentIndex).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.tap)(() => this.editorJsService.formGroup.updateValueAndValidity())));
+      void (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.lastValueFrom)(this.editorJsService.moveBlockComponentPosition(event.previousIndex, event.currentIndex).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.tap)(() => this.editorJsService.formGroup.updateValueAndValidity())));
     }
     static ɵfac = function EditorJsComponent_Factory(__ngFactoryType__) {
       return new (__ngFactoryType__ || EditorJsComponent)();
@@ -1830,7 +1967,7 @@ let EditorJsComponent = /*#__PURE__*/(() => {
       selectors: [["editor-js"]],
       viewQuery: function EditorJsComponent_Query(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵviewQuerySignal"](ctx.ngxEditor, _c0, 5, _angular_core__WEBPACK_IMPORTED_MODULE_0__.ViewContainerRef);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵviewQuerySignal"](ctx.ngxEditor, _c3, 5, _angular_core__WEBPACK_IMPORTED_MODULE_0__.ViewContainerRef);
         }
         if (rf & 2) {
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵqueryAdvance"]();
@@ -1855,8 +1992,8 @@ let EditorJsComponent = /*#__PURE__*/(() => {
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
         }
       },
-      dependencies: [_angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_5__.CdkDropList],
-      styles: ["[_nghost-%COMP%]{display:block}[_nghost-%COMP%]   .block-list[_ngcontent-%COMP%]{min-height:60px}"]
+      dependencies: [_angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_6__.CdkDropList],
+      styles: ["[_nghost-%COMP%]{display:block}[_nghost-%COMP%]   .block-list[_ngcontent-%COMP%]{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;min-height:60px}"]
     });
   }
   return EditorJsComponent;
@@ -1866,78 +2003,68 @@ let EditorJsComponent = /*#__PURE__*/(() => {
 })();
 let ToolbarInlineComponent = /*#__PURE__*/(() => {
   class ToolbarInlineComponent {
-    // @Input() selection!: Selection;
     selection = _angular_core__WEBPACK_IMPORTED_MODULE_0__.input.required(...(ngDevMode ? [{
       debugName: "selection"
     }] : []));
     closeOverlayEmitter = new _angular_core__WEBPACK_IMPORTED_MODULE_0__.EventEmitter();
-    renderer = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(_angular_core__WEBPACK_IMPORTED_MODULE_0__.Renderer2);
-    url = '';
     showURLInputField = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.signal)(false, ...(ngDevMode ? [{
       debugName: "showURLInputField"
     }] : []));
-    savedRanges = [];
-    options = [{
-      icon: 'format_bold',
-      action: 'bold'
-    }, {
-      icon: 'format_italic',
-      action: 'italic'
-    }, {
-      icon: 'format_underlined',
-      action: 'underline'
-    }, {
-      icon: 'strikethrough_s',
-      action: 'strikethrough'
-    }, {
-      icon: 'format_list_bulleted',
-      action: 'insertUnorderedList'
-    }, {
-      icon: 'format_list_numbered',
-      action: 'insertOrderedList'
-    }, {
-      icon: 'highlight',
-      action: 'highlightColor'
-    }, {
-      icon: 'format_align_left',
-      action: 'justifyLeft'
-    }, {
-      icon: 'format_align_center',
-      action: 'justifyCenter'
-    }, {
-      icon: 'format_align_right',
-      action: 'justifyRight'
-    }, {
-      icon: 'format_align_justify',
-      action: 'justifyFull'
-    }];
-    addInlineTag(tag) {
-      // https://stackoverflow.com/questions/60581285/execcommand-is-now-obsolete-whats-the-alternative
-      document.execCommand(tag);
-      this.closeOverlayEmitter.emit();
+    range;
+    url = '';
+    options = [['bold', 'format_bold', 'Bold'], ['italic', 'format_italic', 'Italic'], ['underline', 'format_underlined', 'Underline'], ['strikeThrough', 'strikethrough_s', 'Strikethrough'], ['mark', 'format_color_fill', 'Highlight'], ['link', 'link', 'Link'], ['code', 'code', 'Inline code'], ['removeFormat', 'format_clear', 'Clear formatting']];
+    validLink() {
+      return /^(https?:\/\/|mailto:|tel:|\/|#|\.\.?\/)/i.test(this.url.trim());
     }
-    addClassTag(tag, className) {
-      const range = this.selection().getRangeAt(0);
-      const element = this.renderer.createElement(tag);
-      element.className = className ?? '';
-      element.innerHTML = range.toString();
-      range.deleteContents();
-      range.insertNode(element);
-      this.closeOverlayEmitter.emit();
+    applyLink() {
+      if (this.validLink()) this.run('createLink');
     }
-    clearTags() {
-      document.execCommand('removeFormat');
-      document.execCommand('unlink');
-      this.closeOverlayEmitter.emit();
+    parent(range) {
+      const node = range.commonAncestorContainer;
+      return node instanceof Element ? node : node.parentElement;
     }
-    openUrlInput() {
-      this.savedRanges.push(this.selection().getRangeAt(0));
-      this.showURLInputField.set(true);
+    active(command) {
+      const selection = this.selection();
+      if (!selection.rangeCount) return false;
+      if (['link', 'code', 'mark'].includes(command)) {
+        return !!this.parent(selection.getRangeAt(0))?.closest(command === 'link' ? 'a' : command);
+      }
+      return document.queryCommandState?.(command) ?? false;
     }
-    createLink() {
-      this.selection().removeAllRanges();
-      this.selection().addRange(this.savedRanges.pop());
-      document.execCommand('createLink', false, this.url);
+    run(command) {
+      const selection = this.selection();
+      const range = this.range ?? selection.getRangeAt(0).cloneRange();
+      const parent = this.parent(range);
+      const editor = parent?.closest('[contenteditable]');
+      if (!editor) return;
+      if (command === 'link') {
+        this.range = range;
+        this.url = parent?.closest('a')?.getAttribute('href') ?? '';
+        this.showURLInputField.set(true);
+        return;
+      }
+      editor.focus();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      if (command === 'mark' || command === 'code') {
+        const existing = parent?.closest(command);
+        if (existing) existing.replaceWith(...existing.childNodes);else {
+          const element = document.createElement(command);
+          if (command === 'code') element.className = 'inline-code';
+          element.append(range.extractContents());
+          range.insertNode(element);
+        }
+      } else if (command === 'removeFormat') {
+        document.execCommand('removeFormat');
+        document.execCommand('unlink');
+        for (const tag of ['mark', 'code']) {
+          const wrapper = parent?.closest(tag);
+          if (wrapper) wrapper.replaceWith(...wrapper.childNodes);
+        }
+      } else document.execCommand(command, false, this.url.trim());
+      editor.dispatchEvent(new Event('input', {
+        bubbles: true
+      }));
       this.closeOverlayEmitter.emit();
     }
     static ɵfac = function ToolbarInlineComponent_Factory(__ngFactoryType__) {
@@ -1952,45 +2079,19 @@ let ToolbarInlineComponent = /*#__PURE__*/(() => {
       outputs: {
         closeOverlayEmitter: "closeOverlay"
       },
-      decls: 13,
+      decls: 2,
       vars: 1,
-      consts: [[1, "panel"], [1, "inline-option"], [1, "inline-option", 3, "click"], ["type", "text", "placeholder", "Enter URL", 1, "block-option-input", 3, "ngModelChange", "ngModel"]],
+      consts: [[1, "popup"], ["role", "group", "aria-label", "Format selection", 1, "popup"], [1, "popup", 3, "ngSubmit"], ["type", "text", "name", "url", "placeholder", "https://", 3, "ngModelChange", "ngModel"], ["type", "submit", 3, "disabled"], ["type", "button", 3, "click"], ["role", "group", "aria-label", "Format selection", 1, "popup", 3, "mousedown"], ["type", "button", 3, "title"], ["type", "button", 3, "click", "title"]],
       template: function ToolbarInlineComponent_Template(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 0);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeaterCreate"](1, ToolbarInlineComponent_For_2_Template, 3, 1, "div", 1, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeaterTrackByIndex"]);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](3, "div", 2);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarInlineComponent_Template_div_click_3_listener() {
-            return ctx.addClassTag("code", "inline-code");
-          });
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](4, "mat-icon");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](5, "code");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "div", 2);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarInlineComponent_Template_div_click_6_listener() {
-            return ctx.openUrlInput();
-          });
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](7, "mat-icon");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](8, "insert_link");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](9, "div", 2);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ToolbarInlineComponent_Template_div_click_9_listener() {
-            return ctx.clearTags();
-          });
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](10, "mat-icon");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](11, "format_clear");
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]()()();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditionalCreate"](12, ToolbarInlineComponent_Conditional_12_Template, 5, 1, "div", 0);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditionalCreate"](0, ToolbarInlineComponent_Conditional_0_Template, 8, 2, "form", 0)(1, ToolbarInlineComponent_Conditional_1_Template, 3, 0, "div", 1);
         }
         if (rf & 2) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeater"](ctx.options);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](11);
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditional"](ctx.showURLInputField() ? 12 : -1);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditional"](ctx.showURLInputField() ? 0 : 1);
         }
       },
-      dependencies: [_angular_material_list__WEBPACK_IMPORTED_MODULE_11__.MatListModule, _angular_material_icon__WEBPACK_IMPORTED_MODULE_4__.MatIconModule, _angular_material_icon__WEBPACK_IMPORTED_MODULE_4__.MatIcon, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.DefaultValueAccessor, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgModel],
-      styles: ["[_nghost-%COMP%]{color:var(--mat-sys-on-secondary);background:var(--mat-sys-secondary);box-shadow:var(--mat-sys-level5);border-radius:8px}[_nghost-%COMP%]   .panel[_ngcontent-%COMP%]{display:flex;width:230px;flex-wrap:wrap;gap:1px}[_nghost-%COMP%]   .inline-option[_ngcontent-%COMP%]{cursor:pointer;width:32px;height:32px;display:flex;align-items:center;justify-content:center}[_nghost-%COMP%]   .block-option-input[_ngcontent-%COMP%]{width:197px;height:32px;border:none;outline:none;color:var(--mat-sys-on-secondary);background-color:transparent;box-sizing:border-box}"]
+      dependencies: [_angular_material_icon__WEBPACK_IMPORTED_MODULE_5__.MatIcon, _angular_forms__WEBPACK_IMPORTED_MODULE_2__.FormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_2__["ɵNgNoValidate"], _angular_forms__WEBPACK_IMPORTED_MODULE_2__.DefaultValueAccessor, _angular_forms__WEBPACK_IMPORTED_MODULE_2__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_2__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_2__.NgModel, _angular_forms__WEBPACK_IMPORTED_MODULE_2__.NgForm],
+      styles: [_c2, ".popup[_ngcontent-%COMP%]{display:flex;flex-wrap:wrap;gap:8px;max-width:calc(100vw - 24px);align-items:center;padding:5px 10px}div.popup[_ngcontent-%COMP%]{width:430px;gap:clamp(2px,1vw,16px)}div[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]{flex:auto}label[_ngcontent-%COMP%]{display:grid;flex:1 1 320px;font-size:13px;min-width:0}input[_ngcontent-%COMP%]{font-size:16px;font-weight:400;padding:4px}form[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]{padding-inline:20px;border:var(--border);color:var(--link)}button[type=submit][_ngcontent-%COMP%]{background:var(--ngx-color-action, #2249ca);color:var(--ngx-color-on-action, #fff);box-shadow:var(--ngx-depth)}"]
     });
   }
   return ToolbarInlineComponent;
@@ -2000,54 +2101,47 @@ let ToolbarInlineComponent = /*#__PURE__*/(() => {
 })();
 let ToolbarInlineService = /*#__PURE__*/(() => {
   class ToolbarInlineService {
-    overlay = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(_angular_cdk_overlay__WEBPACK_IMPORTED_MODULE_6__.Overlay);
+    overlay = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(_angular_cdk_overlay__WEBPACK_IMPORTED_MODULE_7__.Overlay);
     overlayRef;
+    close() {
+      this.overlayRef?.dispose();
+      this.overlayRef = undefined;
+    }
     determineToDisplayInlineToolbarBlock(_event) {
-      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.of)(window.getSelection()).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.filter)(selection => selection !== null), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.filter)(selection => selection.rangeCount > 0), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.filter)(selection => selection.toString().length > 0), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.filter)(selection => selection.toString() !== ''), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.tap)(() => this.overlayRef?.hasAttached() && this.overlayRef.dispose()),
-      // So hacky tired to do this properly
-      (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(selection => ({
-        selection,
-        parant: this.getSelectionParent(selection)
-      })), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.filter)(({
-        parant
-      }) => this.isSelectionInABlock(parant)), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.exhaustMap)(({
-        selection
-      }) => this.attachInlineToolbar(selection)));
-    }
-    getSelectionParent(selection) {
+      if (this.overlayRef?.overlayElement.contains(document.activeElement)) return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.of)(false);
+      this.close();
+      const selection = window.getSelection();
+      if (!selection?.rangeCount || selection.isCollapsed) return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.of)(false);
       const range = selection.getRangeAt(0);
-      return range.commonAncestorContainer.nodeType === Node.ELEMENT_NODE ? range.commonAncestorContainer : range.commonAncestorContainer.parentElement;
-    }
-    isSelectionInABlock(target) {
-      // ! TODO: This is a hacky way to determine if the selection is in a block
-      // ! Need to also check if the block wants to display the inline toolbar
-      return !!target && (target.closest('.no-toolbar-inline') !== null ? false : target.closest('ngx-editor-js2') !== null ? true : false);
-    }
-    attachInlineToolbar(selection) {
-      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.of)(selection.getRangeAt(0)).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(range => range.getBoundingClientRect()), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(selectionRect => this.createOverlay(selectionRect)),
-      // So hacky tired to do this properly
-      // passing the refs down the pipe adds a bug
-      // user selects text with a drag
-      // (mousedown → mousemove → wait → mousemove → mouseup)
-      (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.tap)(overlayRef => this.overlayRef = overlayRef), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.map)(overlayRef => {
-        const inlineToolbar = overlayRef.attach(new _angular_cdk_portal__WEBPACK_IMPORTED_MODULE_12__.ComponentPortal(ToolbarInlineComponent));
-        inlineToolbar.setInput('selection', selection);
-        (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.lastValueFrom)((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.merge)(overlayRef.backdropClick(), inlineToolbar.instance.closeOverlayEmitter).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.tap)(() => overlayRef.dispose()), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.tap)(() => selection.removeAllRanges())));
-        return true;
-      }));
-    }
-    createOverlay(selectionRect) {
-      return this.overlay.create({
+      const node = range.commonAncestorContainer;
+      const parent = node instanceof Element ? node : node.parentElement;
+      if (!parent?.closest('ngx-editor-js2 [contenteditable]') || parent.closest('.no-toolbar-inline')) return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.of)(false);
+      const ref = this.overlay.create({
         hasBackdrop: true,
         backdropClass: 'cdk-overlay-transparent-backdrop',
-        positionStrategy: this.overlay.position().flexibleConnectedTo(selectionRect).withPositions([{
-          offsetY: 8,
+        scrollStrategy: this.overlay.scrollStrategies.close(),
+        positionStrategy: this.overlay.position().flexibleConnectedTo(range.getBoundingClientRect()).withViewportMargin(12).withPush(true).withPositions([{
+          originX: 'start',
+          originY: 'top',
+          overlayX: 'start',
+          overlayY: 'bottom',
+          offsetY: -8
+        }, {
           originX: 'start',
           originY: 'bottom',
           overlayX: 'start',
-          overlayY: 'top'
+          overlayY: 'top',
+          offsetY: 8
         }])
       });
+      this.overlayRef = ref;
+      const toolbar = ref.attach(new _angular_cdk_portal__WEBPACK_IMPORTED_MODULE_10__.ComponentPortal(ToolbarInlineComponent));
+      toolbar.setInput('selection', selection);
+      (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.merge)(ref.backdropClick(), toolbar.instance.closeOverlayEmitter, ref.keydownEvents().pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.filter)(event => event.key === 'Escape'))).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.take)(1), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.takeUntil)(ref.detachments())).subscribe(() => {
+        this.close();
+        selection.removeAllRanges();
+      });
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.of)(true);
     }
     static ɵfac = function ToolbarInlineService_Factory(__ngFactoryType__) {
       return new (__ngFactoryType__ || ToolbarInlineService)();
@@ -2065,11 +2159,14 @@ let ToolbarInlineService = /*#__PURE__*/(() => {
 })();
 let NgxEditorJs2Component = /*#__PURE__*/(() => {
   class NgxEditorJs2Component {
-    inlineToolbarSerivce = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(ToolbarInlineService);
+    inlineToolbarService = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(ToolbarInlineService);
     editorJsService = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(EditorJsService);
     ngxEditorJs2Service = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(NgxEditorJs2Service);
     constructor() {
-      this.editorJsService.formGroup.valueChanges.pipe((0,_angular_core_rxjs_interop__WEBPACK_IMPORTED_MODULE_8__.takeUntilDestroyed)(), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.debounceTime)(500), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.switchMap)(() => this.editorJsService.getBlocks$()), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.tap)(blocks => this.formChanged.emit(blocks))).subscribe();
+      this.editorJsService.formGroup.valueChanges.pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.debounceTime)(500), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.switchMap)(() => this.editorJsService.getBlocks$()), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.tap)(blocks => this.formChanged.emit(blocks)), (0,_angular_core_rxjs_interop__WEBPACK_IMPORTED_MODULE_3__.takeUntilDestroyed)()).subscribe();
+    }
+    ngOnDestroy() {
+      this.inlineToolbarService.close();
     }
     blocks = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.input)([], ...(ngDevMode ? [{
       debugName: "blocks"
@@ -2084,7 +2181,7 @@ let NgxEditorJs2Component = /*#__PURE__*/(() => {
     });
     // Tells the parent component when the form has changed
     formChanged = (0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.output)();
-    bootstrapEditorJs$ = (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.combineLatest)([(0,_angular_core__WEBPACK_IMPORTED_MODULE_0__.inject)(ToolFabService).toolbarComponentRef$, this.ngxEditorJs2Service.loadBlocks$, (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.fromEvent)(document, 'selectionchange').pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_2__.debounceTime)(200), (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.switchMap)(event => this.inlineToolbarSerivce.determineToDisplayInlineToolbarBlock(event)))]);
+    bootstrapEditorJs$ = (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.combineLatest)([this.ngxEditorJs2Service.loadBlocks$, (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.fromEvent)(document, 'selectionchange').pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_4__.debounceTime)(200), (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.switchMap)(event => this.inlineToolbarService.determineToDisplayInlineToolbarBlock(event)))]);
     static ɵfac = function NgxEditorJs2Component_Factory(__ngFactoryType__) {
       return new (__ngFactoryType__ || NgxEditorJs2Component)();
     };
@@ -2111,8 +2208,8 @@ let NgxEditorJs2Component = /*#__PURE__*/(() => {
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("blocks", ctx.blocks())("bootstrapEditorJs", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](1, 2, ctx.bootstrapEditorJs$));
         }
       },
-      dependencies: [EditorJsComponent, _angular_common__WEBPACK_IMPORTED_MODULE_7__.AsyncPipe],
-      encapsulation: 2
+      dependencies: [EditorJsComponent, _angular_common__WEBPACK_IMPORTED_MODULE_9__.AsyncPipe],
+      styles: ["[_nghost-%COMP%]{display:block;min-width:0}"]
     });
   }
   return NgxEditorJs2Component;
@@ -2150,7 +2247,7 @@ let HeaderBlockClientComponent = /*#__PURE__*/(() => {
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵconditional"]((tmp_0_0 = ctx.savedAction()) === "h2" ? 0 : tmp_0_0 === "h3" ? 1 : tmp_0_0 === "h4" ? 2 : tmp_0_0 === "h5" ? 3 : tmp_0_0 === "h6" ? 4 : 5);
         }
       },
-      styles: ["[_nghost-%COMP%]{display:block}:is(h1[_ngcontent-%COMP%], h2[_ngcontent-%COMP%], h3[_ngcontent-%COMP%], h4[_ngcontent-%COMP%], h5[_ngcontent-%COMP%], h6[_ngcontent-%COMP%]){margin:0}h1[_ngcontent-%COMP%]{font:var(--mat-sys-display-large, revert)}h2[_ngcontent-%COMP%]{font:var(--mat-sys-display-medium, revert)}h3[_ngcontent-%COMP%]{font:var(--mat-sys-display-small, revert)}h4[_ngcontent-%COMP%]{font:var(--mat-sys-headline-large, revert)}h5[_ngcontent-%COMP%]{font:var(--mat-sys-headline-medium, revert)}h6[_ngcontent-%COMP%]{font:var(--mat-sys-headline-small, revert)}"],
+      styles: [_c4],
       changeDetection: 0
     });
   }
@@ -2196,7 +2293,7 @@ let ParagraphBlockClientComponent = /*#__PURE__*/(() => {
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdomProperty"]("innerHTML", ctx.value(), _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵsanitizeHtml"]);
         }
       },
-      styles: ["[_nghost-%COMP%]{display:block}.small[_ngcontent-%COMP%]{font:var(--mat-sys-body-small, .875em/1.5 system-ui)}.medium[_ngcontent-%COMP%]{font:var(--mat-sys-body-medium, inherit)}.large[_ngcontent-%COMP%]{font:var(--mat-sys-body-large, 1.125em/1.5 system-ui)}.title-small[_ngcontent-%COMP%]{font:var(--mat-sys-title-small, 500 1em/1.5 system-ui)}.title-medium[_ngcontent-%COMP%]{font:var(--mat-sys-title-medium, 500 1.125em/1.5 system-ui)}.title-large[_ngcontent-%COMP%]{font:var(--mat-sys-title-large, 500 1.375em/1.5 system-ui)}"],
+      styles: [_c5],
       changeDetection: 0
     });
   }
@@ -2257,14 +2354,14 @@ let NgxEditorJs2ViewerComponent = /*#__PURE__*/(() => {
       consts: [[1, "block-placeholder"], [3, "ngComponentOutlet", "ngComponentOutletInputs"]],
       template: function NgxEditorJs2ViewerComponent_Template(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeaterCreate"](0, NgxEditorJs2ViewerComponent_For_1_Template, 2, 1, null, null, _forTrack0);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeaterCreate"](0, NgxEditorJs2ViewerComponent_For_1_Template, 2, 1, null, null, _forTrack3);
         }
         if (rf & 2) {
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrepeater"](ctx.orderedBlocks());
         }
       },
-      dependencies: [_angular_common__WEBPACK_IMPORTED_MODULE_7__.NgComponentOutlet],
-      styles: ["[_nghost-%COMP%]{display:block}.block-placeholder[_ngcontent-%COMP%]{font-size:.875em}"],
+      dependencies: [_angular_common__WEBPACK_IMPORTED_MODULE_9__.NgComponentOutlet],
+      styles: ["[_nghost-%COMP%]{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;overflow-wrap:anywhere}.block-placeholder[_ngcontent-%COMP%]{margin:0;padding:20px;border-radius:var(--ngx-radius, 10px);background:var(--ngx-color-surface-low, #eef1f8);color:var(--ngx-color-muted, #45546b)}"],
       changeDetection: 0
     });
   }
@@ -2283,6 +2380,7 @@ let NgxEditorJs2ViewerComponent = /*#__PURE__*/(() => {
  */
 
 
+//# sourceMappingURL=tmdjr-ngx-editor-js2.mjs.map
 
 /***/ }
 

@@ -169,7 +169,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   diagram: () => (/* binding */ diagram)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _chunk_TZMSLE5B_mjs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./chunk-TZMSLE5B.mjs */ 62045);
 /* harmony import */ var _chunk_MI3HLSF2_mjs__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./chunk-MI3HLSF2.mjs */ 24715);
 /* harmony import */ var _chunk_QZHKN3VN_mjs__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./chunk-QZHKN3VN.mjs */ 67040);
@@ -3058,7 +3058,7 @@ var popupMenuToggle = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MO
   return "var pu = document.getElementById('" + popId + "'); if (pu != null) { pu.style.display = pu.style.display == 'block' ? 'none' : 'block'; }";
 }, "popupMenuToggle");
 var drawKatex = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(/*#__PURE__*/function () {
-  var _ref = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, textData, msgModel = null) {
+  var _ref = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, textData, msgModel = null) {
     let textElem = elem.append("foreignObject");
     const linesSanitized = yield (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.renderKatexSanitized)(textData.text, (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.getConfig)());
     const divElem = textElem.append("xhtml:div").attr("style", "width: fit-content;").attr("xmlns", "http://www.w3.org/1999/xhtml").html(linesSanitized);
@@ -3653,7 +3653,7 @@ var drawActorTypeActor = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED
   return actor.height;
 }, "drawActorTypeActor");
 var drawActor = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(/*#__PURE__*/function () {
-  var _ref2 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, actor, conf2, isFooter) {
+  var _ref2 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, actor, conf2, isFooter) {
     switch (actor.type) {
       case "actor":
         return yield drawActorTypeActor(elem, actor, conf2, isFooter);
@@ -3702,7 +3702,7 @@ var drawActivation = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MOD
   drawRect2(g, rect);
 }, "drawActivation");
 var drawLoop = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(/*#__PURE__*/function () {
-  var _ref3 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, loopModel, labelText, conf2) {
+  var _ref3 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, loopModel, labelText, conf2) {
     const {
       boxMargin,
       boxTextMargin,
@@ -3876,7 +3876,7 @@ var _drawTextCandidateFunc = /* @__PURE__ */function () {
     return _byKatex.apply(this, arguments);
   }
   function _byKatex() {
-    _byKatex = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (content, g, x, y, width, height, textAttrs, conf2) {
+    _byKatex = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (content, g, x, y, width, height, textAttrs, conf2) {
       const dim = yield (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.calculateMathMLDimensions)(content, (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.getConfig)());
       const s = g.append("switch");
       const f = s.append("foreignObject").attr("x", x + width / 2 - dim.width / 2).attr("y", y + height / 2 - dim.height / 2).attr("width", dim.width).attr("height", dim.height);
@@ -4165,7 +4165,7 @@ var bounds = {
   }, "getBounds")
 };
 var drawNote = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(/*#__PURE__*/function () {
-  var _ref4 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, noteModel) {
+  var _ref4 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, noteModel) {
     bounds.bumpVerticalPos(conf.boxMargin);
     noteModel.height = conf.boxMargin;
     noteModel.starty = bounds.getVerticalPos();
@@ -4228,7 +4228,7 @@ function boundMessage(_x19, _x20) {
   return _boundMessage.apply(this, arguments);
 }
 function _boundMessage() {
-  _boundMessage = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (_diagram, msgModel) {
+  _boundMessage = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (_diagram, msgModel) {
     bounds.bumpVerticalPos(10);
     const {
       startx,
@@ -4270,7 +4270,7 @@ function _boundMessage() {
 }
 (0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(boundMessage, "boundMessage");
 var drawMessage = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(/*#__PURE__*/function () {
-  var _ref5 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (diagram2, msgModel, lineStartY, diagObj) {
+  var _ref5 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (diagram2, msgModel, lineStartY, diagObj) {
     const {
       startx,
       stopx,
@@ -4408,7 +4408,7 @@ var addActorRenderingData = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPOR
   bounds.bumpVerticalPos(maxHeight);
 }, "addActorRenderingData");
 var drawActors = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(/*#__PURE__*/function () {
-  var _ref6 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (diagram2, actors, actorKeys, isFooter) {
+  var _ref6 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (diagram2, actors, actorKeys, isFooter) {
     if (!isFooter) {
       for (const actorKey of actorKeys) {
         const actor = actors.get(actorKey);
@@ -4545,7 +4545,7 @@ function adjustCreatedDestroyedData(msg, msgModel, lineStartY, index, actors, cr
 }
 (0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(adjustCreatedDestroyedData, "adjustCreatedDestroyedData");
 var draw = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(/*#__PURE__*/function () {
-  var _ref7 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (_text, id, _version, diagObj) {
+  var _ref7 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (_text, id, _version, diagObj) {
     const {
       securityLevel,
       sequence
@@ -4798,7 +4798,7 @@ function getMaxMessageWidthPerActor(_x33, _x34, _x35) {
   return _getMaxMessageWidthPerActor.apply(this, arguments);
 }
 function _getMaxMessageWidthPerActor() {
-  _getMaxMessageWidthPerActor = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (actors, messages, diagObj) {
+  _getMaxMessageWidthPerActor = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (actors, messages, diagObj) {
     const maxMessageWidthPerActor = {};
     for (const msg of messages) {
       if (actors.get(msg.to) && actors.get(msg.from)) {
@@ -4858,7 +4858,7 @@ function calculateActorMargins(_x36, _x37, _x38) {
   return _calculateActorMargins.apply(this, arguments);
 }
 function _calculateActorMargins() {
-  _calculateActorMargins = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (actors, actorToMessageWidth, boxes) {
+  _calculateActorMargins = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (actors, actorToMessageWidth, boxes) {
     let maxHeight = 0;
     for (const prop of actors.keys()) {
       const actor = actors.get(prop);
@@ -4914,7 +4914,7 @@ function _calculateActorMargins() {
 }
 (0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(calculateActorMargins, "calculateActorMargins");
 var buildNoteModel = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(/*#__PURE__*/function () {
-  var _ref8 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (msg, actors, diagObj) {
+  var _ref8 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (msg, actors, diagObj) {
     const fromActor = actors.get(msg.from);
     const toActor = actors.get(msg.to);
     const startx = fromActor.x;
@@ -5001,7 +5001,7 @@ var buildMessageModel = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_
   };
 }, "buildMessageModel");
 var calculateLoopBounds = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(/*#__PURE__*/function () {
-  var _ref9 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (messages, actors, _maxWidthPerActor, diagObj) {
+  var _ref9 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (messages, actors, _maxWidthPerActor, diagObj) {
     const loops = {};
     const stack = [];
     let current, noteModel, msgModel;

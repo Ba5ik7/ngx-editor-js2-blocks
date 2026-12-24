@@ -15168,7 +15168,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _find_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./find.js */ 86537);
 /* harmony import */ var _sum_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./sum.js */ 88483);
 /* harmony import */ var _sort_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./sort.js */ 75190);
-/* harmony import */ var _path_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./path.js */ 80045);
+/* harmony import */ var _path_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./path.js */ 2426);
 /* harmony import */ var _ancestors_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./ancestors.js */ 66798);
 /* harmony import */ var _descendants_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./descendants.js */ 74568);
 /* harmony import */ var _leaves_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./leaves.js */ 97614);
@@ -15336,7 +15336,7 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ },
 
-/***/ 80045
+/***/ 2426
 /*!*********************************************************!*\
   !*** ./node_modules/d3-hierarchy/src/hierarchy/path.js ***!
   \*********************************************************/
@@ -22762,7 +22762,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _each_js__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ./each.js */ 11647);
 /* harmony import */ var _attr_js__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ./attr.js */ 57605);
 /* harmony import */ var _style_js__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ./style.js */ 29569);
-/* harmony import */ var _property_js__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ./property.js */ 46079);
+/* harmony import */ var _property_js__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ./property.js */ 68460);
 /* harmony import */ var _classed_js__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ./classed.js */ 10377);
 /* harmony import */ var _text_js__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ./text.js */ 78769);
 /* harmony import */ var _html_js__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ./html.js */ 75847);
@@ -23137,7 +23137,7 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ },
 
-/***/ 46079
+/***/ 68460
 /*!*************************************************************!*\
   !*** ./node_modules/d3-selection/src/selection/property.js ***!
   \*************************************************************/
@@ -34370,7 +34370,7 @@ function baseAssignValue(object, key, value) {
 
 /***/ },
 
-/***/ 27553
+/***/ 49934
 /*!***********************************************!*\
   !*** ./node_modules/lodash-es/_baseCreate.js ***!
   \***********************************************/
@@ -35763,7 +35763,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
 /* harmony export */ });
-/* harmony import */ var _baseCreate_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./_baseCreate.js */ 27553);
+/* harmony import */ var _baseCreate_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./_baseCreate.js */ 49934);
 /* harmony import */ var _getPrototype_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./_getPrototype.js */ 32549);
 /* harmony import */ var _isPrototype_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./_isPrototype.js */ 29641);
 
@@ -37858,7 +37858,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   use: () => (/* binding */ Nt),
 /* harmony export */   walkTokens: () => (/* binding */ Ft)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 
 /**
  * marked v16.4.2 - a markdown parser
@@ -39422,14 +39422,14 @@ var B = class {
             o = n.hooks[a],
             p = i[a];
           S.passThroughHooks.has(s) ? i[a] = u => {
-            if (this.defaults.async && S.passThroughHooksRespectAsync.has(s)) return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+            if (this.defaults.async && S.passThroughHooksRespectAsync.has(s)) return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
               let g = yield o.call(i, u);
               return p.call(i, g);
             })();
             let c = o.call(i, u);
             return p.call(i, c);
           } : i[a] = (...u) => {
-            if (this.defaults.async) return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+            if (this.defaults.async) return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
               let g = yield o.apply(i, u);
               return g === !1 && (g = yield p.apply(i, u)), g;
             })();
@@ -39479,7 +39479,7 @@ var B = class {
       if (this.defaults.async === !0 && i.async === !1) return a(new Error("marked(): The async option was set to true by an extension. Remove async: false from the parse options object to return a Promise."));
       if (typeof n > "u" || n === null) return a(new Error("marked(): input parameter is undefined or null"));
       if (typeof n != "string") return a(new Error("marked(): input parameter is of type " + Object.prototype.toString.call(n) + ", string expected"));
-      if (s.hooks && (s.hooks.options = s, s.hooks.block = e), s.async) return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+      if (s.hooks && (s.hooks.options = s, s.hooks.block = e), s.async) return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
         let o = s.hooks ? yield s.hooks.preprocess(n) : n,
           u = yield (s.hooks ? yield s.hooks.provideLexer() : e ? x.lex : x.lexInline)(o, s),
           c = s.hooks ? yield s.hooks.processAllTokens(u) : u;
@@ -39605,7 +39605,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   themes_default: () => (/* binding */ themes_default),
 /* harmony export */   updateSiteConfig: () => (/* binding */ updateSiteConfig)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./chunk-AGHRB4JF.mjs */ 32303);
 /* harmony import */ var khroma__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! khroma */ 92237);
 /* harmony import */ var khroma__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! khroma */ 64735);
@@ -42786,7 +42786,7 @@ var isMathMLSupported = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_
 var katexRegex = /\$\$(.*)\$\$/g;
 var hasKatex = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_1__.__name)(text => (text.match(katexRegex)?.length ?? 0) > 0, "hasKatex");
 var calculateMathMLDimensions = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_1__.__name)(/*#__PURE__*/function () {
-  var _ref = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, config2) {
+  var _ref = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, config2) {
     const divElem = document.createElement("div");
     divElem.innerHTML = yield renderKatexSanitized(text, config2);
     divElem.id = "katex-temp";
@@ -42807,7 +42807,7 @@ var calculateMathMLDimensions = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_I
   };
 }(), "calculateMathMLDimensions");
 var renderKatexUnsanitized = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_1__.__name)(/*#__PURE__*/function () {
-  var _ref2 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, config2) {
+  var _ref2 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, config2) {
     if (!hasKatex(text)) {
       return text;
     }
@@ -42833,7 +42833,7 @@ var renderKatexUnsanitized = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPO
   };
 }(), "renderKatexUnsanitized");
 var renderKatexSanitized = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_1__.__name)(/*#__PURE__*/function () {
-  var _ref3 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, config2) {
+  var _ref3 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, config2) {
     return sanitizeText(yield renderKatexUnsanitized(text, config2), config2);
   });
   return function (_x5, _x6) {
@@ -43542,7 +43542,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   replaceIconSubstring: () => (/* binding */ replaceIconSubstring),
 /* harmony export */   unknownIcon: () => (/* binding */ unknownIcon)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _chunk_S3R3BYOJ_mjs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./chunk-S3R3BYOJ.mjs */ 52052);
 /* harmony import */ var _chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./chunk-ABZYJK2D.mjs */ 79006);
 /* harmony import */ var _chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./chunk-AGHRB4JF.mjs */ 32303);
@@ -43585,7 +43585,7 @@ var registerIconPacks = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_
   }
 }, "registerIconPacks");
 var getRegisteredIconData = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_3__.__name)(/*#__PURE__*/function () {
-  var _ref = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (iconName, fallbackPrefix) {
+  var _ref = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (iconName, fallbackPrefix) {
     const data = (0,_iconify_utils__WEBPACK_IMPORTED_MODULE_4__.stringToIcon)(iconName, true, fallbackPrefix !== void 0);
     if (!data) {
       throw new Error(`Invalid icon name: ${iconName}`);
@@ -43623,7 +43623,7 @@ var getRegisteredIconData = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPOR
   };
 }(), "getRegisteredIconData");
 var isIconAvailable = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_3__.__name)(/*#__PURE__*/function () {
-  var _ref2 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (iconName) {
+  var _ref2 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (iconName) {
     try {
       yield getRegisteredIconData(iconName);
       return true;
@@ -43636,7 +43636,7 @@ var isIconAvailable = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MO
   };
 }(), "isIconAvailable");
 var getIconSVG = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_3__.__name)(/*#__PURE__*/function () {
-  var _ref3 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (iconName, customisations, extraAttributes) {
+  var _ref3 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (iconName, customisations, extraAttributes) {
     let iconData;
     try {
       iconData = yield getRegisteredIconData(iconName, customisations?.fallbackPrefix);
@@ -43865,7 +43865,7 @@ function addHtmlSpan(_x7, _x8, _x9, _x0) {
   return _addHtmlSpan.apply(this, arguments);
 }
 function _addHtmlSpan() {
-  _addHtmlSpan = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (element, node, width, classes, addBackground = false, config = (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_2__.getConfig)()) {
+  _addHtmlSpan = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (element, node, width, classes, addBackground = false, config = (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_2__.getConfig)()) {
     const fo = element.append("foreignObject");
     fo.attr("width", `${10 * width}px`);
     fo.attr("height", `${10 * width}px`);
@@ -43966,10 +43966,10 @@ function replaceIconSubstring(_x1) {
   return _replaceIconSubstring.apply(this, arguments);
 }
 function _replaceIconSubstring() {
-  _replaceIconSubstring = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, config = {}) {
+  _replaceIconSubstring = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, config = {}) {
     const pendingReplacements = [];
     text.replace(/(fa[bklrs]?):fa-([\w-]+)/g, (fullMatch, prefix, iconName) => {
-      pendingReplacements.push((0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+      pendingReplacements.push((0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
         const registeredIconName = `${prefix}:${iconName}`;
         if (yield isIconAvailable(registeredIconName)) {
           return yield getIconSVG(registeredIconName, void 0, {
@@ -43988,7 +43988,7 @@ function _replaceIconSubstring() {
 }
 (0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_3__.__name)(replaceIconSubstring, "replaceIconSubstring");
 var createText = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_3__.__name)(/*#__PURE__*/function () {
-  var _ref4 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (el, text = "", {
+  var _ref4 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (el, text = "", {
     style = "",
     isTitle = false,
     classes = "",
@@ -44055,7 +44055,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   setNodeElem: () => (/* binding */ setNodeElem),
 /* harmony export */   updateNodeBounds: () => (/* binding */ updateNodeBounds)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _chunk_CVBHYZKI_mjs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./chunk-CVBHYZKI.mjs */ 32239);
 /* harmony import */ var _chunk_ATLVNIR6_mjs__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./chunk-ATLVNIR6.mjs */ 19753);
 /* harmony import */ var _chunk_JA3XYJ7Z_mjs__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./chunk-JA3XYJ7Z.mjs */ 59355);
@@ -44075,7 +44075,7 @@ __webpack_require__.r(__webpack_exports__);
 // src/rendering-util/rendering-elements/shapes/util.ts
 
 var labelHelper = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(/*#__PURE__*/function () {
-  var _ref = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, _classes) {
+  var _ref = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, _classes) {
     let cssClasses;
     const useHtmlLabels = node.useHtmlLabels || (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.evaluate)((0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.getConfig2)()?.htmlLabels);
     if (!_classes) {
@@ -44158,7 +44158,7 @@ var labelHelper = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE
   };
 }(), "labelHelper");
 var insertLabel = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(/*#__PURE__*/function () {
-  var _ref2 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, label, options) {
+  var _ref2 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, label, options) {
     const useHtmlLabels = options.useHtmlLabels || (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.evaluate)((0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.getConfig2)()?.flowchart?.htmlLabels);
     const labelEl = parent.insert("g").attr("class", "label").attr("style", options.labelStyle || "");
     const text2 = yield (0,_chunk_JA3XYJ7Z_mjs__WEBPACK_IMPORTED_MODULE_3__.createText)(labelEl, (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.sanitizeText)((0,_chunk_S3R3BYOJ_mjs__WEBPACK_IMPORTED_MODULE_4__.decodeEntities)(label), (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.getConfig2)()), {
@@ -44292,7 +44292,7 @@ function addHtmlLabel(_x7) {
   return _addHtmlLabel.apply(this, arguments);
 }
 function _addHtmlLabel() {
-  _addHtmlLabel = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (node) {
+  _addHtmlLabel = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (node) {
     const fo = (0,d3__WEBPACK_IMPORTED_MODULE_7__.select)(document.createElementNS("http://www.w3.org/2000/svg", "foreignObject"));
     const div = fo.append("xhtml:div");
     const config = (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.getConfig2)();
@@ -44316,7 +44316,7 @@ function _addHtmlLabel() {
 }
 (0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(addHtmlLabel, "addHtmlLabel");
 var createLabel = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(/*#__PURE__*/function () {
-  var _ref3 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (_vertexText, style, isTitle, isNode) {
+  var _ref3 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (_vertexText, style, isTitle, isNode) {
     let vertexText = _vertexText || "";
     if (typeof vertexText === "object") {
       vertexText = vertexText[0];
@@ -44389,7 +44389,7 @@ var createRoundedRectPathD = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPO
 
 // src/rendering-util/rendering-elements/clusters.js
 var rect = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(/*#__PURE__*/function () {
-  var _ref4 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref4 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     _chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.log.info("Creating subgraph rect for ", node.id, node);
     const siteConfig = (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.getConfig2)();
     const {
@@ -44504,7 +44504,7 @@ var noteGroup = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6
   };
 }, "noteGroup");
 var roundedWithTitle = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(/*#__PURE__*/function () {
-  var _ref5 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref5 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const siteConfig = (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.getConfig2)();
     const {
       themeVariables,
@@ -44590,7 +44590,7 @@ var roundedWithTitle = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_M
   };
 }(), "roundedWithTitle");
 var kanbanSection = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(/*#__PURE__*/function () {
-  var _ref6 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref6 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     _chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.log.info("Creating subgraph rect for ", node.id, node);
     const siteConfig = (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.getConfig2)();
     const {
@@ -44742,7 +44742,7 @@ var shapes = {
 };
 var clusterElems = /* @__PURE__ */new Map();
 var insertCluster = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_6__.__name)(/*#__PURE__*/function () {
-  var _ref7 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, node) {
+  var _ref7 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, node) {
     const shape = node.shape || "rect";
     const cluster = yield shapes[shape](elem, node);
     clusterElems.set(node.id, cluster);
@@ -44978,7 +44978,7 @@ function bowTieRect(_x18, _x19) {
   return _bowTieRect.apply(this, arguments);
 }
 function _bowTieRect() {
-  _bowTieRect = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _bowTieRect = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -45049,7 +45049,7 @@ function card(_x20, _x21) {
   return _card.apply(this, arguments);
 }
 function _card() {
-  _card = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _card = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -45169,7 +45169,7 @@ function circle(_x22, _x23, _x24) {
   return _circle.apply(this, arguments);
 }
 function _circle() {
-  _circle = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, options) {
+  _circle = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, options) {
     const {
       labelStyles,
       nodeStyles
@@ -45302,7 +45302,7 @@ function curlyBraceLeft(_x25, _x26) {
   return _curlyBraceLeft.apply(this, arguments);
 }
 function _curlyBraceLeft() {
-  _curlyBraceLeft = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _curlyBraceLeft = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -45407,7 +45407,7 @@ function curlyBraceRight(_x27, _x28) {
   return _curlyBraceRight.apply(this, arguments);
 }
 function _curlyBraceRight() {
-  _curlyBraceRight = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _curlyBraceRight = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -45512,7 +45512,7 @@ function curlyBraces(_x29, _x30) {
   return _curlyBraces.apply(this, arguments);
 }
 function _curlyBraces() {
-  _curlyBraces = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _curlyBraces = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -45616,7 +45616,7 @@ function curvedTrapezoid(_x31, _x32) {
   return _curvedTrapezoid.apply(this, arguments);
 }
 function _curvedTrapezoid() {
-  _curvedTrapezoid = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _curvedTrapezoid = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -45697,7 +45697,7 @@ function cylinder(_x33, _x34) {
   return _cylinder.apply(this, arguments);
 }
 function _cylinder() {
-  _cylinder = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _cylinder = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -45766,7 +45766,7 @@ function dividedRectangle(_x35, _x36) {
   return _dividedRectangle.apply(this, arguments);
 }
 function _dividedRectangle() {
-  _dividedRectangle = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _dividedRectangle = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -45840,7 +45840,7 @@ function doublecircle(_x37, _x38) {
   return _doublecircle.apply(this, arguments);
 }
 function _doublecircle() {
-  _doublecircle = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _doublecircle = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -45949,7 +45949,7 @@ function flippedTriangle(_x39, _x40) {
   return _flippedTriangle.apply(this, arguments);
 }
 function _flippedTriangle() {
-  _flippedTriangle = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _flippedTriangle = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -46066,7 +46066,7 @@ function halfRoundedRectangle(_x41, _x42) {
   return _halfRoundedRectangle.apply(this, arguments);
 }
 function _halfRoundedRectangle() {
-  _halfRoundedRectangle = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _halfRoundedRectangle = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -46134,7 +46134,7 @@ function hexagon(_x43, _x44) {
   return _hexagon.apply(this, arguments);
 }
 function _hexagon() {
-  _hexagon = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _hexagon = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -46214,7 +46214,7 @@ function hourglass(_x45, _x46) {
   return _hourglass.apply(this, arguments);
 }
 function _hourglass() {
-  _hourglass = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _hourglass = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -46279,7 +46279,7 @@ function icon(_x47, _x48, _x49) {
   return _icon.apply(this, arguments);
 }
 function _icon() {
-  _icon = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, {
+  _icon = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, {
     config: {
       themeVariables,
       flowchart
@@ -46425,7 +46425,7 @@ function iconCircle(_x50, _x51, _x52) {
   return _iconCircle.apply(this, arguments);
 }
 function _iconCircle() {
-  _iconCircle = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, {
+  _iconCircle = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, {
     config: {
       themeVariables,
       flowchart
@@ -46509,7 +46509,7 @@ function iconRounded(_x53, _x54, _x55) {
   return _iconRounded.apply(this, arguments);
 }
 function _iconRounded() {
-  _iconRounded = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, {
+  _iconRounded = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, {
     config: {
       themeVariables,
       flowchart
@@ -46656,7 +46656,7 @@ function iconSquare(_x56, _x57, _x58) {
   return _iconSquare.apply(this, arguments);
 }
 function _iconSquare() {
-  _iconSquare = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, {
+  _iconSquare = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, {
     config: {
       themeVariables,
       flowchart
@@ -46803,7 +46803,7 @@ function imageSquare(_x59, _x60, _x61) {
   return _imageSquare.apply(this, arguments);
 }
 function _imageSquare() {
-  _imageSquare = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, {
+  _imageSquare = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, {
     config: {
       flowchart
     }
@@ -46937,7 +46937,7 @@ function inv_trapezoid(_x62, _x63) {
   return _inv_trapezoid.apply(this, arguments);
 }
 function _inv_trapezoid() {
-  _inv_trapezoid = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _inv_trapezoid = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -46999,7 +46999,7 @@ function drawRect(_x64, _x65, _x66) {
   return _drawRect.apply(this, arguments);
 }
 function _drawRect() {
-  _drawRect = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, options) {
+  _drawRect = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, options) {
     const {
       labelStyles,
       nodeStyles
@@ -47053,7 +47053,7 @@ function labelRect(_x67, _x68) {
   return _labelRect.apply(this, arguments);
 }
 function _labelRect() {
-  _labelRect = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _labelRect = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg,
       bbox,
@@ -47081,7 +47081,7 @@ function lean_left(_x69, _x70) {
   return _lean_left.apply(this, arguments);
 }
 function _lean_left() {
-  _lean_left = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _lean_left = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -47143,7 +47143,7 @@ function lean_right(_x71, _x72) {
   return _lean_right.apply(this, arguments);
 }
 function _lean_right() {
-  _lean_right = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _lean_right = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -47275,7 +47275,7 @@ function linedCylinder(_x73, _x74) {
   return _linedCylinder.apply(this, arguments);
 }
 function _linedCylinder() {
-  _linedCylinder = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _linedCylinder = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -47345,7 +47345,7 @@ function linedWaveEdgedRect(_x75, _x76) {
   return _linedWaveEdgedRect.apply(this, arguments);
 }
 function _linedWaveEdgedRect() {
-  _linedWaveEdgedRect = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _linedWaveEdgedRect = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -47419,7 +47419,7 @@ function multiRect(_x77, _x78) {
   return _multiRect.apply(this, arguments);
 }
 function _multiRect() {
-  _multiRect = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _multiRect = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -47534,7 +47534,7 @@ function multiWaveEdgedRectangle(_x79, _x80) {
   return _multiWaveEdgedRectangle.apply(this, arguments);
 }
 function _multiWaveEdgedRectangle() {
-  _multiWaveEdgedRectangle = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _multiWaveEdgedRectangle = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -47648,7 +47648,7 @@ function note(_x81, _x82, _x83) {
   return _note.apply(this, arguments);
 }
 function _note() {
-  _note = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, {
+  _note = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, {
     config: {
       themeVariables
     }
@@ -47712,7 +47712,7 @@ function question(_x84, _x85) {
   return _question.apply(this, arguments);
 }
 function _question() {
-  _question = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _question = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -47796,7 +47796,7 @@ function rect_left_inv_arrow(_x86, _x87) {
   return _rect_left_inv_arrow.apply(this, arguments);
 }
 function _rect_left_inv_arrow() {
-  _rect_left_inv_arrow = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _rect_left_inv_arrow = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -47866,7 +47866,7 @@ function rectWithTitle(_x88, _x89) {
   return _rectWithTitle.apply(this, arguments);
 }
 function _rectWithTitle() {
-  _rectWithTitle = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _rectWithTitle = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -47989,7 +47989,7 @@ function roundedRect(_x90, _x91) {
   return _roundedRect.apply(this, arguments);
 }
 function _roundedRect() {
-  _roundedRect = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _roundedRect = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -48098,7 +48098,7 @@ function shadedProcess(_x92, _x93) {
   return _shadedProcess.apply(this, arguments);
 }
 function _shadedProcess() {
-  _shadedProcess = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _shadedProcess = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -48171,7 +48171,7 @@ function slopedRect(_x94, _x95) {
   return _slopedRect.apply(this, arguments);
 }
 function _slopedRect() {
-  _slopedRect = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _slopedRect = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -48236,7 +48236,7 @@ function squareRect2(_x96, _x97) {
   return _squareRect.apply(this, arguments);
 }
 function _squareRect() {
-  _squareRect = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _squareRect = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const options = {
       rx: 0,
       ry: 0,
@@ -48256,7 +48256,7 @@ function stadium(_x98, _x99) {
   return _stadium.apply(this, arguments);
 }
 function _stadium() {
-  _stadium = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _stadium = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -48314,7 +48314,7 @@ function state(_x100, _x101) {
   return _state.apply(this, arguments);
 }
 function _state() {
-  _state = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _state = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const options = {
       rx: 5,
       ry: 5,
@@ -48417,7 +48417,7 @@ function subroutine(_x102, _x103) {
   return _subroutine.apply(this, arguments);
 }
 function _subroutine() {
-  _subroutine = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _subroutine = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -48499,7 +48499,7 @@ function taggedRect(_x104, _x105) {
   return _taggedRect.apply(this, arguments);
 }
 function _taggedRect() {
-  _taggedRect = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _taggedRect = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -48580,7 +48580,7 @@ function taggedWaveEdgedRectangle(_x106, _x107) {
   return _taggedWaveEdgedRectangle.apply(this, arguments);
 }
 function _taggedWaveEdgedRectangle() {
-  _taggedWaveEdgedRectangle = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _taggedWaveEdgedRectangle = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -48662,7 +48662,7 @@ function text(_x108, _x109) {
   return _text.apply(this, arguments);
 }
 function _text() {
-  _text = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _text = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -48709,7 +48709,7 @@ function tiltedCylinder(_x110, _x111) {
   return _tiltedCylinder.apply(this, arguments);
 }
 function _tiltedCylinder() {
-  _tiltedCylinder = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _tiltedCylinder = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -48787,7 +48787,7 @@ function trapezoid(_x112, _x113) {
   return _trapezoid.apply(this, arguments);
 }
 function _trapezoid() {
-  _trapezoid = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _trapezoid = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -48849,7 +48849,7 @@ function trapezoidalPentagon(_x114, _x115) {
   return _trapezoidalPentagon.apply(this, arguments);
 }
 function _trapezoidalPentagon() {
-  _trapezoidalPentagon = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _trapezoidalPentagon = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -48918,7 +48918,7 @@ function triangle(_x116, _x117) {
   return _triangle.apply(this, arguments);
 }
 function _triangle() {
-  _triangle = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _triangle = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -48981,7 +48981,7 @@ function waveEdgedRectangle(_x118, _x119) {
   return _waveEdgedRectangle.apply(this, arguments);
 }
 function _waveEdgedRectangle() {
-  _waveEdgedRectangle = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _waveEdgedRectangle = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -49047,7 +49047,7 @@ function waveRectangle(_x120, _x121) {
   return _waveRectangle.apply(this, arguments);
 }
 function _waveRectangle() {
-  _waveRectangle = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _waveRectangle = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -49116,7 +49116,7 @@ function windowPane(_x122, _x123) {
   return _windowPane.apply(this, arguments);
 }
 function _windowPane() {
-  _windowPane = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _windowPane = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -49186,7 +49186,7 @@ function erBox(_x124, _x125) {
   return _erBox.apply(this, arguments);
 }
 function _erBox() {
-  _erBox = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _erBox = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const entityNode = node;
     if (entityNode.alias) {
       node.label = entityNode.alias;
@@ -49391,7 +49391,7 @@ function addText(_x126, _x127, _x128) {
   return _addText.apply(this, arguments);
 }
 function _addText() {
-  _addText = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (shapeSvg, labelText, config, translateX = 0, translateY = 0, classes = [], style = "") {
+  _addText = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (shapeSvg, labelText, config, translateX = 0, translateY = 0, classes = [], style = "") {
     const label = shapeSvg.insert("g").attr("class", `label ${classes.join(" ")}`).attr("transform", `translate(${translateX}, ${translateY})`).attr("style", style);
     if (labelText !== (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.parseGenericTypes)(labelText)) {
       labelText = (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.parseGenericTypes)(labelText);
@@ -49435,7 +49435,7 @@ function textHelper(_x129, _x130, _x131, _x132) {
   return _textHelper.apply(this, arguments);
 }
 function _textHelper() {
-  _textHelper = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, config, useHtmlLabels, GAP = config.class.padding ?? 12) {
+  _textHelper = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, config, useHtmlLabels, GAP = config.class.padding ?? 12) {
     const TEXT_PADDING = !useHtmlLabels ? 3 : 0;
     const shapeSvg = parent.insert("g").attr("class", getNodeClasses(node)).attr("id", node.domId || node.id);
     let annotationGroup = null;
@@ -49497,7 +49497,7 @@ function addText2(_x133, _x134, _x135) {
   return _addText2.apply(this, arguments);
 }
 function _addText2() {
-  _addText2 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parentGroup, node, yOffset, styles = []) {
+  _addText2 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parentGroup, node, yOffset, styles = []) {
     const textEl = parentGroup.insert("g").attr("class", "label").attr("style", styles.join("; "));
     const config = (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.getConfig)();
     let useHtmlLabels = "useHtmlLabels" in node ? node.useHtmlLabels : (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.evaluate)(config.htmlLabels) ?? true;
@@ -49589,7 +49589,7 @@ function classBox(_x136, _x137) {
   return _classBox.apply(this, arguments);
 }
 function _classBox() {
-  _classBox = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _classBox = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const config = (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_5__.getConfig2)();
     const PADDING = config.class.padding ?? 12;
     const GAP = PADDING;
@@ -49712,7 +49712,7 @@ function requirementBox(_x138, _x139) {
   return _requirementBox.apply(this, arguments);
 }
 function _requirementBox() {
-  _requirementBox = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _requirementBox = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -49798,7 +49798,7 @@ function addText3(_x140, _x141, _x142) {
   return _addText3.apply(this, arguments);
 }
 function _addText3() {
-  _addText3 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parentGroup, inputText, yOffset, style = "") {
+  _addText3 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parentGroup, inputText, yOffset, style = "") {
     if (inputText === "") {
       return 0;
     }
@@ -49858,7 +49858,7 @@ function kanbanItem(_x143, _x144, _x145) {
   return _kanbanItem.apply(this, arguments);
 }
 function _kanbanItem() {
-  _kanbanItem = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, kanbanNode, {
+  _kanbanItem = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, kanbanNode, {
     config
   }) {
     const {
@@ -49958,7 +49958,7 @@ function bang(_x146, _x147) {
   return _bang.apply(this, arguments);
 }
 function _bang() {
-  _bang = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _bang = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -50031,7 +50031,7 @@ function cloud(_x148, _x149) {
   return _cloud.apply(this, arguments);
 }
 function _cloud() {
-  _cloud = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _cloud = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -50098,7 +50098,7 @@ function defaultMindmapNode(_x150, _x151) {
   return _defaultMindmapNode.apply(this, arguments);
 }
 function _defaultMindmapNode() {
-  _defaultMindmapNode = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _defaultMindmapNode = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       labelStyles,
       nodeStyles
@@ -50147,7 +50147,7 @@ function mindmapCircle(_x152, _x153) {
   return _mindmapCircle.apply(this, arguments);
 }
 function _mindmapCircle() {
-  _mindmapCircle = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  _mindmapCircle = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const options = {
       padding: node.padding ?? 0
     };
@@ -50540,7 +50540,7 @@ function insertNode(_x154, _x155, _x156) {
   return _insertNode.apply(this, arguments);
 }
 function _insertNode() {
-  _insertNode = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, node, renderOptions) {
+  _insertNode = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, node, renderOptions) {
     let newEl;
     let el;
     if (node.shape === "rect") {
@@ -53425,7 +53425,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   registerLayoutLoaders: () => (/* binding */ registerLayoutLoaders),
 /* harmony export */   render: () => (/* binding */ render)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _chunk_QXUST7PY_mjs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./chunk-QXUST7PY.mjs */ 98954);
 /* harmony import */ var _chunk_JZLCHNYA_mjs__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./chunk-JZLCHNYA.mjs */ 87452);
 /* harmony import */ var _chunk_S3R3BYOJ_mjs__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./chunk-S3R3BYOJ.mjs */ 52052);
@@ -53463,19 +53463,19 @@ var registerLayoutLoaders = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPOR
 var registerDefaultLayoutLoaders = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_5__.__name)(() => {
   registerLayoutLoaders([{
     name: "dagre",
-    loader: /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_5__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    loader: /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_5__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       return yield __webpack_require__.e(/*! import() */ 2876).then(__webpack_require__.bind(__webpack_require__, /*! ./dagre-6UL2VRFP.mjs */ 72876));
     }), "loader")
   }, ...( true ? [{
     name: "cose-bilkent",
-    loader: /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_5__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    loader: /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_5__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       return yield __webpack_require__.e(/*! import() */ 8026).then(__webpack_require__.bind(__webpack_require__, /*! ./cose-bilkent-S5V4N54A.mjs */ 8026));
     }), "loader")
   }] : 0)]);
 }, "registerDefaultLayoutLoaders");
 registerDefaultLayoutLoaders();
 var render = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_5__.__name)(/*#__PURE__*/function () {
-  var _ref3 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (data4Layout, svg) {
+  var _ref3 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (data4Layout, svg) {
     if (!(data4Layout.layoutAlgorithm in layoutAlgorithms)) {
       throw new Error(`Unknown layout algorithm: ${data4Layout.layoutAlgorithm}`);
     }
@@ -53519,7 +53519,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   markers_default: () => (/* binding */ markers_default),
 /* harmony export */   positionEdgeLabel: () => (/* binding */ positionEdgeLabel)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _chunk_HN2XXSSU_mjs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./chunk-HN2XXSSU.mjs */ 36384);
 /* harmony import */ var _chunk_JZLCHNYA_mjs__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./chunk-JZLCHNYA.mjs */ 87452);
 /* harmony import */ var _chunk_CVBHYZKI_mjs__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./chunk-CVBHYZKI.mjs */ 32239);
@@ -53660,7 +53660,7 @@ var getLabelStyles = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MOD
   return styles;
 }, "getLabelStyles");
 var insertEdgeLabel = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_8__.__name)(/*#__PURE__*/function () {
-  var _ref = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, edge) {
+  var _ref = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, edge) {
     let useHtmlLabels = (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_7__.evaluate)((0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_7__.getConfig2)().flowchart.htmlLabels);
     const {
       labelStyles
@@ -55126,7 +55126,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "default": () => (/* binding */ mermaid_default)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _chunks_mermaid_core_chunk_XAJISQIX_mjs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./chunks/mermaid.core/chunk-XAJISQIX.mjs */ 72774);
 /* harmony import */ var _chunks_mermaid_core_chunk_EXTU4WIE_mjs__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./chunks/mermaid.core/chunk-EXTU4WIE.mjs */ 69664);
 /* harmony import */ var _chunks_mermaid_core_chunk_MI3HLSF2_mjs__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./chunks/mermaid.core/chunk-MI3HLSF2.mjs */ 24715);
@@ -55169,7 +55169,7 @@ var id = "c4";
 var detector = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*C4Context|C4Container|C4Component|C4Dynamic|C4Deployment/.test(txt);
 }, "detector");
-var loader = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 2635).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/c4Diagram-YG6GDRKO.mjs */ 72635));
@@ -55193,7 +55193,7 @@ var detector2 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPA
   }
   return /^\s*graph/.test(txt);
 }, "detector");
-var loader2 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader2 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 4545).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/flowDiagram-NV44I4VS.mjs */ 84545));
@@ -55223,7 +55223,7 @@ var detector3 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPA
   }
   return /^\s*flowchart/.test(txt);
 }, "detector");
-var loader3 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader3 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 4545).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/flowDiagram-NV44I4VS.mjs */ 84545));
@@ -55244,7 +55244,7 @@ var id4 = "er";
 var detector4 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*erDiagram/.test(txt);
 }, "detector");
-var loader4 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader4 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 9158).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/erDiagram-Q2GNP2WA.mjs */ 79158));
@@ -55265,7 +55265,7 @@ var id5 = "gitGraph";
 var detector5 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*gitGraph/.test(txt);
 }, "detector");
-var loader5 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader5 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 8617).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/gitGraphDiagram-NY62KEGX.mjs */ 18617));
@@ -55286,7 +55286,7 @@ var id6 = "gantt";
 var detector6 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*gantt/.test(txt);
 }, "detector");
-var loader6 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader6 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 2282).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/ganttDiagram-JELNMOA3.mjs */ 42282));
@@ -55307,7 +55307,7 @@ var id7 = "info";
 var detector7 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*info/.test(txt);
 }, "detector");
-var loader7 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader7 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 8431).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/infoDiagram-WHAUD3N6.mjs */ 58431));
@@ -55327,7 +55327,7 @@ var id8 = "pie";
 var detector8 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*pie/.test(txt);
 }, "detector");
-var loader8 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader8 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 1634).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/pieDiagram-ADFJNKIX.mjs */ 91634));
@@ -55347,7 +55347,7 @@ var id9 = "quadrantChart";
 var detector9 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*quadrantChart/.test(txt);
 }, "detector");
-var loader9 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader9 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 9301).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/quadrantDiagram-AYHSOK5B.mjs */ 59301));
@@ -55368,7 +55368,7 @@ var id10 = "xychart";
 var detector10 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*xychart(-beta)?/.test(txt);
 }, "detector");
-var loader10 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader10 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 7137).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/xychartDiagram-PRI3JC2R.mjs */ 67137));
@@ -55389,7 +55389,7 @@ var id11 = "requirement";
 var detector11 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*requirement(Diagram)?/.test(txt);
 }, "detector");
-var loader11 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader11 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 9062).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/requirementDiagram-UZGBJVZJ.mjs */ 29062));
@@ -55410,7 +55410,7 @@ var id12 = "sequence";
 var detector12 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*sequenceDiagram/.test(txt);
 }, "detector");
-var loader12 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader12 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 6434).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/sequenceDiagram-WL72ISMW.mjs */ 96434));
@@ -55434,7 +55434,7 @@ var detector13 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBP
   }
   return /^\s*classDiagram/.test(txt);
 }, "detector");
-var loader13 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader13 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 6976).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/classDiagram-2ON5EDUG.mjs */ 86976));
@@ -55458,7 +55458,7 @@ var detector14 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBP
   }
   return /^\s*classDiagram-v2/.test(txt);
 }, "detector");
-var loader14 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader14 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 5041).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/classDiagram-v2-WZHVMYZB.mjs */ 55041));
@@ -55482,7 +55482,7 @@ var detector15 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBP
   }
   return /^\s*stateDiagram/.test(txt);
 }, "detector");
-var loader15 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader15 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 3192).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/stateDiagram-FKZM4ZOC.mjs */ 63192));
@@ -55509,7 +55509,7 @@ var detector16 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBP
   }
   return false;
 }, "detector");
-var loader16 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader16 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 8676).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/stateDiagram-v2-4FDKWEC3.mjs */ 38676));
@@ -55530,7 +55530,7 @@ var id17 = "journey";
 var detector17 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*journey/.test(txt);
 }, "detector");
-var loader17 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader17 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 3350).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/journeyDiagram-XKPGCS4Q.mjs */ 33350));
@@ -55592,7 +55592,7 @@ var detector18 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBP
   }
   return false;
 }, "detector");
-var loader18 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader18 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 4545).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/flowDiagram-NV44I4VS.mjs */ 84545));
@@ -55613,7 +55613,7 @@ var id19 = "timeline";
 var detector19 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*timeline/.test(txt);
 }, "detector");
-var loader19 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader19 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 8957).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/timeline-definition-IT6M3QCI.mjs */ 28957));
@@ -55634,7 +55634,7 @@ var id20 = "mindmap";
 var detector20 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*mindmap/.test(txt);
 }, "detector");
-var loader20 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader20 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 4208).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/mindmap-definition-VGOIOE7T.mjs */ 34208));
@@ -55655,7 +55655,7 @@ var id21 = "kanban";
 var detector21 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*kanban/.test(txt);
 }, "detector");
-var loader21 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader21 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 543).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/kanban-definition-3W4ZIXB7.mjs */ 90543));
@@ -55676,7 +55676,7 @@ var id22 = "sankey";
 var detector22 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*sankey(-beta)?/.test(txt);
 }, "detector");
-var loader22 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader22 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 7746).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/sankeyDiagram-TZEHDZUN.mjs */ 57746));
@@ -55697,7 +55697,7 @@ var id23 = "packet";
 var detector23 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*packet(-beta)?/.test(txt);
 }, "detector");
-var loader23 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader23 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 2033).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/diagram-S2PKOQOG.mjs */ 62033));
@@ -55717,7 +55717,7 @@ var id24 = "radar";
 var detector24 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*radar-beta/.test(txt);
 }, "detector");
-var loader24 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader24 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 2810).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/diagram-QEK2KX5R.mjs */ 32810));
@@ -55737,7 +55737,7 @@ var id25 = "block";
 var detector25 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*block(-beta)?/.test(txt);
 }, "detector");
-var loader25 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader25 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 8642).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/blockDiagram-VD42YOAC.mjs */ 28642));
@@ -55758,7 +55758,7 @@ var id26 = "architecture";
 var detector26 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*architecture/.test(txt);
 }, "detector");
-var loader26 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader26 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 2699).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/architectureDiagram-VXUJARFQ.mjs */ 32699));
@@ -55779,7 +55779,7 @@ var id27 = "treemap";
 var detector27 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(txt => {
   return /^\s*treemap/.test(txt);
 }, "detector");
-var loader27 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loader27 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   const {
     diagram: diagram2
   } = yield __webpack_require__.e(/*! import() */ 5559).then(__webpack_require__.bind(__webpack_require__, /*! ./chunks/mermaid.core/diagram-PSM6KHXK.mjs */ 55559));
@@ -55832,10 +55832,10 @@ var addDiagrams = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEB
 }, "addDiagrams");
 
 // src/diagram-api/loadDiagram.ts
-var loadRegisteredDiagrams = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var loadRegisteredDiagrams = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   _chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.log.debug(`Loading registered diagrams`);
   const results = yield Promise.allSettled(Object.entries(_chunks_mermaid_core_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_12__.detectors).map(/*#__PURE__*/function () {
-    var _ref27 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* ([key, {
+    var _ref27 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* ([key, {
       detector: detector28,
       loader: loader28
     }]) {
@@ -55917,7 +55917,7 @@ var Diagram = class _Diagram {
     (0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(this, "Diagram");
   }
   static fromText(_x2) {
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, metadata = {}) {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, metadata = {}) {
       const config = (0,_chunks_mermaid_core_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_12__.getConfig)();
       const type = (0,_chunks_mermaid_core_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_12__.detectType)(text, config);
       text = (0,_chunks_mermaid_core_chunk_S3R3BYOJ_mjs__WEBPACK_IMPORTED_MODULE_11__.encodeEntities)(text) + "\n";
@@ -55954,7 +55954,7 @@ var Diagram = class _Diagram {
   }
   render(id28, version) {
     var _this = this;
-    return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+    return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       yield _this.renderer.draw(_this.text, id28, version, _this);
     })();
   }
@@ -56102,7 +56102,7 @@ function parse(_x3, _x4) {
   return _parse.apply(this, arguments);
 }
 function _parse() {
-  _parse = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, parseOptions) {
+  _parse = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, parseOptions) {
     addDiagrams();
     try {
       const {
@@ -56204,7 +56204,7 @@ var removeExistingElements = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4
   doc.getElementById(iFrameId)?.remove();
 }, "removeExistingElements");
 var render = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/function () {
-  var _ref28 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (id28, text, svgContainingElement) {
+  var _ref28 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (id28, text, svgContainingElement) {
     addDiagrams();
     const processed = processAndSetConfigs(text);
     text = processed.code;
@@ -56396,7 +56396,7 @@ var handleError = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEB
     }
   }
 }, "handleError");
-var run = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (options = {
+var run = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (options = {
   querySelector: ".mermaid"
 }) {
   try {
@@ -56414,7 +56414,7 @@ var run = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMP
     }
   }
 }), "run");
-var runThrowsErrors = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* ({
+var runThrowsErrors = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* ({
   postRenderCallback,
   querySelector,
   nodes
@@ -56478,7 +56478,7 @@ var initialize2 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEB
   mermaidAPI.initialize(config);
 }, "initialize");
 var init = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/function () {
-  var _ref31 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (config, nodes, callback) {
+  var _ref31 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (config, nodes, callback) {
     _chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.log.warn("mermaid.init is deprecated. Please use run instead.");
     if (config) {
       initialize2(config);
@@ -56503,7 +56503,7 @@ var init = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IM
   };
 }(), "init");
 var registerExternalDiagrams = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/function () {
-  var _ref32 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (diagrams, {
+  var _ref32 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (diagrams, {
     lazyLoad = true
   } = {}) {
     addDiagrams();
@@ -56534,7 +56534,7 @@ var setParseErrorHandler = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF
 }, "setParseErrorHandler");
 var executionQueue = [];
 var executionQueueRunning = false;
-var executeQueue = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+var executeQueue = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/(0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
   if (executionQueueRunning) {
     return;
   }
@@ -56552,7 +56552,7 @@ var executeQueue = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WE
   executionQueueRunning = false;
 }), "executeQueue");
 var parse2 = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(/*#__PURE__*/function () {
-  var _ref34 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, parseOptions) {
+  var _ref34 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, parseOptions) {
     return new Promise((resolve, reject) => {
       const performCall = /* @__PURE__ */(0,_chunks_mermaid_core_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_13__.__name)(() => new Promise((res, rej) => {
         mermaidAPI.parse(text, parseOptions).then(r => {

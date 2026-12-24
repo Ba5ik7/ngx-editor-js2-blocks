@@ -28,19 +28,14 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   NgxEditorJs2MfeLoaderClientComponent: () => (/* binding */ NgxEditorJs2MfeLoaderClientComponent),
 /* harmony export */   NgxEditorJs2MfeLoaderComponent: () => (/* binding */ NgxEditorJs2MfeLoaderComponent)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
-/* harmony import */ var _angular_architects_module_federation__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @angular-architects/module-federation */ 67081);
-/* harmony import */ var _angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @angular/cdk/drag-drop */ 8778);
-/* harmony import */ var _angular_common__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @angular/common */ 11674);
-/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @angular/core */ 51356);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @angular/cdk/drag-drop */ 8778);
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @angular/core */ 51356);
+/* harmony import */ var _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @tmdjr/ngx-editor-js2 */ 97023);
+/* harmony import */ var _angular_architects_module_federation__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @angular-architects/module-federation */ 67081);
 /* harmony import */ var _angular_forms__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @angular/forms */ 14332);
-/* harmony import */ var _angular_material_button__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @angular/material/button */ 31944);
-/* harmony import */ var _angular_material_icon__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @angular/material/icon */ 81836);
-/* harmony import */ var _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @tmdjr/ngx-editor-js2 */ 40623);
-/* harmony import */ var _angular_core_rxjs_interop__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @angular/core/rxjs-interop */ 51404);
-/* harmony import */ var _angular_material_form_field__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! @angular/material/form-field */ 66080);
-/* harmony import */ var _angular_material_input__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! @angular/material/input */ 91638);
-/* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! rxjs */ 44866);
+/* harmony import */ var _angular_material_icon__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @angular/material/icon */ 81836);
+/* harmony import */ var _angular_common__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @angular/common */ 11674);
 
 
 
@@ -52,342 +47,208 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-
-
-
-
-
-
-function MfeLoaderConfigComponent_Conditional_0_Conditional_7_Template(rf, ctx) {
+function MfeLoaderConfigComponent_Conditional_11_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](0, "mat-error");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "p", 6);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
-    const vm_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtextInterpolate"](vm_r2.configFormErrorMessages["remoteName"]);
+    const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](ctx_r0.error());
   }
 }
-function MfeLoaderConfigComponent_Conditional_0_Conditional_12_Template(rf, ctx) {
+function MfeLoaderConfigComponent_Conditional_12_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](0, "mat-error");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-  }
-  if (rf & 2) {
-    const vm_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtextInterpolate"](vm_r2.configFormErrorMessages["url"]);
-  }
-}
-function MfeLoaderConfigComponent_Conditional_0_Conditional_17_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](0, "mat-error");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-  }
-  if (rf & 2) {
-    const vm_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtextInterpolate"](vm_r2.configFormErrorMessages["exposedModule"]);
-  }
-}
-function MfeLoaderConfigComponent_Conditional_0_Template(rf, ctx) {
-  if (rf & 1) {
-    const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](0, "form", 0)(1, "h2", 1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](2, "MFE Remote Configurations");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](3, "mat-form-field")(4, "mat-label");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](5, "MFE Remote Name");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelement"](6, "input", 2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditionalCreate"](7, MfeLoaderConfigComponent_Conditional_0_Conditional_7_Template, 2, 1, "mat-error");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](8, "mat-form-field")(9, "mat-label");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](10, "Remote URL");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelement"](11, "input", 3);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditionalCreate"](12, MfeLoaderConfigComponent_Conditional_0_Conditional_12_Template, 2, 1, "mat-error");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](13, "mat-form-field")(14, "mat-label");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](15, "Exposed Module");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelement"](16, "input", 4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditionalCreate"](17, MfeLoaderConfigComponent_Conditional_0_Conditional_17_Template, 2, 1, "mat-error");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](18, "div", 5)(19, "button", 6);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵlistener"]("click", function MfeLoaderConfigComponent_Conditional_0_Template_button_click_19_listener() {
-      const vm_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵrestoreView"](_r1);
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵresetView"](ctx_r2.updateMfeURL(vm_r2.mfeLoaderConfigForm));
-    });
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](20, " Save ");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](21, "button", 7);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵlistener"]("click", function MfeLoaderConfigComponent_Conditional_0_Template_button_click_21_listener() {
-      _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵrestoreView"](_r1);
-      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵresetView"](ctx_r2.closeConfig());
-    });
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](22, " Cancel ");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]()()();
-  }
-  if (rf & 2) {
-    let tmp_3_0;
-    let tmp_4_0;
-    let tmp_5_0;
-    const vm_r2 = ctx;
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("formGroup", vm_r2.mfeLoaderConfigForm);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵadvance"](7);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditional"](((tmp_3_0 = vm_r2.mfeLoaderConfigForm.get("remoteName")) == null ? null : tmp_3_0.errors) ? 7 : -1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵadvance"](5);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditional"](((tmp_4_0 = vm_r2.mfeLoaderConfigForm.get("url")) == null ? null : tmp_4_0.errors) ? 12 : -1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵadvance"](5);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditional"](((tmp_5_0 = vm_r2.mfeLoaderConfigForm.get("exposedModule")) == null ? null : tmp_5_0.errors) ? 17 : -1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵadvance"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("disabled", vm_r2.mfeLoaderConfigForm.invalid);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "p");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1, "Use the exported component name and the module exposed by the remote.");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
 }
 const _c0 = ["mfeHost"];
+function NgxEditorJs2MfeLoaderComponent_Conditional_1_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "mfe-loader-config", 5);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("cancel", function NgxEditorJs2MfeLoaderComponent_Conditional_1_Template_mfe_loader_config_cancel_0_listener() {
+      _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r1);
+      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r1.editing.set(false));
+    })("save", function NgxEditorJs2MfeLoaderComponent_Conditional_1_Template_mfe_loader_config_save_0_listener($event) {
+      _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r1);
+      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r1.load($event, true));
+    });
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("value", ctx_r1.value())("busy", ctx_r1.busy())("error", ctx_r1.error());
+  }
+}
 function NgxEditorJs2MfeLoaderComponent_Conditional_2_Template(rf, ctx) {
   if (rf & 1) {
-    const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](0, "div", 3)(1, "button", 6);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵlistener"]("click", function NgxEditorJs2MfeLoaderComponent_Conditional_2_Template_button_click_1_listener() {
-      _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵrestoreView"](_r1);
-      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵresetView"](ctx_r1.openEditUrlOverlay());
+    const _r3 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 3)(1, "button", 6);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("click", function NgxEditorJs2MfeLoaderComponent_Conditional_2_Template_button_click_1_listener() {
+      _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r3);
+      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r1.edit());
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](2, "mat-icon");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](3, "edit");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]()()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()();
   }
   if (rf & 2) {
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("ngClass", ctx_r1.savedAction());
+    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate1"](" ", ctx_r1.value().url ? "Edit" : "Configure", " embed ");
   }
 }
-function NgxEditorJs2MfeLoaderComponent_Conditional_3_Template(rf, ctx) {
-  if (rf & 1) {
-    const _r3 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](0, "mfe-loader-config", 7);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵlistener"]("mfeValue", function NgxEditorJs2MfeLoaderComponent_Conditional_3_Template_mfe_loader_config_mfeValue_0_listener($event) {
-      _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵrestoreView"](_r3);
-      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵresetView"](ctx_r1.updateMfeRemote($event));
-    });
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-  }
-  if (rf & 2) {
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("value", ctx_r1.value());
-  }
-}
-function NgxEditorJs2MfeLoaderComponent_Conditional_6_Template(rf, ctx) {
-  if (rf & 1) {
-    const _r4 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](0, "mfe-loader-error-dialog", 8);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵlistener"]("close", function NgxEditorJs2MfeLoaderComponent_Conditional_6_Template_mfe_loader_error_dialog_close_0_listener() {
-      _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵrestoreView"](_r4);
-      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵresetView"](ctx_r1.closeErrorDialog());
-    });
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-  }
-  if (rf & 2) {
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("errorMessage", ctx_r1.errorLoadingMfeMessage());
-  }
-}
-function NgxEditorJs2MfeLoaderClientComponent_Conditional_0_Conditional_0_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](0, "p", 0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](1, "Embedded component not enabled.");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-  }
-}
-function NgxEditorJs2MfeLoaderClientComponent_Conditional_0_Conditional_1_Conditional_0_ng_container_0_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementContainer"](0);
-  }
-}
-function NgxEditorJs2MfeLoaderClientComponent_Conditional_0_Conditional_1_Conditional_0_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtemplate"](0, NgxEditorJs2MfeLoaderClientComponent_Conditional_0_Conditional_1_Conditional_0_ng_container_0_Template, 1, 0, "ng-container", 1);
-  }
-  if (rf & 2) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("ngComponentOutlet", ctx);
-  }
-}
-function NgxEditorJs2MfeLoaderClientComponent_Conditional_0_Conditional_1_Conditional_1_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](0, "p", 0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](1, "Embedded component unavailable.");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-  }
-}
-function NgxEditorJs2MfeLoaderClientComponent_Conditional_0_Conditional_1_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditionalCreate"](0, NgxEditorJs2MfeLoaderClientComponent_Conditional_0_Conditional_1_Conditional_0_Template, 1, 1, "ng-container")(1, NgxEditorJs2MfeLoaderClientComponent_Conditional_0_Conditional_1_Conditional_1_Template, 2, 0, "p", 0);
-  }
-  if (rf & 2) {
-    let tmp_3_0;
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditional"]((tmp_3_0 = ctx.component) ? 0 : 1, tmp_3_0);
-  }
-}
+const _c1 = "[_nghost-%COMP%]{display:block;min-width:0;overflow-wrap:anywhere;font:400 16px/1.5 var(--ngx-font-body, system-ui, sans-serif);color:var(--ngx-color-text, #152340);--edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-border, #dadddc);--field-edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-outline, #67728a);--radius: var(--ngx-radius, 10px);--surface: var(--ngx-color-surface, #fff);--ink: var(--ngx-color-text, #152340);--link: var(--ngx-color-secondary, #2148bd);--muted: var(--ngx-color-muted, #45546b);--tint: var(--ngx-color-tint, #e4ebfc);--mint: var(--ngx-color-mint, #dcece6);--deep: var(--ngx-color-deep, #142342);--on-tint: var(--ink)}[data-ngx-theme=\"rewind-dark\"][_nghost-%COMP%], [data-ngx-theme=\"rewind-dark\"]   [_nghost-%COMP%]{--on-tint: var(--deep)}*[_ngcontent-%COMP%]{box-sizing:border-box}.card[_ngcontent-%COMP%]{background:var(--surface);border:var(--edge);border-radius:var(--radius);padding:clamp(14px,3%,24px)}button[_ngcontent-%COMP%]{cursor:pointer;border:0;color:var(--link);background:transparent;font:600 15px/1.35 var(--ngx-font-body, system-ui, sans-serif);display:inline-flex;gap:8px;align-items:center;justify-content:center;min-height:40px;border-radius:var(--radius);padding:6px 12px}button[_ngcontent-%COMP%]:disabled{opacity:.55;cursor:default}button[_ngcontent-%COMP%]:enabled:hover{background:var(--tint);color:var(--on-tint)}.primary[_ngcontent-%COMP%], .secondary[_ngcontent-%COMP%]{min-width:min(112px,45%);padding-inline:20px;border:var(--field-edge)}.primary[_ngcontent-%COMP%]{color:var(--ngx-color-on-action, #fff);background:var(--ngx-color-action, #2249ca);border:var(--ngx-action-border, 1px solid transparent);box-shadow:var(--ngx-depth, none)}.primary[_ngcontent-%COMP%]:enabled:hover{background:var(--ngx-color-action-hover, #163596);color:var(--ngx-color-on-action, #fff)}.actions[_ngcontent-%COMP%]{display:flex;gap:14px;align-items:center;justify-content:flex-end;flex-wrap:wrap;margin-top:20px}mat-icon[_ngcontent-%COMP%]{flex:none;font-size:20px;width:20px;height:20px}.eyebrow[_ngcontent-%COMP%]{font:500 13px/20px var(--ngx-font-mono, monospace);text-transform:uppercase;color:var(--link);margin:0}.unavailable[_ngcontent-%COMP%]{margin:0;display:flex;gap:14px;align-items:center;min-height:68px;padding:16px 20px;background:var(--ngx-color-surface-low, #eef1f8);color:var(--muted);border:var(--edge);border-radius:var(--radius);font-size:15px}[_ngcontent-%COMP%]:focus-visible{outline:2px solid var(--link);outline-offset:3px}";
 function NgxEditorJs2MfeLoaderClientComponent_Conditional_0_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditionalCreate"](0, NgxEditorJs2MfeLoaderClientComponent_Conditional_0_Conditional_0_Template, 2, 0, "p", 0)(1, NgxEditorJs2MfeLoaderClientComponent_Conditional_0_Conditional_1_Template, 2, 1);
-  }
-  if (rf & 2) {
-    let tmp_1_0;
-    const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditional"](!ctx_r0.resolveRemote ? 0 : (tmp_1_0 = ctx_r0.result()) ? 1 : -1, tmp_1_0);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "p", 0)(1, "mat-icon");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](2, "info");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](3, "Embedded component unavailable. ");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
 }
-let ErrorDialog = /*#__PURE__*/(() => {
-  class ErrorDialog {
-    errorMessage = (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.input)(...(ngDevMode ? [undefined, {
-      debugName: "errorMessage"
-    }] : []));
-    close = (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.output)();
-    static ɵfac = function ErrorDialog_Factory(__ngFactoryType__) {
-      return new (__ngFactoryType__ || ErrorDialog)();
-    };
-    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵdefineComponent"]({
-      type: ErrorDialog,
-      selectors: [["mfe-loader-error-dialog"]],
-      inputs: {
-        errorMessage: [1, "errorMessage"]
-      },
-      outputs: {
-        close: "close"
-      },
-      decls: 12,
-      vars: 1,
-      consts: [[1, "error-dialog-backdrop", 3, "click"], [1, "error-dialog"], [1, "error-dialog-header"], [1, "close-icon", 3, "click"]],
-      template: function ErrorDialog_Template(rf, ctx) {
-        if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](0, "div", 0);
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵlistener"]("click", function ErrorDialog_Template_div_click_0_listener() {
-            return ctx.close.emit();
-          });
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](1, "div", 1)(2, "div", 2)(3, "h3");
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](4, "Error Loading MFE");
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](5, "mat-icon", 3);
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵlistener"]("click", function ErrorDialog_Template_mat_icon_click_5_listener() {
-            return ctx.close.emit();
-          });
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](6, "close");
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]()();
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](7, "p");
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](8, "An error occurred while trying to load the MFE remote module:");
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](9, "pre")(10, "code");
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](11);
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]()()();
-        }
-        if (rf & 2) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵadvance"](11);
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtextInterpolate"](ctx.errorMessage());
-        }
-      },
-      dependencies: [_angular_material_icon__WEBPACK_IMPORTED_MODULE_7__.MatIcon],
-      styles: ["[_nghost-%COMP%]{display:flex;justify-content:center;align-items:center}.error-dialog-backdrop[_ngcontent-%COMP%]{position:absolute;width:100%;height:100%;z-index:-1;background:#000000b3}.error-dialog[_ngcontent-%COMP%]{color:var(--mat-sys-on-error-container);background:var(--mat-sys-error-container);padding:20px;border-radius:8px;max-width:80%}.error-dialog-header[_ngcontent-%COMP%]{display:flex;justify-content:space-between;align-items:center}.close-icon[_ngcontent-%COMP%]{cursor:pointer}pre[_ngcontent-%COMP%]{color:var(--mat-sys-on-background);background:var(--mat-sys-background);padding:10px;border-radius:4px;max-height:300px;overflow:auto}"]
-    });
+function NgxEditorJs2MfeLoaderClientComponent_Conditional_1_Conditional_0_ng_container_0_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementContainer"](0);
   }
-  return ErrorDialog;
-})();
-(() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && void 0;
-})();
+}
+function NgxEditorJs2MfeLoaderClientComponent_Conditional_1_Conditional_0_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](0, NgxEditorJs2MfeLoaderClientComponent_Conditional_1_Conditional_0_ng_container_0_Template, 1, 0, "ng-container", 2);
+  }
+  if (rf & 2) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngComponentOutlet", ctx);
+  }
+}
+function NgxEditorJs2MfeLoaderClientComponent_Conditional_1_Conditional_1_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "p", 0)(1, "mat-icon");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](2, "info");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](3, "Embedded component unavailable. ");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+}
+function NgxEditorJs2MfeLoaderClientComponent_Conditional_1_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditionalCreate"](0, NgxEditorJs2MfeLoaderClientComponent_Conditional_1_Conditional_0_Template, 1, 1, "ng-container")(1, NgxEditorJs2MfeLoaderClientComponent_Conditional_1_Conditional_1_Template, 4, 0, "p", 0);
+  }
+  if (rf & 2) {
+    let tmp_2_0;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditional"]((tmp_2_0 = ctx.component) ? 0 : 1, tmp_2_0);
+  }
+}
+function NgxEditorJs2MfeLoaderClientComponent_Conditional_2_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "p", 1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1, "Loading embedded component\u2026");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+}
 let MfeLoaderConfigComponent = /*#__PURE__*/(() => {
   class MfeLoaderConfigComponent {
-    formBuilder = (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.inject)(_angular_forms__WEBPACK_IMPORTED_MODULE_5__.FormBuilder);
-    value = (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.input)({
-      url: '',
-      remoteName: '',
-      exposedModule: ''
-    }, ...(ngDevMode ? [{
+    value = _angular_core__WEBPACK_IMPORTED_MODULE_2__.input.required(...(ngDevMode ? [{
       debugName: "value"
     }] : []));
-    value$ = (0,_angular_core_rxjs_interop__WEBPACK_IMPORTED_MODULE_9__.toObservable)(this.value);
-    mfeValue = (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.output)();
-    viewModel$ = this.value$.pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_12__.map)(value => ({
-      mfeLoaderConfigForm: this.formBuilder.group({
-        url: [value.url, [_angular_forms__WEBPACK_IMPORTED_MODULE_5__.Validators.required]],
-        remoteName: [value.remoteName, [_angular_forms__WEBPACK_IMPORTED_MODULE_5__.Validators.required]],
-        exposedModule: [value.exposedModule, [_angular_forms__WEBPACK_IMPORTED_MODULE_5__.Validators.required]]
-      }),
-      errorMessages: {
-        required: 'Required'
-      },
-      configFormErrorMessages: {
-        url: '',
-        remoteName: '',
-        exposedModule: ''
-      }
-    })), (0,rxjs__WEBPACK_IMPORTED_MODULE_12__.mergeMap)(viewModel => this.watchStatusChanges(viewModel).pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_12__.startWith)(null), (0,rxjs__WEBPACK_IMPORTED_MODULE_12__.withLatestFrom)((0,rxjs__WEBPACK_IMPORTED_MODULE_12__.of)(viewModel)), (0,rxjs__WEBPACK_IMPORTED_MODULE_12__.map)(([_status, vm]) => vm))));
-    watchStatusChanges(viewModel) {
-      return viewModel.mfeLoaderConfigForm.statusChanges.pipe((0,rxjs__WEBPACK_IMPORTED_MODULE_12__.tap)(() => this.setErrorsMessages(viewModel)));
+    error = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)('', ...(ngDevMode ? [{
+      debugName: "error"
+    }] : []));
+    busy = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)(false, ...(ngDevMode ? [{
+      debugName: "busy"
+    }] : []));
+    save = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.output)();
+    cancel = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.output)();
+    required = [_angular_forms__WEBPACK_IMPORTED_MODULE_5__.Validators.required, _angular_forms__WEBPACK_IMPORTED_MODULE_5__.Validators.pattern(/\S/)];
+    form = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.inject)(_angular_forms__WEBPACK_IMPORTED_MODULE_5__.NonNullableFormBuilder).group({
+      url: ['', this.required],
+      remoteName: ['', this.required],
+      exposedModule: ['', this.required]
+    });
+    ngOnInit() {
+      this.form.patchValue(this.value());
     }
-    updateMfeURL(mfeLoaderConfigForm) {
-      this.mfeValue.emit(mfeLoaderConfigForm.value);
-    }
-    closeConfig() {
-      this.mfeValue.emit(this.value().url ? this.value() : {
-        url: '',
-        remoteName: '',
-        exposedModule: ''
-      });
-    }
-    // ! Quick and Drity way to set error messages
-    // ! Breaks all my believes in "clean code"
-    setErrorsMessages({
-      mfeLoaderConfigForm,
-      configFormErrorMessages,
-      errorMessages
-    }) {
-      Object.keys(mfeLoaderConfigForm.controls).forEach(element => {
-        const errors = mfeLoaderConfigForm.get(element)?.errors;
-        if (errors) {
-          const error = Object.keys(errors)[0];
-          configFormErrorMessages[element] = errorMessages[error];
-        }
+    submit() {
+      if (this.form.invalid || this.busy()) return;
+      const {
+        url,
+        remoteName,
+        exposedModule
+      } = this.form.getRawValue();
+      this.save.emit({
+        url: url.trim(),
+        remoteName: remoteName.trim(),
+        exposedModule: exposedModule.trim()
       });
     }
     static ɵfac = function MfeLoaderConfigComponent_Factory(__ngFactoryType__) {
       return new (__ngFactoryType__ || MfeLoaderConfigComponent)();
     };
-    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵdefineComponent"]({
+    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdefineComponent"]({
       type: MfeLoaderConfigComponent,
       selectors: [["mfe-loader-config"]],
       inputs: {
-        value: [1, "value"]
+        value: [1, "value"],
+        error: [1, "error"],
+        busy: [1, "busy"]
       },
       outputs: {
-        mfeValue: "mfeValue"
+        save: "save",
+        cancel: "cancel"
       },
-      decls: 2,
-      vars: 3,
-      consts: [[3, "formGroup"], ["mat-dialog-title", ""], ["matInput", "", "type", "text", "formControlName", "remoteName"], ["matInput", "", "type", "text", "formControlName", "url"], ["matInput", "", "type", "text", "formControlName", "exposedModule"], [1, "action-group"], ["type", "button", "mat-raised-button", "", 3, "click", "disabled"], ["type", "button", "mat-raised-button", "", 3, "click"]],
+      decls: 18,
+      vars: 5,
+      consts: [[1, "card", 3, "ngSubmit", "formGroup"], [1, "field"], ["formControlName", "url", "placeholder", "https://\u2026/remoteEntry.js"], [1, "fields"], ["formControlName", "remoteName"], ["formControlName", "exposedModule", "placeholder", "./Component"], ["role", "alert", 1, "error"], [1, "actions"], ["type", "button", 1, "secondary", 3, "click", "disabled"], ["type", "submit", 1, "primary", 3, "disabled"]],
       template: function MfeLoaderConfigComponent_Template(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditionalCreate"](0, MfeLoaderConfigComponent_Conditional_0_Template, 23, 5, "form", 0);
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵpipe"](1, "async");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "form", 0);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("ngSubmit", function MfeLoaderConfigComponent_Template_form_ngSubmit_0_listener() {
+            return ctx.submit();
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](1, "label", 1);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](2, "Remote URL");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "input", 2);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](4, "div", 3)(5, "label", 1);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](6, "MFE remote name");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](7, "input", 4);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](8, "label", 1);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](9, "Exposed module");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](10, "input", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditionalCreate"](11, MfeLoaderConfigComponent_Conditional_11_Template, 2, 1, "p", 6)(12, MfeLoaderConfigComponent_Conditional_12_Template, 2, 0, "p");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](13, "div", 7)(14, "button", 8);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("click", function MfeLoaderConfigComponent_Template_button_click_14_listener() {
+            return ctx.cancel.emit();
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](15, " Cancel ");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](16, "button", 9);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](17);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()()();
         }
         if (rf & 2) {
-          let tmp_0_0;
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditional"]((tmp_0_0 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵpipeBind1"](1, 1, ctx.viewModel$)) ? 0 : -1, tmp_0_0);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("formGroup", ctx.form);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](11);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditional"](ctx.error() ? 11 : 12);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](3);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("disabled", ctx.busy());
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](2);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("disabled", ctx.form.invalid || ctx.busy());
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate1"](" ", ctx.busy() ? "Loading\u2026" : "Save", " ");
         }
       },
-      dependencies: [_angular_material_input__WEBPACK_IMPORTED_MODULE_11__.MatInput, _angular_material_button__WEBPACK_IMPORTED_MODULE_6__.MatButton, _angular_material_form_field__WEBPACK_IMPORTED_MODULE_10__.MatFormFieldModule, _angular_material_form_field__WEBPACK_IMPORTED_MODULE_10__.MatFormField, _angular_material_form_field__WEBPACK_IMPORTED_MODULE_10__.MatLabel, _angular_material_form_field__WEBPACK_IMPORTED_MODULE_10__.MatError, _angular_forms__WEBPACK_IMPORTED_MODULE_5__.ReactiveFormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_5__["ɵNgNoValidate"], _angular_forms__WEBPACK_IMPORTED_MODULE_5__.DefaultValueAccessor, _angular_forms__WEBPACK_IMPORTED_MODULE_5__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_5__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_5__.FormGroupDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_5__.FormControlName, _angular_common__WEBPACK_IMPORTED_MODULE_3__.AsyncPipe],
-      styles: ["[_nghost-%COMP%]{border:.5px solid #ccc;border-radius:4px;padding:20px}[_nghost-%COMP%]   form[_ngcontent-%COMP%]{display:flex;flex-direction:column}[_nghost-%COMP%]   form[_ngcontent-%COMP%]   .action-group[_ngcontent-%COMP%]{display:flex;justify-content:flex-end;gap:10px}"]
+      dependencies: [_angular_forms__WEBPACK_IMPORTED_MODULE_5__.ReactiveFormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_5__["ɵNgNoValidate"], _angular_forms__WEBPACK_IMPORTED_MODULE_5__.DefaultValueAccessor, _angular_forms__WEBPACK_IMPORTED_MODULE_5__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_5__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_5__.FormGroupDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_5__.FormControlName],
+      styles: ["[_nghost-%COMP%]{display:block;min-width:0;overflow-wrap:anywhere;font:400 16px/1.5 var(--ngx-font-body, system-ui, sans-serif);color:var(--ngx-color-text, #152340);--edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-border, #dadddc);--field-edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-outline, #67728a);--radius: var(--ngx-radius, 10px);--surface: var(--ngx-color-surface, #fff);--ink: var(--ngx-color-text, #152340);--link: var(--ngx-color-secondary, #2148bd);--muted: var(--ngx-color-muted, #45546b);--tint: var(--ngx-color-tint, #e4ebfc);--mint: var(--ngx-color-mint, #dcece6);--deep: var(--ngx-color-deep, #142342);--on-tint: var(--ink)}[data-ngx-theme=\"rewind-dark\"][_nghost-%COMP%], [data-ngx-theme=\"rewind-dark\"]   [_nghost-%COMP%]{--on-tint: var(--deep)}*[_ngcontent-%COMP%]{box-sizing:border-box}.card[_ngcontent-%COMP%]{background:var(--surface);border:var(--edge);border-radius:var(--radius);padding:clamp(14px,3%,24px)}button[_ngcontent-%COMP%]{cursor:pointer;border:0;color:var(--link);background:transparent;font:600 15px/1.35 var(--ngx-font-body, system-ui, sans-serif);display:inline-flex;gap:8px;align-items:center;justify-content:center;min-height:40px;border-radius:var(--radius);padding:6px 12px}button[_ngcontent-%COMP%]:disabled{opacity:.55;cursor:default}button[_ngcontent-%COMP%]:enabled:hover{background:var(--tint);color:var(--on-tint)}.primary[_ngcontent-%COMP%], .secondary[_ngcontent-%COMP%]{min-width:min(112px,45%);padding-inline:20px;border:var(--field-edge)}.primary[_ngcontent-%COMP%]{color:var(--ngx-color-on-action, #fff);background:var(--ngx-color-action, #2249ca);border:var(--ngx-action-border, 1px solid transparent);box-shadow:var(--ngx-depth, none)}.primary[_ngcontent-%COMP%]:enabled:hover{background:var(--ngx-color-action-hover, #163596);color:var(--ngx-color-on-action, #fff)}.actions[_ngcontent-%COMP%]{display:flex;gap:14px;align-items:center;justify-content:flex-end;flex-wrap:wrap;margin-top:20px}mat-icon[_ngcontent-%COMP%]{flex:none;font-size:20px;width:20px;height:20px}.eyebrow[_ngcontent-%COMP%]{font:500 13px/20px var(--ngx-font-mono, monospace);text-transform:uppercase;color:var(--link);margin:0}.unavailable[_ngcontent-%COMP%]{margin:0;display:flex;gap:14px;align-items:center;min-height:68px;padding:16px 20px;background:var(--ngx-color-surface-low, #eef1f8);color:var(--muted);border:var(--edge);border-radius:var(--radius);font-size:15px}[_ngcontent-%COMP%]:focus-visible{outline:2px solid var(--link);outline-offset:3px}", ".fields[_ngcontent-%COMP%]{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px 22px}.field[_ngcontent-%COMP%]{display:grid;gap:2px;min-width:0;color:var(--muted);font-size:13px;font-weight:600;border:var(--field-edge);border-radius:var(--radius);padding:7px 13px;min-height:62px}.field[_ngcontent-%COMP%]:focus-within{outline:2px solid var(--link);outline-offset:2px}.field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%], .field[_ngcontent-%COMP%]   select[_ngcontent-%COMP%], .field[_ngcontent-%COMP%]   textarea[_ngcontent-%COMP%]{width:100%;min-width:0;outline:none;padding:0;border:none;font:400 16px/1.45 var(--ngx-font-body, system-ui, sans-serif);background:var(--surface);color:var(--ink)}textarea[_ngcontent-%COMP%]{resize:vertical}.error[_ngcontent-%COMP%]{color:var(--ngx-color-error, #ad2539);margin:8px 0 0;font-size:14px}", ".fields[_ngcontent-%COMP%]{margin-top:18px}p[_ngcontent-%COMP%]{color:var(--muted);font-size:15px;margin:22px 0 32px}"]
     });
   }
   return MfeLoaderConfigComponent;
@@ -397,21 +258,20 @@ let MfeLoaderConfigComponent = /*#__PURE__*/(() => {
 })();
 let NgxEditorJs2MfeLoaderComponent = /*#__PURE__*/(() => {
   class NgxEditorJs2MfeLoaderComponent {
-    mfeHost;
-    sortIndex = (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.input)(0, ...(ngDevMode ? [{
+    sortIndex = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)(0, ...(ngDevMode ? [{
       debugName: "sortIndex"
     }] : []));
     componentInstanceName = 'NgxEditorJs2MfeLoaderComponent';
-    autofocus = (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.input)(true, ...(ngDevMode ? [{
+    autofocus = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)(true, ...(ngDevMode ? [{
       debugName: "autofocus"
     }] : []));
-    formGroup = _angular_core__WEBPACK_IMPORTED_MODULE_4__.input.required(...(ngDevMode ? [{
+    formGroup = _angular_core__WEBPACK_IMPORTED_MODULE_2__.input.required(...(ngDevMode ? [{
       debugName: "formGroup"
     }] : []));
-    formControlName = _angular_core__WEBPACK_IMPORTED_MODULE_4__.input.required(...(ngDevMode ? [{
+    formControlName = _angular_core__WEBPACK_IMPORTED_MODULE_2__.input.required(...(ngDevMode ? [{
       debugName: "formControlName"
     }] : []));
-    blockOptionActions = (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.input)([{
+    blockOptionActions = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)([{
       action: 'medium',
       icon: 'density_small'
     }, {
@@ -423,91 +283,85 @@ let NgxEditorJs2MfeLoaderComponent = /*#__PURE__*/(() => {
     }], ...(ngDevMode ? [{
       debugName: "blockOptionActions"
     }] : []));
-    value = (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.signal)({
+    savedAction = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.signal)('display-large', ...(ngDevMode ? [{
+      debugName: "savedAction"
+    }] : []));
+    actionCallbackBind = this.actionCallback.bind(this);
+    actionCallback(action, updateFormValue = true) {
+      this.savedAction.set(action);
+      if (updateFormValue) this.formGroup().updateValueAndValidity();
+    }
+    host;
+    value = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.signal)({
       url: '',
       remoteName: '',
       exposedModule: ''
     }, ...(ngDevMode ? [{
       debugName: "value"
     }] : []));
-    savedAction = (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.signal)('display-large', ...(ngDevMode ? [{
-      debugName: "savedAction"
+    editing = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.signal)(true, ...(ngDevMode ? [{
+      debugName: "editing"
     }] : []));
-    actionCallbackBind = this.actionCallback.bind(this);
-    openOverlay = (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.signal)(true, ...(ngDevMode ? [{
-      debugName: "openOverlay"
+    busy = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.signal)(false, ...(ngDevMode ? [{
+      debugName: "busy"
     }] : []));
-    errorLoadingMfe = (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.signal)(false, ...(ngDevMode ? [{
-      debugName: "errorLoadingMfe"
-    }] : []));
-    errorLoadingMfeMessage = (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.signal)('', ...(ngDevMode ? [{
-      debugName: "errorLoadingMfeMessage"
+    error = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.signal)('', ...(ngDevMode ? [{
+      debugName: "error"
     }] : []));
     ngOnInit() {
       try {
-        const possibleSavedValue = this.formGroup().get(this.formControlName());
-        this.value.set(JSON.parse(possibleSavedValue?.value ? possibleSavedValue.value : '{}'));
-        this.value()?.url && this.openOverlay.set(false);
-      } catch (error) {
-        console.warn('Error parseing MFE Loader setting value', error);
+        const data = JSON.parse(this.formGroup().get(this.formControlName())?.value || '{}');
+        if ([data?.url, data?.remoteName, data?.exposedModule].every(item => typeof item === 'string' && item.trim())) {
+          this.value.set(data);
+          void this.load(data, false);
+        }
+      } catch {
+        this.error.set('Check the saved remote settings.');
       }
     }
-    ngAfterViewInit() {
-      const {
-        url,
-        remoteName,
-        exposedModule
-      } = this.value();
-      if (!url || !remoteName || !exposedModule) return;
-      this.updateMfeRemote(this.value());
+    edit() {
+      this.error.set('');
+      this.editing.set(true);
     }
-    actionCallback(action, updateFormValue = true) {
-      this.savedAction.update(() => action);
-      updateFormValue && this.formGroup().updateValueAndValidity();
-    }
-    openEditUrlOverlay() {
-      this.openOverlay.set(true);
-    }
-    updateMfeRemote(value) {
+    load(remote, save) {
       var _this = this;
-      return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+      return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+        _this.busy.set(true);
+        _this.error.set('');
         try {
-          const remoteComponent = yield (0,_angular_architects_module_federation__WEBPACK_IMPORTED_MODULE_1__.loadRemoteModule)({
+          const exports$1 = yield (0,_angular_architects_module_federation__WEBPACK_IMPORTED_MODULE_4__.loadRemoteModule)({
             type: 'module',
-            remoteEntry: value.url,
-            exposedModule: './' + value.exposedModule
+            remoteEntry: remote.url,
+            exposedModule: './' + remote.exposedModule.replace(/^\.\//, '')
           });
-          _this.mfeHost.clear();
-          _this.mfeHost.createComponent(remoteComponent[value.remoteName]);
-        } catch (error) {
-          console.error('[MFE LOAD ERROR]', error);
-          _this.openOverlay.set(true);
-          _this.errorLoadingMfeMessage.set(error.message || 'Unknown error loading MFE');
-          _this.errorLoadingMfe.set(true);
-          return;
+          const component = exports$1[remote.remoteName];
+          if (!component) throw new Error('Missing remote export');
+          const oldCount = _this.host.length;
+          _this.host.createComponent(component);
+          if (oldCount) _this.host.remove(0);
+          _this.value.set(remote);
+          if (save) _this.formGroup().get(_this.formControlName())?.setValue(JSON.stringify(remote));
+          _this.editing.set(false);
+        } catch {
+          _this.error.set('Embedded component unavailable. Check the URL, remote name and exposed module.');
+        } finally {
+          _this.busy.set(false);
         }
-        _this.value.set(value);
-        _this.formGroup().get(_this.formControlName())?.setValue(JSON.stringify(value));
-        _this.openOverlay.set(false);
       })();
-    }
-    closeErrorDialog() {
-      this.errorLoadingMfe.set(false);
-      this.errorLoadingMfeMessage.set('');
     }
     static ɵfac = function NgxEditorJs2MfeLoaderComponent_Factory(__ngFactoryType__) {
       return new (__ngFactoryType__ || NgxEditorJs2MfeLoaderComponent)();
     };
-    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵdefineComponent"]({
+    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdefineComponent"]({
       type: NgxEditorJs2MfeLoaderComponent,
       selectors: [["ngx-editor-js2-mfe-loader"]],
       viewQuery: function NgxEditorJs2MfeLoaderComponent_Query(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵviewQuery"](_c0, 7, _angular_core__WEBPACK_IMPORTED_MODULE_4__.ViewContainerRef);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵviewQuery"](_c0, 7, _angular_core__WEBPACK_IMPORTED_MODULE_2__.ViewContainerRef);
         }
         if (rf & 2) {
           let _t;
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵqueryRefresh"](_t = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵloadQuery"]()) && (ctx.mfeHost = _t.first);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵqueryRefresh"](_t = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵloadQuery"]()) && (ctx.host = _t.first);
         }
       },
       hostAttrs: [1, "cdk-drag-animating", "no-toolbar-inline"],
@@ -518,31 +372,28 @@ let NgxEditorJs2MfeLoaderComponent = /*#__PURE__*/(() => {
         formControlName: [1, "formControlName"],
         blockOptionActions: [1, "blockOptionActions"]
       },
-      features: [_angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵHostDirectivesFeature"]([_angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_2__.CdkDrag])],
-      decls: 7,
-      vars: 8,
-      consts: [["mfeHost", ""], [3, "formGroup"], ["controlAccessor", "", "toolbarFab", "", 1, "mfe-container-overlay", 3, "actionCallback", "autofocus", "blockOptionActions", "formControlName", "componentContextPositionIndex"], [1, "mfe-container", 3, "ngClass"], [3, "value"], [3, "errorMessage"], ["mat-fab", "", 1, "mfe-block-button", 3, "click"], [3, "mfeValue", "value"], [3, "close", "errorMessage"]],
+      features: [_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵHostDirectivesFeature"]([_angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_1__.CdkDrag])],
+      decls: 6,
+      vars: 6,
+      consts: [["mfeHost", ""], ["toolbarFab", "", 3, "actionCallback", "blockOptionActions", "formControlName", "componentContextPositionIndex"], [3, "value", "busy", "error"], [1, "actions"], [3, "hidden"], [3, "cancel", "save", "value", "busy", "error"], ["type", "button", 1, "secondary", 3, "click"]],
       template: function NgxEditorJs2MfeLoaderComponent_Template(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementContainerStart"](0, 1);
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelement"](1, "span", 2);
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditionalCreate"](2, NgxEditorJs2MfeLoaderComponent_Conditional_2_Template, 4, 1, "div", 3)(3, NgxEditorJs2MfeLoaderComponent_Conditional_3_Template, 1, 1, "mfe-loader-config", 4);
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementContainer"](4, null, 0);
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementContainerEnd"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditionalCreate"](6, NgxEditorJs2MfeLoaderComponent_Conditional_6_Template, 1, 1, "mfe-loader-error-dialog", 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementContainer"](0, 1);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditionalCreate"](1, NgxEditorJs2MfeLoaderComponent_Conditional_1_Template, 1, 3, "mfe-loader-config", 2)(2, NgxEditorJs2MfeLoaderComponent_Conditional_2_Template, 3, 1, "div", 3);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](3, "div", 4);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementContainer"](4, null, 0);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
         }
         if (rf & 2) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("formGroup", ctx.formGroup());
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵadvance"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("actionCallback", ctx.actionCallbackBind)("autofocus", ctx.autofocus())("blockOptionActions", ctx.blockOptionActions())("formControlName", ctx.formControlName())("componentContextPositionIndex", ctx.sortIndex());
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵadvance"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditional"](!ctx.openOverlay() ? 2 : 3);
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵadvance"](4);
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditional"](ctx.errorLoadingMfe() ? 6 : -1);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("actionCallback", ctx.actionCallbackBind)("blockOptionActions", ctx.blockOptionActions())("formControlName", ctx.formControlName())("componentContextPositionIndex", ctx.sortIndex());
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditional"](ctx.editing() ? 1 : 2);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](2);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("hidden", ctx.editing());
         }
       },
-      dependencies: [_angular_forms__WEBPACK_IMPORTED_MODULE_5__.ReactiveFormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_5__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_5__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_5__.FormGroupDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_5__.FormControlName, _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_8__.ControlAccessorDirective, _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_8__.AutofocusDirective, _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_8__.ToolbarFabDirective, MfeLoaderConfigComponent, _angular_material_button__WEBPACK_IMPORTED_MODULE_6__.MatFabButton, _angular_material_icon__WEBPACK_IMPORTED_MODULE_7__.MatIcon, _angular_common__WEBPACK_IMPORTED_MODULE_3__.NgClass, ErrorDialog],
-      styles: ["[_nghost-%COMP%]{position:relative;display:flex;flex-direction:column;margin:1.5rem 0}[_nghost-%COMP%]   .mfe-container-overlay[_ngcontent-%COMP%]{display:flex;height:100%;width:100%;position:absolute}[_nghost-%COMP%]   .mfe-container-overlay[_ngcontent-%COMP%]:hover ~ .mfe-container[_ngcontent-%COMP%]   .mfe-block-button[_ngcontent-%COMP%], [_nghost-%COMP%]   .mfe-block-button[_ngcontent-%COMP%]:hover{display:block}[_nghost-%COMP%]   .mfe-container[_ngcontent-%COMP%]{display:flex}[_nghost-%COMP%]   .mfe-container[_ngcontent-%COMP%]   .mfe-block[_ngcontent-%COMP%]{min-width:0}[_nghost-%COMP%]   .mfe-container[_ngcontent-%COMP%]   .mfe-block-button[_ngcontent-%COMP%]{position:absolute;top:6px;left:6px;display:none}[_nghost-%COMP%]   mfe-loader-error-dialog[_ngcontent-%COMP%]{position:absolute;top:0;left:0;width:100%;height:100%;z-index:1}"]
+      dependencies: [_tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_3__.ToolbarFabDirective, MfeLoaderConfigComponent],
+      styles: [_c1]
     });
   }
   return NgxEditorJs2MfeLoaderComponent;
@@ -550,19 +401,19 @@ let NgxEditorJs2MfeLoaderComponent = /*#__PURE__*/(() => {
 (() => {
   (typeof ngDevMode === "undefined" || ngDevMode) && void 0;
 })();
-const NGX_EDITOR_JS2_MFE_CLIENT_RESOLVER = /*#__PURE__*/new _angular_core__WEBPACK_IMPORTED_MODULE_4__.InjectionToken('NGX_EDITOR_JS2_MFE_CLIENT_RESOLVER');
+const NGX_EDITOR_JS2_MFE_CLIENT_RESOLVER = /*#__PURE__*/new _angular_core__WEBPACK_IMPORTED_MODULE_2__.InjectionToken('NGX_EDITOR_JS2_MFE_CLIENT_RESOLVER');
 let NgxEditorJs2MfeLoaderClientComponent = /*#__PURE__*/(() => {
   class NgxEditorJs2MfeLoaderClientComponent {
-    value = _angular_core__WEBPACK_IMPORTED_MODULE_4__.input.required(...(ngDevMode ? [{
+    value = _angular_core__WEBPACK_IMPORTED_MODULE_2__.input.required(...(ngDevMode ? [{
       debugName: "value"
     }] : []));
-    savedAction = (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.input)(...(ngDevMode ? [undefined, {
+    savedAction = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)(...(ngDevMode ? [undefined, {
       debugName: "savedAction"
     }] : []));
-    resolveRemote = (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.inject)(NGX_EDITOR_JS2_MFE_CLIENT_RESOLVER, {
+    resolveRemote = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.inject)(NGX_EDITOR_JS2_MFE_CLIENT_RESOLVER, {
       optional: true
     });
-    result = (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.linkedSignal)({
+    result = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.linkedSignal)({
       ...(ngDevMode ? {
         debugName: "result"
       } : {}),
@@ -570,7 +421,7 @@ let NgxEditorJs2MfeLoaderClientComponent = /*#__PURE__*/(() => {
       computation: () => undefined
     });
     constructor() {
-      (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.afterRenderEffect)(onCleanup => {
+      (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.afterRenderEffect)(onCleanup => {
         const source = this.value();
         const resolve = this.resolveRemote;
         if (!source || !resolve) return;
@@ -583,7 +434,7 @@ let NgxEditorJs2MfeLoaderClientComponent = /*#__PURE__*/(() => {
     }
     loadRemote(source, resolve, isCurrent) {
       var _this2 = this;
-      return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+      return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
         try {
           const remote = JSON.parse(source);
           const component = isMfeClientRemote(remote) ? yield resolve(remote) : undefined;
@@ -601,26 +452,27 @@ let NgxEditorJs2MfeLoaderClientComponent = /*#__PURE__*/(() => {
     static ɵfac = function NgxEditorJs2MfeLoaderClientComponent_Factory(__ngFactoryType__) {
       return new (__ngFactoryType__ || NgxEditorJs2MfeLoaderClientComponent)();
     };
-    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵdefineComponent"]({
+    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdefineComponent"]({
       type: NgxEditorJs2MfeLoaderClientComponent,
       selectors: [["ngx-editor-js2-mfe-loader-client"]],
       inputs: {
         value: [1, "value"],
         savedAction: [1, "savedAction"]
       },
-      decls: 1,
+      decls: 3,
       vars: 1,
-      consts: [["role", "status"], [4, "ngComponentOutlet"]],
+      consts: [["role", "status", 1, "unavailable"], ["role", "status"], [4, "ngComponentOutlet"]],
       template: function NgxEditorJs2MfeLoaderClientComponent_Template(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditionalCreate"](0, NgxEditorJs2MfeLoaderClientComponent_Conditional_0_Template, 2, 1);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditionalCreate"](0, NgxEditorJs2MfeLoaderClientComponent_Conditional_0_Template, 4, 0, "p", 0)(1, NgxEditorJs2MfeLoaderClientComponent_Conditional_1_Template, 2, 1)(2, NgxEditorJs2MfeLoaderClientComponent_Conditional_2_Template, 2, 0, "p", 1);
         }
         if (rf & 2) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditional"](ctx.value() ? 0 : -1);
+          let tmp_0_0;
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditional"](!ctx.value() || !ctx.resolveRemote ? 0 : (tmp_0_0 = ctx.result()) ? 1 : 2, tmp_0_0);
         }
       },
-      dependencies: [_angular_common__WEBPACK_IMPORTED_MODULE_3__.NgComponentOutlet],
-      styles: ["[_nghost-%COMP%]{display:block;margin:1.5rem 0}"],
+      dependencies: [_angular_material_icon__WEBPACK_IMPORTED_MODULE_6__.MatIcon, _angular_common__WEBPACK_IMPORTED_MODULE_7__.NgComponentOutlet],
+      styles: [_c1],
       changeDetection: 0
     });
   }
@@ -660,7 +512,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   loadRemoteModule: () => (/* binding */ loadRemoteModule),
 /* harmony export */   setManifest: () => (/* binding */ setManifest)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 
 let config = {};
 const containerMap = {};
@@ -670,7 +522,7 @@ function lookupExposedModule(_x, _x2) {
   return _lookupExposedModule.apply(this, arguments);
 }
 function _lookupExposedModule() {
-  _lookupExposedModule = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (key, exposedModule) {
+  _lookupExposedModule = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (key, exposedModule) {
     const container = containerMap[key];
     const factory = yield container.get(exposedModule);
     const Module = factory();
@@ -682,7 +534,7 @@ function initRemote(_x3, _x4) {
   return _initRemote.apply(this, arguments);
 }
 function _initRemote() {
-  _initRemote = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (container, key) {
+  _initRemote = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (container, key) {
     // const container = window[key] as Container;
     // Do we still need to initialize the remote?
     if (remoteMap[key]) {
@@ -703,7 +555,7 @@ function loadRemoteEntry(_x5, _x6) {
   return _loadRemoteEntry.apply(this, arguments);
 }
 function _loadRemoteEntry() {
-  _loadRemoteEntry = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (remoteEntryOrOptions, remoteName) {
+  _loadRemoteEntry = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (remoteEntryOrOptions, remoteName) {
     if (typeof remoteEntryOrOptions === 'string') {
       const remoteEntry = remoteEntryOrOptions;
       return yield loadRemoteScriptEntry(remoteEntry, remoteName);
@@ -721,7 +573,7 @@ function loadRemoteModuleEntry(_x7) {
   return _loadRemoteModuleEntry.apply(this, arguments);
 }
 function _loadRemoteModuleEntry() {
-  _loadRemoteModuleEntry = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (remoteEntry) {
+  _loadRemoteModuleEntry = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (remoteEntry) {
     if (containerMap[remoteEntry]) {
       return Promise.resolve();
     }
@@ -736,7 +588,7 @@ function loadRemoteScriptEntry(_x8, _x9) {
   return _loadRemoteScriptEntry.apply(this, arguments);
 }
 function _loadRemoteScriptEntry() {
-  _loadRemoteScriptEntry = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (remoteEntry, remoteName) {
+  _loadRemoteScriptEntry = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (remoteEntry, remoteName) {
     return new Promise((resolve, reject) => {
       // Is remoteEntry already loaded?
       if (containerMap[remoteName]) {
@@ -761,7 +613,7 @@ function loadRemoteModule(_x0, _x1) {
   return _loadRemoteModule.apply(this, arguments);
 }
 function _loadRemoteModule() {
-  _loadRemoteModule = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (optionsOrRemoteName, exposedModule) {
+  _loadRemoteModule = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (optionsOrRemoteName, exposedModule) {
     let loadRemoteEntryOptions;
     let key;
     let remoteEntry;
@@ -820,7 +672,7 @@ function setManifest(_x10) {
   return _setManifest.apply(this, arguments);
 }
 function _setManifest() {
-  _setManifest = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (manifest, skipRemoteEntries = false) {
+  _setManifest = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (manifest, skipRemoteEntries = false) {
     config = parseConfig(manifest);
     if (!skipRemoteEntries) {
       yield loadRemoteEntries();
@@ -835,7 +687,7 @@ function initFederation(_x11) {
   return _initFederation.apply(this, arguments);
 }
 function _initFederation() {
-  _initFederation = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (manifest, skipRemoteEntries = false) {
+  _initFederation = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (manifest, skipRemoteEntries = false) {
     if (typeof manifest === 'string') {
       return loadManifest(manifest, skipRemoteEntries);
     } else {
@@ -848,7 +700,7 @@ function loadManifest(_x12) {
   return _loadManifest.apply(this, arguments);
 }
 function _loadManifest() {
-  _loadManifest = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (configFile, skipRemoteEntries = false) {
+  _loadManifest = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (configFile, skipRemoteEntries = false) {
     const result = yield fetch(configFile);
     if (!result.ok) {
       throw Error('could not load configFile: ' + configFile);
@@ -887,7 +739,7 @@ function loadRemoteEntries() {
  * Generated bundle index. Do not edit.
  */
 function _loadRemoteEntries() {
-  _loadRemoteEntries = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+  _loadRemoteEntries = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
     const promises = [];
     for (const key in config) {
       const entry = config[key];
@@ -907,6 +759,45 @@ function _loadRemoteEntries() {
     yield Promise.all(promises);
   });
   return _loadRemoteEntries.apply(this, arguments);
+}
+
+
+/***/ },
+
+/***/ 89204
+/*!*********************************************************************!*\
+  !*** ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js ***!
+  \*********************************************************************/
+(__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ _asyncToGenerator)
+/* harmony export */ });
+function asyncGeneratorStep(n, t, e, r, o, a, c) {
+  try {
+    var i = n[a](c),
+      u = i.value;
+  } catch (n) {
+    return void e(n);
+  }
+  i.done ? t(u) : Promise.resolve(u).then(r, o);
+}
+function _asyncToGenerator(n) {
+  return function () {
+    var t = this,
+      e = arguments;
+    return new Promise(function (r, o) {
+      var a = n.apply(t, e);
+      function _next(n) {
+        asyncGeneratorStep(a, r, o, _next, _throw, "next", n);
+      }
+      function _throw(n) {
+        asyncGeneratorStep(a, r, o, _next, _throw, "throw", n);
+      }
+      _next(void 0);
+    });
+  };
 }
 
 

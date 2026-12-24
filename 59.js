@@ -9,35 +9,25 @@
 __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   NgxEditorJs2MermaidjsClientComponent: () => (/* binding */ NgxEditorJs2MermaidjsClientComponent),
-/* harmony export */   NgxEditorJs2MermaidjsComponent: () => (/* binding */ NgxEditorJs2MermaidjsComponent),
-/* harmony export */   SafeHtmlPipe: () => (/* binding */ SafeHtmlPipe)
+/* harmony export */   NgxEditorJs2MermaidjsComponent: () => (/* binding */ NgxEditorJs2MermaidjsComponent)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @angular/cdk/drag-drop */ 8778);
-/* harmony import */ var _angular_common__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @angular/common */ 11674);
-/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @angular/core */ 51356);
-/* harmony import */ var _angular_forms__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @angular/forms */ 14332);
-/* harmony import */ var _angular_material_button__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @angular/material/button */ 31944);
-/* harmony import */ var _angular_material_icon__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @angular/material/icon */ 81836);
-/* harmony import */ var _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @tmdjr/ngx-editor-js2 */ 40623);
-/* harmony import */ var mermaid__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! mermaid */ 95575);
-/* harmony import */ var _angular_material_form_field__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @angular/material/form-field */ 66080);
-/* harmony import */ var _codemirror_commands__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! @codemirror/commands */ 33932);
-/* harmony import */ var _codemirror_lang_javascript__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! @codemirror/lang-javascript */ 41252);
-/* harmony import */ var _codemirror_lang_json__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! @codemirror/lang-json */ 9147);
-/* harmony import */ var _codemirror_lang_markdown__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! @codemirror/lang-markdown */ 75962);
-/* harmony import */ var _codemirror_language__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! @codemirror/language */ 53308);
-/* harmony import */ var _codemirror_search__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! @codemirror/search */ 18274);
-/* harmony import */ var _codemirror_state__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! @codemirror/state */ 26151);
-/* harmony import */ var _codemirror_view__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! @codemirror/view */ 68905);
-/* harmony import */ var _fsegurai_codemirror_theme_synthwave_84__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! @fsegurai/codemirror-theme-synthwave-84 */ 29489);
-/* harmony import */ var codemirror__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! codemirror */ 34613);
-/* harmony import */ var _angular_platform_browser__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! @angular/platform-browser */ 2649);
-
-
-
-
-
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @angular/core */ 51356);
+/* harmony import */ var _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @tmdjr/ngx-editor-js2 */ 97023);
+/* harmony import */ var _angular_material_icon__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @angular/material/icon */ 81836);
+/* harmony import */ var _angular_forms__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @angular/forms */ 14332);
+/* harmony import */ var _codemirror_commands__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @codemirror/commands */ 33932);
+/* harmony import */ var _codemirror_lang_javascript__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @codemirror/lang-javascript */ 41252);
+/* harmony import */ var _codemirror_lang_json__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @codemirror/lang-json */ 9147);
+/* harmony import */ var _codemirror_lang_markdown__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @codemirror/lang-markdown */ 75962);
+/* harmony import */ var _codemirror_language__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! @codemirror/language */ 53308);
+/* harmony import */ var _codemirror_search__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! @codemirror/search */ 18274);
+/* harmony import */ var _codemirror_state__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! @codemirror/state */ 26151);
+/* harmony import */ var _codemirror_view__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! @codemirror/view */ 68905);
+/* harmony import */ var _fsegurai_codemirror_theme_synthwave_84__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! @fsegurai/codemirror-theme-synthwave-84 */ 29489);
+/* harmony import */ var codemirror__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! codemirror */ 34613);
+/* harmony import */ var mermaid__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! mermaid */ 95575);
 
 
 
@@ -58,96 +48,55 @@ __webpack_require__.r(__webpack_exports__);
 
 
 const _c0 = ["editorHost"];
-function NgxEditorJs2MermaidjsComponent_Conditional_2_Template(rf, ctx) {
-  if (rf & 1) {
-    const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](0, "div", 3);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelement"](1, "div", 5, 0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵpipe"](3, "safeHtml");
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](4, "button", 6);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("click", function NgxEditorJs2MermaidjsComponent_Conditional_2_Template_button_click_4_listener() {
-      _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵrestoreView"](_r1);
-      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵresetView"](ctx_r1.openEditOverlay());
-    });
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](5, "mat-icon");
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtext"](6, "edit");
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]()()();
-  }
-  if (rf & 2) {
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵproperty"]("ngClass", ctx_r1.savedAction())("innerHTML", _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵpipeBind1"](3, 2, ctx_r1.mermaidDiagramSVG), _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵsanitizeHtml"]);
-  }
-}
-function NgxEditorJs2MermaidjsComponent_Conditional_3_Template(rf, ctx) {
-  if (rf & 1) {
-    const _r3 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](0, "mermaidjs-config", 7);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtwoWayListener"]("valueChange", function NgxEditorJs2MermaidjsComponent_Conditional_3_Template_mermaidjs_config_valueChange_0_listener($event) {
-      _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵrestoreView"](_r3);
-      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵnextContext"]();
-      _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtwoWayBindingSet"](ctx_r1.value, $event) || (ctx_r1.value = $event);
-      return _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵresetView"]($event);
-    });
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("updateConfig", function NgxEditorJs2MermaidjsComponent_Conditional_3_Template_mermaidjs_config_updateConfig_0_listener() {
-      _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵrestoreView"](_r3);
-      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵnextContext"]();
-      return _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵresetView"](ctx_r1.updateMermaidDiagram());
-    });
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]();
-  }
-  if (rf & 2) {
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtwoWayProperty"]("value", ctx_r1.value);
-  }
-}
 function NgxEditorJs2MermaidjsClientComponent_Conditional_0_Conditional_0_Template(rf, ctx) {
   if (rf & 1) {
-    const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵgetCurrentView"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵdomElementStart"](0, "div")(1, "img", 2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵdomListener"]("error", function NgxEditorJs2MermaidjsClientComponent_Conditional_0_Conditional_0_Template_img_error_1_listener() {
-      _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵrestoreView"](_r1);
-      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵnextContext"](2);
-      return _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵresetView"](ctx_r1.result.set({}));
+    const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 2)(1, "img", 3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("error", function NgxEditorJs2MermaidjsClientComponent_Conditional_0_Conditional_0_Template_img_error_1_listener() {
+      _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r1);
+      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](2);
+      return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx_r1.result.set({}));
     });
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵdomElementEnd"]()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()();
   }
   if (rf & 2) {
-    const diagram_r3 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵnextContext"]();
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵclassMap"](ctx_r1.savedAction() || "flex-start");
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵdomProperty"]("src", diagram_r3.url, _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵsanitizeUrl"]);
+    const diagram_r3 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassMap"](ctx_r1.savedAction() || "flex-start");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("src", diagram_r3.url, _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵsanitizeUrl"]);
   }
 }
 function NgxEditorJs2MermaidjsClientComponent_Conditional_0_Conditional_1_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵdomElementStart"](0, "p", 1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtext"](1, "Diagram unavailable.");
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵdomElementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "p", 1)(1, "mat-icon");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](2, "info");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](3, "Diagram unavailable.");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
 }
 function NgxEditorJs2MermaidjsClientComponent_Conditional_0_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵconditionalCreate"](0, NgxEditorJs2MermaidjsClientComponent_Conditional_0_Conditional_0_Template, 2, 3, "div", 0)(1, NgxEditorJs2MermaidjsClientComponent_Conditional_0_Conditional_1_Template, 2, 0, "p", 1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditionalCreate"](0, NgxEditorJs2MermaidjsClientComponent_Conditional_0_Conditional_0_Template, 2, 3, "div", 0)(1, NgxEditorJs2MermaidjsClientComponent_Conditional_0_Conditional_1_Template, 4, 0, "p", 1);
   }
   if (rf & 2) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵconditional"](ctx.url ? 0 : 1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditional"](ctx.url ? 0 : 1);
   }
 }
+const _c1 = "[_nghost-%COMP%]{display:block;min-width:0;overflow-wrap:anywhere;font:400 16px/1.5 var(--ngx-font-body, system-ui, sans-serif);color:var(--ngx-color-text, #152340);--edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-border, #dadddc);--field-edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-outline, #67728a);--radius: var(--ngx-radius, 10px);--surface: var(--ngx-color-surface, #fff);--ink: var(--ngx-color-text, #152340);--link: var(--ngx-color-secondary, #2148bd);--muted: var(--ngx-color-muted, #45546b);--tint: var(--ngx-color-tint, #e4ebfc);--mint: var(--ngx-color-mint, #dcece6);--deep: var(--ngx-color-deep, #142342);--on-tint: var(--ink)}[data-ngx-theme=\"rewind-dark\"][_nghost-%COMP%], [data-ngx-theme=\"rewind-dark\"]   [_nghost-%COMP%]{--on-tint: var(--deep)}*[_ngcontent-%COMP%]{box-sizing:border-box}.card[_ngcontent-%COMP%]{background:var(--surface);border:var(--edge);border-radius:var(--radius);padding:clamp(14px,3%,24px)}button[_ngcontent-%COMP%]{cursor:pointer;border:0;color:var(--link);background:transparent;font:600 15px/1.35 var(--ngx-font-body, system-ui, sans-serif);display:inline-flex;gap:8px;align-items:center;justify-content:center;min-height:40px;border-radius:var(--radius);padding:6px 12px}button[_ngcontent-%COMP%]:disabled{opacity:.55;cursor:default}button[_ngcontent-%COMP%]:enabled:hover{background:var(--tint);color:var(--on-tint)}.primary[_ngcontent-%COMP%], .secondary[_ngcontent-%COMP%]{min-width:min(112px,45%);padding-inline:20px;border:var(--field-edge)}.primary[_ngcontent-%COMP%]{color:var(--ngx-color-on-action, #fff);background:var(--ngx-color-action, #2249ca);border:var(--ngx-action-border, 1px solid transparent);box-shadow:var(--ngx-depth, none)}.primary[_ngcontent-%COMP%]:enabled:hover{background:var(--ngx-color-action-hover, #163596);color:var(--ngx-color-on-action, #fff)}.actions[_ngcontent-%COMP%]{display:flex;gap:14px;align-items:center;justify-content:flex-end;flex-wrap:wrap;margin-top:20px}mat-icon[_ngcontent-%COMP%]{flex:none;font-size:20px;width:20px;height:20px}.eyebrow[_ngcontent-%COMP%]{font:500 13px/20px var(--ngx-font-mono, monospace);text-transform:uppercase;color:var(--link);margin:0}.unavailable[_ngcontent-%COMP%]{margin:0;display:flex;gap:14px;align-items:center;min-height:68px;padding:16px 20px;background:var(--ngx-color-surface-low, #eef1f8);color:var(--muted);border:var(--edge);border-radius:var(--radius);font-size:15px}[_ngcontent-%COMP%]:focus-visible{outline:2px solid var(--link);outline-offset:3px}";
 let CodemirrorEditorComponent = /*#__PURE__*/(() => {
   class CodemirrorEditorComponent {
     value = '';
-    valueChange = new _angular_core__WEBPACK_IMPORTED_MODULE_3__.EventEmitter();
+    valueChange = new _angular_core__WEBPACK_IMPORTED_MODULE_2__.EventEmitter();
     language = 'typescript';
     readOnly = false;
     heightPx = '';
     editorHost;
     editorView;
-    languageCompartment = new _codemirror_state__WEBPACK_IMPORTED_MODULE_16__.Compartment();
-    readOnlyCompartment = new _codemirror_state__WEBPACK_IMPORTED_MODULE_16__.Compartment();
-    themeCompartment = new _codemirror_state__WEBPACK_IMPORTED_MODULE_16__.Compartment();
+    languageCompartment = new _codemirror_state__WEBPACK_IMPORTED_MODULE_12__.Compartment();
+    readOnlyCompartment = new _codemirror_state__WEBPACK_IMPORTED_MODULE_12__.Compartment();
+    themeCompartment = new _codemirror_state__WEBPACK_IMPORTED_MODULE_12__.Compartment();
     mediaQuery;
     onThemeChanged = () => {
       if (!this.editorView) return;
@@ -160,7 +109,11 @@ let CodemirrorEditorComponent = /*#__PURE__*/(() => {
     onTouched = () => {};
     ngAfterViewInit() {
       this.mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
-      const extensions = [codemirror__WEBPACK_IMPORTED_MODULE_19__.basicSetup, (0,_codemirror_view__WEBPACK_IMPORTED_MODULE_17__.lineNumbers)(), (0,_codemirror_language__WEBPACK_IMPORTED_MODULE_14__.bracketMatching)(), _codemirror_view__WEBPACK_IMPORTED_MODULE_17__.keymap.of([..._codemirror_commands__WEBPACK_IMPORTED_MODULE_10__.defaultKeymap, ..._codemirror_commands__WEBPACK_IMPORTED_MODULE_10__.historyKeymap, ..._codemirror_search__WEBPACK_IMPORTED_MODULE_15__.searchKeymap]), (0,_codemirror_commands__WEBPACK_IMPORTED_MODULE_10__.history)(), this.languageCompartment.of(this.getLanguageExtension()), this.readOnlyCompartment.of(_codemirror_view__WEBPACK_IMPORTED_MODULE_17__.EditorView.editable.of(!this.readOnly)), this.themeCompartment.of(this.getThemeExtension()), _codemirror_view__WEBPACK_IMPORTED_MODULE_17__.EditorView.updateListener.of(update => {
+      const extensions = [(0,_codemirror_view__WEBPACK_IMPORTED_MODULE_13__.lineNumbers)({
+        formatNumber: n => String(n).padStart(2, '0')
+      }), codemirror__WEBPACK_IMPORTED_MODULE_15__.basicSetup, _codemirror_view__WEBPACK_IMPORTED_MODULE_13__.EditorView.contentAttributes.of({
+        'aria-label': 'Source code'
+      }), (0,_codemirror_language__WEBPACK_IMPORTED_MODULE_10__.bracketMatching)(), _codemirror_view__WEBPACK_IMPORTED_MODULE_13__.keymap.of([..._codemirror_commands__WEBPACK_IMPORTED_MODULE_6__.defaultKeymap, ..._codemirror_commands__WEBPACK_IMPORTED_MODULE_6__.historyKeymap, ..._codemirror_search__WEBPACK_IMPORTED_MODULE_11__.searchKeymap]), (0,_codemirror_commands__WEBPACK_IMPORTED_MODULE_6__.history)(), this.languageCompartment.of(this.getLanguageExtension()), this.readOnlyCompartment.of(_codemirror_view__WEBPACK_IMPORTED_MODULE_13__.EditorView.editable.of(!this.readOnly)), this.themeCompartment.of(this.getThemeExtension()), _codemirror_view__WEBPACK_IMPORTED_MODULE_13__.EditorView.updateListener.of(update => {
         if (!update.docChanged) return;
         const nextValue = update.state.doc.toString();
         this.value = nextValue;
@@ -168,12 +121,12 @@ let CodemirrorEditorComponent = /*#__PURE__*/(() => {
           this.onChange(nextValue);
           this.valueChange.emit(nextValue);
         }
-      }), _codemirror_view__WEBPACK_IMPORTED_MODULE_17__.EditorView.domEventHandlers({
+      }), _codemirror_view__WEBPACK_IMPORTED_MODULE_13__.EditorView.domEventHandlers({
         blur: () => {
           this.onTouched();
         }
       })];
-      this.editorView = new _codemirror_view__WEBPACK_IMPORTED_MODULE_17__.EditorView({
+      this.editorView = new _codemirror_view__WEBPACK_IMPORTED_MODULE_13__.EditorView({
         doc: this.value ?? '',
         extensions,
         parent: this.editorHost.nativeElement
@@ -192,9 +145,12 @@ let CodemirrorEditorComponent = /*#__PURE__*/(() => {
       }
       if (changes['readOnly']) {
         this.editorView.dispatch({
-          effects: this.readOnlyCompartment.reconfigure(_codemirror_view__WEBPACK_IMPORTED_MODULE_17__.EditorView.editable.of(!this.readOnly))
+          effects: this.readOnlyCompartment.reconfigure(_codemirror_view__WEBPACK_IMPORTED_MODULE_13__.EditorView.editable.of(!this.readOnly))
         });
       }
+    }
+    focus() {
+      this.editorView?.focus();
     }
     ngOnDestroy() {
       this.mediaQuery?.removeEventListener('change', this.onThemeChanged);
@@ -216,7 +172,7 @@ let CodemirrorEditorComponent = /*#__PURE__*/(() => {
       this.readOnly = isDisabled;
       if (!this.editorView) return;
       this.editorView.dispatch({
-        effects: this.readOnlyCompartment.reconfigure(_codemirror_view__WEBPACK_IMPORTED_MODULE_17__.EditorView.editable.of(!this.readOnly))
+        effects: this.readOnlyCompartment.reconfigure(_codemirror_view__WEBPACK_IMPORTED_MODULE_13__.EditorView.editable.of(!this.readOnly))
       });
     }
     replaceDocument(nextValue) {
@@ -228,24 +184,24 @@ let CodemirrorEditorComponent = /*#__PURE__*/(() => {
           to: this.editorView.state.doc.length,
           insert: nextValue
         },
-        selection: _codemirror_state__WEBPACK_IMPORTED_MODULE_16__.EditorSelection.cursor(nextValue.length)
+        selection: _codemirror_state__WEBPACK_IMPORTED_MODULE_12__.EditorSelection.cursor(nextValue.length)
       });
       this.isWritingFromControl = false;
     }
     getLanguageExtension() {
       switch (this.language) {
         case 'typescript':
-          return (0,_codemirror_lang_javascript__WEBPACK_IMPORTED_MODULE_11__.javascript)({
+          return (0,_codemirror_lang_javascript__WEBPACK_IMPORTED_MODULE_7__.javascript)({
             typescript: true
           });
         case 'javascript':
-          return (0,_codemirror_lang_javascript__WEBPACK_IMPORTED_MODULE_11__.javascript)({
+          return (0,_codemirror_lang_javascript__WEBPACK_IMPORTED_MODULE_7__.javascript)({
             typescript: false
           });
         case 'json':
-          return (0,_codemirror_lang_json__WEBPACK_IMPORTED_MODULE_12__.json)();
+          return (0,_codemirror_lang_json__WEBPACK_IMPORTED_MODULE_8__.json)();
         case 'markdown':
-          return (0,_codemirror_lang_markdown__WEBPACK_IMPORTED_MODULE_13__.markdown)();
+          return (0,_codemirror_lang_markdown__WEBPACK_IMPORTED_MODULE_9__.markdown)();
         case 'text':
         default:
           return [];
@@ -253,22 +209,22 @@ let CodemirrorEditorComponent = /*#__PURE__*/(() => {
     }
     getThemeExtension() {
       // apply synthwave always, or only in dark mode if you prefer
-      return _fsegurai_codemirror_theme_synthwave_84__WEBPACK_IMPORTED_MODULE_18__.synthwave84;
+      return _fsegurai_codemirror_theme_synthwave_84__WEBPACK_IMPORTED_MODULE_14__.synthwave84;
       // or: return this.mediaQuery?.matches ? synthwave84 : [];
     }
     static ɵfac = function CodemirrorEditorComponent_Factory(__ngFactoryType__) {
       return new (__ngFactoryType__ || CodemirrorEditorComponent)();
     };
-    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵdefineComponent"]({
+    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdefineComponent"]({
       type: CodemirrorEditorComponent,
       selectors: [["ngx-codemirror-editor-test"]],
       viewQuery: function CodemirrorEditorComponent_Query(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵviewQuery"](_c0, 7);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵviewQuery"](_c0, 7);
         }
         if (rf & 2) {
           let _t;
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵqueryRefresh"](_t = _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵloadQuery"]()) && (ctx.editorHost = _t.first);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵqueryRefresh"](_t = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵloadQuery"]()) && (ctx.editorHost = _t.first);
         }
       },
       inputs: {
@@ -280,24 +236,24 @@ let CodemirrorEditorComponent = /*#__PURE__*/(() => {
       outputs: {
         valueChange: "valueChange"
       },
-      features: [_angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵProvidersFeature"]([{
-        provide: _angular_forms__WEBPACK_IMPORTED_MODULE_4__.NG_VALUE_ACCESSOR,
-        useExisting: (0,_angular_core__WEBPACK_IMPORTED_MODULE_3__.forwardRef)(() => CodemirrorEditorComponent),
+      features: [_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵProvidersFeature"]([{
+        provide: _angular_forms__WEBPACK_IMPORTED_MODULE_5__.NG_VALUE_ACCESSOR,
+        useExisting: (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.forwardRef)(() => CodemirrorEditorComponent),
         multi: true
-      }]), _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵNgOnChangesFeature"]],
+      }]), _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵNgOnChangesFeature"]],
       decls: 2,
       vars: 4,
       consts: [["editorHost", ""], [1, "editor-host"]],
       template: function CodemirrorEditorComponent_Template(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵdomElement"](0, "div", 1, 0);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdomElement"](0, "div", 1, 0);
         }
         if (rf & 2) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵstyleProp"]("height", ctx.heightPx, "px");
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵclassProp"]("read-only", ctx.readOnly);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵstyleProp"]("height", ctx.heightPx, "px");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("read-only", ctx.readOnly);
         }
       },
-      styles: ["[_nghost-%COMP%]{display:block}.editor-host[_ngcontent-%COMP%]{border:1px solid #d6dbe3;border-radius:8px;overflow:hidden;background:var(--mat-sys-surface, #000)}.editor-host.read-only[_ngcontent-%COMP%]{opacity:.9}"],
+      styles: ["[_nghost-%COMP%]{display:block;min-width:0}"],
       changeDetection: 0
     });
   }
@@ -306,125 +262,150 @@ let CodemirrorEditorComponent = /*#__PURE__*/(() => {
 (() => {
   (typeof ngDevMode === "undefined" || ngDevMode) && void 0;
 })();
-let MermaidjsConfigComponent = /*#__PURE__*/(() => {
-  class MermaidjsConfigComponent {
-    updateConfig = (0,_angular_core__WEBPACK_IMPORTED_MODULE_3__.output)();
-    value = (0,_angular_core__WEBPACK_IMPORTED_MODULE_3__.model)(...(ngDevMode ? [undefined, {
+let nextDiagramId = 0;
+let NgxEditorJs2MermaidjsClientComponent = /*#__PURE__*/(() => {
+  class NgxEditorJs2MermaidjsClientComponent {
+    value = _angular_core__WEBPACK_IMPORTED_MODULE_2__.input.required(...(ngDevMode ? [{
       debugName: "value"
     }] : []));
-    codeMirrorOptions = (0,_angular_core__WEBPACK_IMPORTED_MODULE_3__.signal)({
-      lineNumbers: true,
-      theme: 'material-palenight',
-      mode: 'text/typescript',
-      extraKeys: {
-        'Ctrl-Space': 'autocomplete'
-      },
-      styleActiveLine: true,
-      // Highlight active line
-      matchBrackets: true,
-      indentUnit: 2,
-      tabSize: 2,
-      cursorScrollMargin: 5
-    }, ...(ngDevMode ? [{
-      debugName: "codeMirrorOptions"
+    savedAction = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)(...(ngDevMode ? [undefined, {
+      debugName: "savedAction"
     }] : []));
-    closeConfig() {
-      this.updateConfig.emit();
+    result = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.linkedSignal)({
+      ...(ngDevMode ? {
+        debugName: "result"
+      } : {}),
+      source: this.value,
+      computation: () => undefined
+    });
+    host = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.inject)(_angular_core__WEBPACK_IMPORTED_MODULE_2__.ElementRef);
+    pendingTasks = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.inject)(_angular_core__WEBPACK_IMPORTED_MODULE_2__.PendingTasks);
+    constructor() {
+      (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.afterRenderEffect)(onCleanup => {
+        const source = this.value();
+        if (!source.trim()) {
+          this.result.set({});
+          return;
+        }
+        let active = true;
+        const observer = new MutationObserver(() => this.updatePalette());
+        onCleanup(() => {
+          active = false;
+          observer.disconnect();
+        });
+        this.pendingTasks.run(() => this.renderDiagram(source, () => active && this.value() === source, observer));
+      });
     }
-    static ɵfac = function MermaidjsConfigComponent_Factory(__ngFactoryType__) {
-      return new (__ngFactoryType__ || MermaidjsConfigComponent)();
+    svg = '';
+    updatePalette() {
+      // Data images cannot inherit theme variables. Style the isolated SVG without
+      // changing Mermaid's shared site config or injecting markup into the page.
+      const doc = new DOMParser().parseFromString(this.svg, 'image/svg+xml');
+      const style = getComputedStyle(this.host.nativeElement);
+      const token = (name, fallback) => style.getPropertyValue('--ngx-color-' + name).trim() || fallback;
+      const fills = [token('tint', '#e4ebfc'), token('mint', '#dcece6'), token('accent', '#ffd3a8')];
+      const deep = token('deep', '#142342');
+      const link = token('secondary', '#2148bd');
+      const rewind = document.documentElement.getAttribute('data-ngx-theme')?.startsWith('rewind');
+      doc.querySelectorAll('g.node').forEach((node, index) => {
+        const shape = node.querySelector('rect');
+        if (!shape || shape.style.fill) return;
+        shape.style.fill = fills[index % 3];
+        shape.style.stroke = rewind ? deep : 'none';
+        shape.setAttribute('rx', rewind ? '4' : '10');
+        const text = rewind || index % 3 === 2 ? deep : token('text', '#152340');
+        node.querySelectorAll('.nodeLabel, .nodeLabel p, text, tspan').forEach(label => {
+          label.style.color = text;
+          label.style.fill = text;
+        });
+      });
+      doc.querySelectorAll('.flowchart-link, marker path').forEach(path => {
+        path.style.stroke = link;
+        if (path.closest('marker')) path.style.fill = link;
+      });
+      const svg = doc.querySelector('parsererror') ? this.svg : new XMLSerializer().serializeToString(doc);
+      this.result.set({
+        url: 'data:image/svg+xml,' + encodeURIComponent(svg)
+      });
+    }
+    renderDiagram(source, isCurrent, observer) {
+      var _this = this;
+      return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+        const mermaid = mermaid__WEBPACK_IMPORTED_MODULE_16__["default"]["default"] ?? mermaid__WEBPACK_IMPORTED_MODULE_16__["default"];
+        try {
+          // Mermaid's site config is shared with the editor and host. Never initialize it here.
+          const config = mermaid.mermaidAPI.getSiteConfig();
+          if (config.securityLevel !== 'strict' || !config.secure?.includes('securityLevel') || !config.secure.includes('secure')) {
+            throw new Error('Client diagrams require Mermaid strict mode with protected security settings.');
+          }
+          const {
+            svg
+          } = yield mermaid.render(`ngx-mermaid-client-${++nextDiagramId}`, source);
+          if (isCurrent()) {
+            // Render as an image, not as active SVG in the document.
+            _this.svg = svg;
+            _this.updatePalette();
+            observer.observe(document.documentElement, {
+              attributes: true,
+              attributeFilter: ['data-ngx-theme']
+            });
+          }
+        } catch (error) {
+          if (isCurrent()) {
+            console.warn('Could not render saved Mermaid diagram', error);
+            _this.result.set({});
+          }
+        }
+      })();
+    }
+    static ɵfac = function NgxEditorJs2MermaidjsClientComponent_Factory(__ngFactoryType__) {
+      return new (__ngFactoryType__ || NgxEditorJs2MermaidjsClientComponent)();
     };
-    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵdefineComponent"]({
-      type: MermaidjsConfigComponent,
-      selectors: [["mermaidjs-config"]],
+    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdefineComponent"]({
+      type: NgxEditorJs2MermaidjsClientComponent,
+      selectors: [["ngx-editor-js2-mermaidjs-client"]],
       inputs: {
-        value: [1, "value"]
+        value: [1, "value"],
+        savedAction: [1, "savedAction"]
       },
-      outputs: {
-        updateConfig: "updateConfig",
-        value: "valueChange"
-      },
-      decls: 7,
+      decls: 1,
       vars: 1,
-      consts: [[1, "mermaidjs-block-modal"], ["mat-dialog-title", ""], [3, "ngModelChange", "ngModel"], [1, "action-group"], ["type", "button", "mat-flat-button", "", 3, "click"]],
-      template: function MermaidjsConfigComponent_Template(rf, ctx) {
+      consts: [[1, "diagram", 3, "class"], ["role", "status", 1, "unavailable"], [1, "diagram"], ["alt", "Mermaid diagram", 3, "error", "src"]],
+      template: function NgxEditorJs2MermaidjsClientComponent_Template(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](0, "div", 0)(1, "h2", 1);
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtext"](2, "MermaidJs Configurations");
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](3, "ngx-codemirror-editor-test", 2);
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtwoWayListener"]("ngModelChange", function MermaidjsConfigComponent_Template_ngx_codemirror_editor_test_ngModelChange_3_listener($event) {
-            _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtwoWayBindingSet"](ctx.value, $event) || (ctx.value = $event);
-            return $event;
-          });
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementStart"](4, "div", 3)(5, "button", 4);
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵlistener"]("click", function MermaidjsConfigComponent_Template_button_click_5_listener() {
-            return ctx.closeConfig();
-          });
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtext"](6, " Update ");
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditionalCreate"](0, NgxEditorJs2MermaidjsClientComponent_Conditional_0_Template, 2, 1);
         }
         if (rf & 2) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵadvance"](3);
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵtwoWayProperty"]("ngModel", ctx.value);
+          let tmp_0_0;
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditional"]((tmp_0_0 = ctx.result()) ? 0 : -1, tmp_0_0);
         }
       },
-      dependencies: [_angular_material_button__WEBPACK_IMPORTED_MODULE_5__.MatButton, _angular_material_form_field__WEBPACK_IMPORTED_MODULE_9__.MatFormFieldModule, _angular_forms__WEBPACK_IMPORTED_MODULE_4__.ReactiveFormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_4__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_4__.FormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_4__.NgModel, CodemirrorEditorComponent],
-      styles: ["[_nghost-%COMP%]{display:block;position:relative;padding:20px;border:1px solid #ccc;border-radius:var( --mat-card-outlined-container-shape, var(--mat-sys-corner-medium) )}[_nghost-%COMP%]   .action-group[_ngcontent-%COMP%]{margin-top:20px;display:flex;justify-content:flex-end}[_nghost-%COMP%]     .CodeMirror{font-family:Cascadia Code,Fira Code,Menlo,Monaco,Courier New,monospace;font-size:16px;font-weight:400;line-height:32px;letter-spacing:.5px;height:100%}"]
+      dependencies: [_angular_material_icon__WEBPACK_IMPORTED_MODULE_4__.MatIcon],
+      styles: ["[_nghost-%COMP%]{display:block;min-width:0;overflow-wrap:anywhere;font:400 16px/1.5 var(--ngx-font-body, system-ui, sans-serif);color:var(--ngx-color-text, #152340);--edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-border, #dadddc);--field-edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-outline, #67728a);--radius: var(--ngx-radius, 10px);--surface: var(--ngx-color-surface, #fff);--ink: var(--ngx-color-text, #152340);--link: var(--ngx-color-secondary, #2148bd);--muted: var(--ngx-color-muted, #45546b);--tint: var(--ngx-color-tint, #e4ebfc);--mint: var(--ngx-color-mint, #dcece6);--deep: var(--ngx-color-deep, #142342);--on-tint: var(--ink)}[data-ngx-theme=\"rewind-dark\"][_nghost-%COMP%], [data-ngx-theme=\"rewind-dark\"]   [_nghost-%COMP%]{--on-tint: var(--deep)}*[_ngcontent-%COMP%]{box-sizing:border-box}.card[_ngcontent-%COMP%]{background:var(--surface);border:var(--edge);border-radius:var(--radius);padding:clamp(14px,3%,24px)}button[_ngcontent-%COMP%]{cursor:pointer;border:0;color:var(--link);background:transparent;font:600 15px/1.35 var(--ngx-font-body, system-ui, sans-serif);display:inline-flex;gap:8px;align-items:center;justify-content:center;min-height:40px;border-radius:var(--radius);padding:6px 12px}button[_ngcontent-%COMP%]:disabled{opacity:.55;cursor:default}button[_ngcontent-%COMP%]:enabled:hover{background:var(--tint);color:var(--on-tint)}.primary[_ngcontent-%COMP%], .secondary[_ngcontent-%COMP%]{min-width:min(112px,45%);padding-inline:20px;border:var(--field-edge)}.primary[_ngcontent-%COMP%]{color:var(--ngx-color-on-action, #fff);background:var(--ngx-color-action, #2249ca);border:var(--ngx-action-border, 1px solid transparent);box-shadow:var(--ngx-depth, none)}.primary[_ngcontent-%COMP%]:enabled:hover{background:var(--ngx-color-action-hover, #163596);color:var(--ngx-color-on-action, #fff)}.actions[_ngcontent-%COMP%]{display:flex;gap:14px;align-items:center;justify-content:flex-end;flex-wrap:wrap;margin-top:20px}mat-icon[_ngcontent-%COMP%]{flex:none;font-size:20px;width:20px;height:20px}.eyebrow[_ngcontent-%COMP%]{font:500 13px/20px var(--ngx-font-mono, monospace);text-transform:uppercase;color:var(--link);margin:0}.unavailable[_ngcontent-%COMP%]{margin:0;display:flex;gap:14px;align-items:center;min-height:68px;padding:16px 20px;background:var(--ngx-color-surface-low, #eef1f8);color:var(--muted);border:var(--edge);border-radius:var(--radius);font-size:15px}[_ngcontent-%COMP%]:focus-visible{outline:2px solid var(--link);outline-offset:3px}", "div[_ngcontent-%COMP%]{display:flex;align-items:center;min-width:0;border-radius:var(--radius);padding:22px}.picture[_ngcontent-%COMP%]{background:var(--tint);min-height:180px}.diagram[_ngcontent-%COMP%]{background:var(--surface);border:var(--edge)}.center[_ngcontent-%COMP%]{justify-content:center}.flex-end[_ngcontent-%COMP%]{justify-content:flex-end}img[_ngcontent-%COMP%]{max-width:100%;min-width:0;height:auto;object-fit:contain}.stretch[_ngcontent-%COMP%]   img[_ngcontent-%COMP%]{width:100%}"],
+      changeDetection: 0
     });
   }
-  return MermaidjsConfigComponent;
+  return NgxEditorJs2MermaidjsClientComponent;
 })();
 (() => {
   (typeof ngDevMode === "undefined" || ngDevMode) && void 0;
 })();
-const mermaid = mermaid__WEBPACK_IMPORTED_MODULE_8__["default"]["default"] ? mermaid__WEBPACK_IMPORTED_MODULE_8__["default"]["default"] : mermaid__WEBPACK_IMPORTED_MODULE_8__["default"];
-let SafeHtmlPipe = /*#__PURE__*/(() => {
-  class SafeHtmlPipe {
-    sanitized;
-    constructor(sanitized) {
-      this.sanitized = sanitized;
-    }
-    transform(value) {
-      return this.sanitized.bypassSecurityTrustHtml(value);
-    }
-    static ɵfac = function SafeHtmlPipe_Factory(__ngFactoryType__) {
-      return new (__ngFactoryType__ || SafeHtmlPipe)(_angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵdirectiveInject"](_angular_platform_browser__WEBPACK_IMPORTED_MODULE_20__.DomSanitizer, 16));
-    };
-    static ɵpipe = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵdefinePipe"]({
-      name: "safeHtml",
-      type: SafeHtmlPipe,
-      pure: true
-    });
-  }
-  return SafeHtmlPipe;
-})();
-(() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && void 0;
-})();
-mermaid.parseError = function (err, hash) {
-  console.warn(`Error parsing mermaid diagram: ${err} ${hash}`);
-};
 let NgxEditorJs2MermaidjsComponent = /*#__PURE__*/(() => {
   class NgxEditorJs2MermaidjsComponent {
-    changeDetectorRef = (0,_angular_core__WEBPACK_IMPORTED_MODULE_3__.inject)(_angular_core__WEBPACK_IMPORTED_MODULE_3__.ChangeDetectorRef);
-    ngZone = (0,_angular_core__WEBPACK_IMPORTED_MODULE_3__.inject)(_angular_core__WEBPACK_IMPORTED_MODULE_3__.NgZone);
-    mermaid = mermaid;
-    sortIndex = (0,_angular_core__WEBPACK_IMPORTED_MODULE_3__.input)(0, ...(ngDevMode ? [{
+    sortIndex = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)(0, ...(ngDevMode ? [{
       debugName: "sortIndex"
     }] : []));
     componentInstanceName = 'NgxEditorJs2MermaidjsComponent';
-    autofocus = (0,_angular_core__WEBPACK_IMPORTED_MODULE_3__.input)(true, ...(ngDevMode ? [{
+    autofocus = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)(true, ...(ngDevMode ? [{
       debugName: "autofocus"
     }] : []));
-    formGroup = _angular_core__WEBPACK_IMPORTED_MODULE_3__.input.required(...(ngDevMode ? [{
+    formGroup = _angular_core__WEBPACK_IMPORTED_MODULE_2__.input.required(...(ngDevMode ? [{
       debugName: "formGroup"
     }] : []));
-    formControlName = _angular_core__WEBPACK_IMPORTED_MODULE_3__.input.required(...(ngDevMode ? [{
+    formControlName = _angular_core__WEBPACK_IMPORTED_MODULE_2__.input.required(...(ngDevMode ? [{
       debugName: "formControlName"
     }] : []));
-    blockOptionActions = (0,_angular_core__WEBPACK_IMPORTED_MODULE_3__.input)([{
+    blockOptionActions = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)([{
       action: 'flex-start',
       icon: 'format_align_left'
     }, {
@@ -439,57 +420,33 @@ let NgxEditorJs2MermaidjsComponent = /*#__PURE__*/(() => {
     }], ...(ngDevMode ? [{
       debugName: "blockOptionActions"
     }] : []));
-    savedAction = (0,_angular_core__WEBPACK_IMPORTED_MODULE_3__.signal)('flex-start', ...(ngDevMode ? [{
+    savedAction = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.signal)('center', ...(ngDevMode ? [{
       debugName: "savedAction"
     }] : []));
     actionCallbackBind = this.actionCallback.bind(this);
-    mermaidDiagramSVG = '';
-    value = `flowchart TD
-    A[Christmas] -->|Get money| B(Go shopping)
-    B --> C{Let me think}
-    C -->|One| D[Laptop]
-    C -->|Two| E[iPhone]
-    C -->|Three| F[fa:fa-car Car]`;
-    openOverlay = (0,_angular_core__WEBPACK_IMPORTED_MODULE_3__.signal)(false, ...(ngDevMode ? [{
-      debugName: "openOverlay"
+    actionCallback(action, updateFormValue = true) {
+      this.savedAction.set(action);
+      if (updateFormValue) this.formGroup().updateValueAndValidity();
+    }
+    draft = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.signal)('', ...(ngDevMode ? [{
+      debugName: "draft"
+    }] : []));
+    applied = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.signal)('', ...(ngDevMode ? [{
+      debugName: "applied"
     }] : []));
     ngOnInit() {
-      this.ngZone.runOutsideAngular(() => {
-        this.mermaid.initialize({
-          startOnLoad: false
-        });
-      });
-      const possibleSavedValue = this.formGroup().get(this.formControlName());
-      this.value = possibleSavedValue?.value ? possibleSavedValue.value : this.value;
-      this.renderMermaidDiagram(this.value);
+      const source = this.formGroup().get(this.formControlName())?.value;
+      this.draft.set(source || 'flowchart LR\n  A[Component] --> B[Template] --> C[Browser]');
+      this.applied.set(this.draft());
     }
-    renderMermaidDiagram(mermaidDiagram) {
-      this.ngZone.runOutsideAngular(() => {
-        this.mermaid.render(this.genUniqueId(), mermaidDiagram).then(data => {
-          this.changeDetectorRef.markForCheck();
-          this.ngZone.run(() => this.mermaidDiagramSVG = data.svg);
-        }, error => console.warn(`Error: ${error}`));
-      });
-    }
-    actionCallback(action, updateFormValue = true) {
-      this.savedAction.update(() => action);
-      updateFormValue && this.formGroup().updateValueAndValidity();
-    }
-    openEditOverlay() {
-      this.openOverlay.set(true);
-    }
-    updateMermaidDiagram() {
-      this.renderMermaidDiagram(this.value);
-      this.formGroup().get(this.formControlName())?.setValue(this.value);
-      this.openOverlay.set(false);
-    }
-    genUniqueId() {
-      return `mermaid-${Date.now()}-${Math.floor(Math.random() * 1000)}`;
+    apply() {
+      this.applied.set(this.draft());
+      this.formGroup().get(this.formControlName())?.setValue(this.draft());
     }
     static ɵfac = function NgxEditorJs2MermaidjsComponent_Factory(__ngFactoryType__) {
       return new (__ngFactoryType__ || NgxEditorJs2MermaidjsComponent)();
     };
-    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵdefineComponent"]({
+    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdefineComponent"]({
       type: NgxEditorJs2MermaidjsComponent,
       selectors: [["ngx-editor-js2-mermaidjs"]],
       hostAttrs: [1, "cdk-drag-animating", "no-toolbar-inline"],
@@ -500,116 +457,58 @@ let NgxEditorJs2MermaidjsComponent = /*#__PURE__*/(() => {
         formControlName: [1, "formControlName"],
         blockOptionActions: [1, "blockOptionActions"]
       },
-      features: [_angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵHostDirectivesFeature"]([_angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_1__.CdkDrag])],
-      decls: 4,
-      vars: 7,
-      consts: [["mermaidContainer", ""], [3, "formGroup"], ["controlAccessor", "", "toolbarFab", "", 1, "mermaidjs-container-overlay", 3, "actionCallback", "autofocus", "blockOptionActions", "formControlName", "componentContextPositionIndex"], [1, "mermaidjs-container"], [3, "value"], [1, "mermaid", 3, "ngClass", "innerHTML"], ["mat-fab", "", 1, "mermaidjs-block-button", 3, "click"], [3, "valueChange", "updateConfig", "value"]],
+      features: [_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵHostDirectivesFeature"]([_angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_1__.CdkDrag])],
+      decls: 15,
+      vars: 8,
+      consts: [["code", ""], ["toolbarFab", "", 3, "actionCallback", "blockOptionActions", "formControlName", "componentContextPositionIndex"], [1, "source"], ["type", "button", "aria-label", "Edit diagram", 3, "click"], ["language", "text", 3, "valueChange", "value"], [1, "actions"], [1, "eyebrow"], ["type", "button", 1, "primary", 3, "click", "disabled"], [3, "value", "savedAction"]],
       template: function NgxEditorJs2MermaidjsComponent_Template(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementContainerStart"](0, 1);
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelement"](1, "span", 2);
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵconditionalCreate"](2, NgxEditorJs2MermaidjsComponent_Conditional_2_Template, 7, 4, "div", 3)(3, NgxEditorJs2MermaidjsComponent_Conditional_3_Template, 1, 1, "mermaidjs-config", 4);
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵelementContainerEnd"]();
+          const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementContainer"](0, 1);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](1, "section", 2)(2, "header");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](3, " Mermaid");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](4, "button", 3);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("click", function NgxEditorJs2MermaidjsComponent_Template_button_click_4_listener() {
+            _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r1);
+            const code_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵreference"](8);
+            return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](code_r2.focus());
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](5, "mat-icon");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](6, "edit");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](7, "ngx-codemirror-editor-test", 4, 0);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("valueChange", function NgxEditorJs2MermaidjsComponent_Template_ngx_codemirror_editor_test_valueChange_7_listener($event) {
+            _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r1);
+            return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx.draft.set($event));
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](9, "div", 5)(10, "span", 6);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](11, "Preview");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](12, "button", 7);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("click", function NgxEditorJs2MermaidjsComponent_Template_button_click_12_listener() {
+            _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r1);
+            return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx.apply());
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](13, " Apply ");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](14, "ngx-editor-js2-mermaidjs-client", 8);
         }
         if (rf & 2) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵproperty"]("formGroup", ctx.formGroup());
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵadvance"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵproperty"]("actionCallback", ctx.actionCallbackBind)("autofocus", ctx.autofocus())("blockOptionActions", ctx.blockOptionActions())("formControlName", ctx.formControlName())("componentContextPositionIndex", ctx.sortIndex());
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵadvance"]();
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵconditional"](!ctx.openOverlay() ? 2 : 3);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("actionCallback", ctx.actionCallbackBind)("blockOptionActions", ctx.blockOptionActions())("formControlName", ctx.formControlName())("componentContextPositionIndex", ctx.sortIndex());
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](7);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("value", ctx.draft());
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("disabled", !ctx.draft().trim());
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](2);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("value", ctx.applied())("savedAction", ctx.savedAction());
         }
       },
-      dependencies: [_angular_forms__WEBPACK_IMPORTED_MODULE_4__.ReactiveFormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_4__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_4__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_4__.FormGroupDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_4__.FormControlName, _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_7__.ControlAccessorDirective, _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_7__.AutofocusDirective, _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_7__.ToolbarFabDirective, _angular_material_button__WEBPACK_IMPORTED_MODULE_5__.MatFabButton, _angular_material_icon__WEBPACK_IMPORTED_MODULE_6__.MatIcon, _angular_common__WEBPACK_IMPORTED_MODULE_2__.NgClass, MermaidjsConfigComponent, SafeHtmlPipe],
-      styles: ["[_nghost-%COMP%]{position:relative;display:flex;flex-direction:column;margin:1.5rem 0}[_nghost-%COMP%]   .flex-start[_ngcontent-%COMP%]{justify-content:flex-start}[_nghost-%COMP%]   .flex-end[_ngcontent-%COMP%]{justify-content:flex-end}[_nghost-%COMP%]   .center[_ngcontent-%COMP%]{justify-content:center}[_nghost-%COMP%]   .stretch[_ngcontent-%COMP%]   img[_ngcontent-%COMP%]{width:100%}[_nghost-%COMP%]   .mermaid[_ngcontent-%COMP%]{width:100%;display:flex}[_nghost-%COMP%]   .mermaidjs-container-overlay[_ngcontent-%COMP%]{display:flex;height:100%;width:100%;position:absolute}[_nghost-%COMP%]   .mermaid[_ngcontent-%COMP%]:hover ~ .mermaid-block-button[_ngcontent-%COMP%], [_nghost-%COMP%]   .mermaid-block-button[_ngcontent-%COMP%]:hover, [_nghost-%COMP%]   .mermaidjs-container-overlay[_ngcontent-%COMP%]:hover ~ .mermaidjs-container[_ngcontent-%COMP%]   .mermaidjs-block-button[_ngcontent-%COMP%], [_nghost-%COMP%]   .mermaidjs-block-button[_ngcontent-%COMP%]:hover{display:block}[_nghost-%COMP%]   .mermaidjs-container[_ngcontent-%COMP%]{display:flex}[_nghost-%COMP%]   .mermaidjs-container[_ngcontent-%COMP%]   .mermaidjs-block[_ngcontent-%COMP%]{min-width:0}[_nghost-%COMP%]   .mermaidjs-block-button[_ngcontent-%COMP%]{position:absolute;top:6px;left:6px;display:none}"]
+      dependencies: [_tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_3__.ToolbarFabDirective, _angular_material_icon__WEBPACK_IMPORTED_MODULE_4__.MatIcon, CodemirrorEditorComponent, NgxEditorJs2MermaidjsClientComponent],
+      styles: [_c1, ".source[_ngcontent-%COMP%]{background:var(--ngx-code-background, #262335);color:#fff;border-radius:var(--radius);overflow:hidden}.source[_ngcontent-%COMP%]   header[_ngcontent-%COMP%]{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 14px 4px 22px;min-height:48px;background:var(--ngx-code-header, #2a2139);font:500 14px/1.5 var(--ngx-code-font, monospace)}.source[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]{color:#fff;min-height:36px}.source[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]:focus-visible{outline-color:#fff}[_nghost-%COMP%]     .source .cm-editor{background:var(--ngx-code-background, #262335);color:#fff;min-height:120px;padding-block:12px}[_nghost-%COMP%]     .source .cm-editor.cm-focused{outline:2px solid #a9c8ff;outline-offset:-2px}[_nghost-%COMP%]     .source .cm-scroller{overflow:auto;font:400 16px/1.75 var(--ngx-code-font, monospace)}[_nghost-%COMP%]     .source .cm-gutters{background:transparent;border:0;color:var(--ngx-code-pink, #ff7edb);padding-inline:12px}[_nghost-%COMP%]     .source .cm-lineNumbers{font-size:13px;line-height:28px}[_nghost-%COMP%]     .source .cm-content span{text-shadow:none}pre[_ngcontent-%COMP%]{overflow:auto;padding:1rem}", ".actions[_ngcontent-%COMP%]{justify-content:space-between;margin:20px 0}"]
     });
   }
   return NgxEditorJs2MermaidjsComponent;
-})();
-(() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && void 0;
-})();
-let nextDiagramId = 0;
-let NgxEditorJs2MermaidjsClientComponent = /*#__PURE__*/(() => {
-  class NgxEditorJs2MermaidjsClientComponent {
-    value = _angular_core__WEBPACK_IMPORTED_MODULE_3__.input.required(...(ngDevMode ? [{
-      debugName: "value"
-    }] : []));
-    savedAction = (0,_angular_core__WEBPACK_IMPORTED_MODULE_3__.input)(...(ngDevMode ? [undefined, {
-      debugName: "savedAction"
-    }] : []));
-    result = (0,_angular_core__WEBPACK_IMPORTED_MODULE_3__.linkedSignal)({
-      ...(ngDevMode ? {
-        debugName: "result"
-      } : {}),
-      source: this.value,
-      computation: () => undefined
-    });
-    pendingTasks = (0,_angular_core__WEBPACK_IMPORTED_MODULE_3__.inject)(_angular_core__WEBPACK_IMPORTED_MODULE_3__.PendingTasks);
-    constructor() {
-      (0,_angular_core__WEBPACK_IMPORTED_MODULE_3__.afterRenderEffect)(onCleanup => {
-        const source = this.value();
-        if (!source.trim()) return;
-        let active = true;
-        onCleanup(() => {
-          active = false;
-        });
-        this.pendingTasks.run(() => this.renderDiagram(source, () => active && this.value() === source));
-      });
-    }
-    renderDiagram(source, isCurrent) {
-      var _this = this;
-      return (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
-        const mermaid = mermaid__WEBPACK_IMPORTED_MODULE_8__["default"]["default"] ?? mermaid__WEBPACK_IMPORTED_MODULE_8__["default"];
-        try {
-          // Mermaid's site config is shared with the editor and host. Never initialize it here.
-          const config = mermaid.mermaidAPI.getSiteConfig();
-          if (config.securityLevel !== 'strict' || !config.secure?.includes('securityLevel') || !config.secure.includes('secure')) {
-            throw new Error('Client diagrams require Mermaid strict mode with protected security settings.');
-          }
-          const {
-            svg
-          } = yield mermaid.render(`ngx-mermaid-client-${++nextDiagramId}`, source);
-          if (isCurrent()) {
-            // Render as an image, not as active SVG in the document.
-            _this.result.set({
-              url: `data:image/svg+xml,${encodeURIComponent(svg)}`
-            });
-          }
-        } catch (error) {
-          if (isCurrent()) {
-            console.warn('Could not render saved Mermaid diagram', error);
-            _this.result.set({});
-          }
-        }
-      })();
-    }
-    static ɵfac = function NgxEditorJs2MermaidjsClientComponent_Factory(__ngFactoryType__) {
-      return new (__ngFactoryType__ || NgxEditorJs2MermaidjsClientComponent)();
-    };
-    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵdefineComponent"]({
-      type: NgxEditorJs2MermaidjsClientComponent,
-      selectors: [["ngx-editor-js2-mermaidjs-client"]],
-      inputs: {
-        value: [1, "value"],
-        savedAction: [1, "savedAction"]
-      },
-      decls: 1,
-      vars: 1,
-      consts: [[3, "class"], ["role", "status"], ["alt", "Mermaid diagram", 3, "error", "src"]],
-      template: function NgxEditorJs2MermaidjsClientComponent_Template(rf, ctx) {
-        if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵconditionalCreate"](0, NgxEditorJs2MermaidjsClientComponent_Conditional_0_Template, 2, 1);
-        }
-        if (rf & 2) {
-          let tmp_0_0;
-          _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵconditional"]((tmp_0_0 = ctx.result()) ? 0 : -1, tmp_0_0);
-        }
-      },
-      styles: ["[_nghost-%COMP%]{display:block;margin:1.5rem 0}div[_ngcontent-%COMP%]{display:flex}.center[_ngcontent-%COMP%]{justify-content:center}.flex-end[_ngcontent-%COMP%]{justify-content:flex-end}.stretch[_ngcontent-%COMP%]   img[_ngcontent-%COMP%]{width:100%}img[_ngcontent-%COMP%]{min-width:0;max-width:100%;height:auto}"],
-      changeDetection: 0
-    });
-  }
-  return NgxEditorJs2MermaidjsClientComponent;
 })();
 (() => {
   (typeof ngDevMode === "undefined" || ngDevMode) && void 0;
@@ -37836,6 +37735,45 @@ function keyName(event) {
   if (name == "Down") name = "ArrowDown";
   return name;
 }
+
+/***/ },
+
+/***/ 89204
+/*!*********************************************************************!*\
+  !*** ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js ***!
+  \*********************************************************************/
+(__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ _asyncToGenerator)
+/* harmony export */ });
+function asyncGeneratorStep(n, t, e, r, o, a, c) {
+  try {
+    var i = n[a](c),
+      u = i.value;
+  } catch (n) {
+    return void e(n);
+  }
+  i.done ? t(u) : Promise.resolve(u).then(r, o);
+}
+function _asyncToGenerator(n) {
+  return function () {
+    var t = this,
+      e = arguments;
+    return new Promise(function (r, o) {
+      var a = n.apply(t, e);
+      function _next(n) {
+        asyncGeneratorStep(a, r, o, _next, _throw, "next", n);
+      }
+      function _throw(n) {
+        asyncGeneratorStep(a, r, o, _next, _throw, "throw", n);
+      }
+      _next(void 0);
+    });
+  };
+}
+
 
 /***/ }
 

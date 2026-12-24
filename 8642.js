@@ -4261,7 +4261,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   diagram: () => (/* binding */ diagram)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _chunk_FMBD7UC4_mjs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./chunk-FMBD7UC4.mjs */ 97787);
 /* harmony import */ var _chunk_HN2XXSSU_mjs__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./chunk-HN2XXSSU.mjs */ 36384);
 /* harmony import */ var _chunk_CVBHYZKI_mjs__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./chunk-CVBHYZKI.mjs */ 32239);
@@ -6584,7 +6584,7 @@ function addHtmlLabel(node, config2) {
 }
 (0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(addHtmlLabel, "addHtmlLabel");
 var createLabel = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (_vertexText, style, isTitle, isNode) {
+  var _ref = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (_vertexText, style, isTitle, isNode) {
     let vertexText = _vertexText || "";
     if (typeof vertexText === "object") {
       vertexText = vertexText[0];
@@ -6671,7 +6671,7 @@ var addEdgeMarker = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODU
 var edgeLabels = {};
 var terminalLabels = {};
 var insertEdgeLabel = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref2 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, edge) {
+  var _ref2 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, edge) {
     const config2 = (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_6__.getConfig2)();
     const useHtmlLabels = (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_6__.evaluate)(config2.flowchart.htmlLabels);
     const labelElement = edge.labelType === "markdown" ? (0,_chunk_JA3XYJ7Z_mjs__WEBPACK_IMPORTED_MODULE_4__.createText)(elem, edge.label, {
@@ -7574,7 +7574,7 @@ var intersect_default = {
 // src/dagre-wrapper/shapes/util.js
 
 var labelHelper = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref3 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, _classes, isNode) {
+  var _ref3 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node, _classes, isNode) {
     const config2 = (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_6__.getConfig2)();
     let classes2;
     const useHtmlLabels = node.useHtmlLabels || (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_6__.evaluate)(config2.flowchart.htmlLabels);
@@ -7673,7 +7673,7 @@ function insertPolygonShape(parent, w, h, points) {
 
 // src/dagre-wrapper/shapes/note.js
 var note = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref4 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref4 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const useHtmlLabels = node.useHtmlLabels || (0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_6__.getConfig2)().flowchart.htmlLabels;
     if (!useHtmlLabels) {
       node.centerLabel = true;
@@ -7709,7 +7709,7 @@ var getClassesFromNode = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED
   return `${otherClasses ? otherClasses : "node default"}${formatClass(node.classes)} ${formatClass(node.class)}`;
 }, "getClassesFromNode");
 var question = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref5 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref5 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg,
       bbox
@@ -7772,7 +7772,7 @@ var choice = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.
   return shapeSvg;
 }, "choice");
 var hexagon = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref6 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref6 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg,
       bbox
@@ -7813,7 +7813,7 @@ var hexagon = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__
   };
 }(), "hexagon");
 var block_arrow = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref7 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref7 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg,
       bbox
@@ -7836,7 +7836,7 @@ var block_arrow = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE
   };
 }(), "block_arrow");
 var rect_left_inv_arrow = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref8 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref8 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg,
       bbox
@@ -7873,7 +7873,7 @@ var rect_left_inv_arrow = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTE
   };
 }(), "rect_left_inv_arrow");
 var lean_right = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref9 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref9 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg,
       bbox
@@ -7906,7 +7906,7 @@ var lean_right = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_
   };
 }(), "lean_right");
 var lean_left = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref0 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref0 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg,
       bbox
@@ -7939,7 +7939,7 @@ var lean_left = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7
   };
 }(), "lean_left");
 var trapezoid = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref1 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref1 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg,
       bbox
@@ -7972,7 +7972,7 @@ var trapezoid = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7
   };
 }(), "trapezoid");
 var inv_trapezoid = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref10 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref10 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg,
       bbox
@@ -8005,7 +8005,7 @@ var inv_trapezoid = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODU
   };
 }(), "inv_trapezoid");
 var rect_right_inv_arrow = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref11 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref11 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg,
       bbox
@@ -8041,7 +8041,7 @@ var rect_right_inv_arrow = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORT
   };
 }(), "rect_right_inv_arrow");
 var cylinder = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref12 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref12 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg,
       bbox
@@ -8076,7 +8076,7 @@ var cylinder = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7_
   };
 }(), "cylinder");
 var rect = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref13 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref13 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg,
       bbox,
@@ -8109,7 +8109,7 @@ var rect = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__
   };
 }(), "rect");
 var composite = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref14 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref14 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg,
       bbox,
@@ -8142,7 +8142,7 @@ var composite = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7
   };
 }(), "composite");
 var labelRect = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref15 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref15 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg
     } = yield labelHelper(parent, node, "label", true);
@@ -8208,7 +8208,7 @@ function applyNodePropertyBorders(rect2, borders, totalWidth, totalHeight) {
 }
 (0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(applyNodePropertyBorders, "applyNodePropertyBorders");
 var rectWithTitle = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref16 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref16 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     let classes2;
     if (!node.classes) {
       classes2 = "node default";
@@ -8272,7 +8272,7 @@ var rectWithTitle = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODU
   };
 }(), "rectWithTitle");
 var stadium = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref17 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref17 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg,
       bbox
@@ -8291,7 +8291,7 @@ var stadium = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__
   };
 }(), "stadium");
 var circle2 = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref18 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref18 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg,
       bbox,
@@ -8312,7 +8312,7 @@ var circle2 = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__
   };
 }(), "circle");
 var doublecircle = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref19 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref19 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg,
       bbox,
@@ -8338,7 +8338,7 @@ var doublecircle = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODUL
   };
 }(), "doublecircle");
 var subroutine = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref20 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref20 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const {
       shapeSvg,
       bbox
@@ -8428,7 +8428,7 @@ var end = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__n
   return shapeSvg;
 }, "end");
 var class_box = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref21 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
+  var _ref21 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (parent, node) {
     const halfPadding = node.padding / 2;
     const rowPadding = 4;
     const lineHeight = 8;
@@ -8485,7 +8485,7 @@ var class_box = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7
     }
     const classAttributes = [];
     node.classData.members.forEach(/*#__PURE__*/function () {
-      var _ref22 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (member) {
+      var _ref22 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (member) {
         const parsedInfo = member.getDisplayDetails();
         let parsedText = parsedInfo.displayText;
         if ((0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_6__.getConfig2)().flowchart.htmlLabels) {
@@ -8513,7 +8513,7 @@ var class_box = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7
     maxHeight += lineHeight;
     const classMethods = [];
     node.classData.methods.forEach(/*#__PURE__*/function () {
-      var _ref23 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (member) {
+      var _ref23 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (member) {
         const parsedInfo = member.getDisplayDetails();
         let displayText = parsedInfo.displayText;
         if ((0,_chunk_ABZYJK2D_mjs__WEBPACK_IMPORTED_MODULE_6__.getConfig2)().flowchart.htmlLabels) {
@@ -8603,7 +8603,7 @@ var shapes = {
 };
 var nodeElems = {};
 var insertNode = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref24 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, node, renderOptions) {
+  var _ref24 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, node, renderOptions) {
     let newEl;
     let el;
     if (node.link) {
@@ -8757,7 +8757,7 @@ function calculateBlockSize(_x55, _x56, _x57) {
   return _calculateBlockSize.apply(this, arguments);
 }
 function _calculateBlockSize() {
-  _calculateBlockSize = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, block, db2) {
+  _calculateBlockSize = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, block, db2) {
     const node = getNodeFromBlock(block, db2, false);
     if (node.type === "group") {
       return;
@@ -8785,7 +8785,7 @@ function insertBlockPositioned(_x58, _x59, _x60) {
   return _insertBlockPositioned.apply(this, arguments);
 }
 function _insertBlockPositioned() {
-  _insertBlockPositioned = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, block, db2) {
+  _insertBlockPositioned = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, block, db2) {
     const node = getNodeFromBlock(block, db2, true);
     const obj = db2.getBlock(node.id);
     if (obj.type !== "space") {
@@ -8804,7 +8804,7 @@ function performOperations(_x61, _x62, _x63, _x64) {
   return _performOperations.apply(this, arguments);
 }
 function _performOperations() {
-  _performOperations = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, blocks2, db2, operation) {
+  _performOperations = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, blocks2, db2, operation) {
     for (const block of blocks2) {
       yield operation(elem, block, db2);
       if (block.children) {
@@ -8819,7 +8819,7 @@ function calculateBlockSizes(_x65, _x66, _x67) {
   return _calculateBlockSizes.apply(this, arguments);
 }
 function _calculateBlockSizes() {
-  _calculateBlockSizes = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, blocks2, db2) {
+  _calculateBlockSizes = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, blocks2, db2) {
     yield performOperations(elem, blocks2, db2, calculateBlockSize);
   });
   return _calculateBlockSizes.apply(this, arguments);
@@ -8829,7 +8829,7 @@ function insertBlocks(_x68, _x69, _x70) {
   return _insertBlocks.apply(this, arguments);
 }
 function _insertBlocks() {
-  _insertBlocks = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, blocks2, db2) {
+  _insertBlocks = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, blocks2, db2) {
     yield performOperations(elem, blocks2, db2, insertBlockPositioned);
   });
   return _insertBlocks.apply(this, arguments);
@@ -8839,7 +8839,7 @@ function insertEdges(_x71, _x72, _x73, _x74, _x75) {
   return _insertEdges.apply(this, arguments);
 }
 function _insertEdges() {
-  _insertEdges = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, edges, blocks2, db2, id) {
+  _insertEdges = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (elem, edges, blocks2, db2, id) {
     const g = new dagre_d3_es_src_graphlib_index_js__WEBPACK_IMPORTED_MODULE_12__.Graph({
       multigraph: true,
       compound: true
@@ -8919,7 +8919,7 @@ var getClasses2 = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE
   return diagObj.db.getClasses();
 }, "getClasses");
 var draw = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_7__.__name)(/*#__PURE__*/function () {
-  var _ref25 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, id, _version, diagObj) {
+  var _ref25 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (text, id, _version, diagObj) {
     const {
       securityLevel,
       block: conf

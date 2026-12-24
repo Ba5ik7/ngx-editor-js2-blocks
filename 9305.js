@@ -11,22 +11,25 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   NgxEditorJs2CodemirrorClientComponent: () => (/* binding */ NgxEditorJs2CodemirrorClientComponent),
 /* harmony export */   NgxEditorJs2CodemirrorComponent: () => (/* binding */ NgxEditorJs2CodemirrorComponent)
 /* harmony export */ });
-/* harmony import */ var _angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @angular/cdk/drag-drop */ 8778);
-/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @angular/core */ 51356);
-/* harmony import */ var _angular_forms__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @angular/forms */ 14332);
-/* harmony import */ var _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @tmdjr/ngx-editor-js2 */ 40623);
-/* harmony import */ var _codemirror_commands__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @codemirror/commands */ 33932);
-/* harmony import */ var _codemirror_language__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @codemirror/language */ 53308);
-/* harmony import */ var _codemirror_search__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @codemirror/search */ 18274);
-/* harmony import */ var _codemirror_state__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @codemirror/state */ 26151);
-/* harmony import */ var _codemirror_view__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @codemirror/view */ 68905);
-/* harmony import */ var _fsegurai_codemirror_theme_synthwave_84__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @fsegurai/codemirror-theme-synthwave-84 */ 29489);
-/* harmony import */ var codemirror__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! codemirror */ 34613);
-/* harmony import */ var _codemirror_lang_css__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! @codemirror/lang-css */ 2440);
-/* harmony import */ var _codemirror_lang_html__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! @codemirror/lang-html */ 90198);
-/* harmony import */ var _codemirror_lang_javascript__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! @codemirror/lang-javascript */ 41252);
-/* harmony import */ var _codemirror_lang_json__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! @codemirror/lang-json */ 9147);
-/* harmony import */ var _codemirror_lang_markdown__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! @codemirror/lang-markdown */ 75962);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @angular/cdk/drag-drop */ 8778);
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @angular/core */ 51356);
+/* harmony import */ var _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @tmdjr/ngx-editor-js2 */ 97023);
+/* harmony import */ var _angular_forms__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @angular/forms */ 14332);
+/* harmony import */ var _codemirror_commands__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @codemirror/commands */ 33932);
+/* harmony import */ var _codemirror_language__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @codemirror/language */ 53308);
+/* harmony import */ var _codemirror_search__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @codemirror/search */ 18274);
+/* harmony import */ var _codemirror_state__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @codemirror/state */ 26151);
+/* harmony import */ var _codemirror_view__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @codemirror/view */ 68905);
+/* harmony import */ var _fsegurai_codemirror_theme_synthwave_84__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! @fsegurai/codemirror-theme-synthwave-84 */ 29489);
+/* harmony import */ var codemirror__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! codemirror */ 34613);
+/* harmony import */ var _codemirror_lang_css__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! @codemirror/lang-css */ 2440);
+/* harmony import */ var _codemirror_lang_html__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! @codemirror/lang-html */ 90198);
+/* harmony import */ var _codemirror_lang_javascript__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! @codemirror/lang-javascript */ 41252);
+/* harmony import */ var _codemirror_lang_json__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! @codemirror/lang-json */ 9147);
+/* harmony import */ var _codemirror_lang_markdown__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! @codemirror/lang-markdown */ 75962);
+/* harmony import */ var _angular_material_icon__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! @angular/material/icon */ 81836);
+
 
 
 
@@ -47,64 +50,61 @@ __webpack_require__.r(__webpack_exports__);
 
 
 const _c0 = ["editorHost"];
-function NgxEditorJs2CodemirrorComponent_Conditional_0_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementContainerStart"](0, 0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelement"](1, "ngx-codemirror-editor", 1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵelementContainerEnd"]();
-  }
-  if (rf & 2) {
-    const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵproperty"]("formGroup", ctx_r0.formGroup());
-    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵproperty"]("actionCallback", ctx_r0.actionCallbackBind)("blockOptionActions", ctx_r0.blockOptionActions())("language", ctx_r0.savedAction())("formControlName", ctx_r0.formControlName())("componentContextPositionIndex", ctx_r0.sortIndex());
-  }
-}
 const _c1 = ["codeHost"];
-function NgxEditorJs2CodemirrorClientComponent_Conditional_0_Template(rf, ctx) {
+function NgxEditorJs2CodemirrorClientComponent_Conditional_8_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵdomElementStart"](0, "pre", 1)(1, "code");
-    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵtext"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵdomElementEnd"]()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "pre", 4)(1, "code");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()();
   }
   if (rf & 2) {
-    const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵadvance"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵtextInterpolate"](ctx_r0.value());
+    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](ctx_r1.value());
   }
 }
+const _c2 = "[_nghost-%COMP%]{display:block;min-width:0;overflow-wrap:anywhere;font:400 16px/1.5 var(--ngx-font-body, system-ui, sans-serif);color:var(--ngx-color-text, #152340);--edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-border, #dadddc);--field-edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-outline, #67728a);--radius: var(--ngx-radius, 10px);--surface: var(--ngx-color-surface, #fff);--ink: var(--ngx-color-text, #152340);--link: var(--ngx-color-secondary, #2148bd);--muted: var(--ngx-color-muted, #45546b);--tint: var(--ngx-color-tint, #e4ebfc);--mint: var(--ngx-color-mint, #dcece6);--deep: var(--ngx-color-deep, #142342);--on-tint: var(--ink)}[data-ngx-theme=\"rewind-dark\"][_nghost-%COMP%], [data-ngx-theme=\"rewind-dark\"]   [_nghost-%COMP%]{--on-tint: var(--deep)}*[_ngcontent-%COMP%]{box-sizing:border-box}.card[_ngcontent-%COMP%]{background:var(--surface);border:var(--edge);border-radius:var(--radius);padding:clamp(14px,3%,24px)}button[_ngcontent-%COMP%]{cursor:pointer;border:0;color:var(--link);background:transparent;font:600 15px/1.35 var(--ngx-font-body, system-ui, sans-serif);display:inline-flex;gap:8px;align-items:center;justify-content:center;min-height:40px;border-radius:var(--radius);padding:6px 12px}button[_ngcontent-%COMP%]:disabled{opacity:.55;cursor:default}button[_ngcontent-%COMP%]:enabled:hover{background:var(--tint);color:var(--on-tint)}.primary[_ngcontent-%COMP%], .secondary[_ngcontent-%COMP%]{min-width:min(112px,45%);padding-inline:20px;border:var(--field-edge)}.primary[_ngcontent-%COMP%]{color:var(--ngx-color-on-action, #fff);background:var(--ngx-color-action, #2249ca);border:var(--ngx-action-border, 1px solid transparent);box-shadow:var(--ngx-depth, none)}.primary[_ngcontent-%COMP%]:enabled:hover{background:var(--ngx-color-action-hover, #163596);color:var(--ngx-color-on-action, #fff)}.actions[_ngcontent-%COMP%]{display:flex;gap:14px;align-items:center;justify-content:flex-end;flex-wrap:wrap;margin-top:20px}mat-icon[_ngcontent-%COMP%]{flex:none;font-size:20px;width:20px;height:20px}.eyebrow[_ngcontent-%COMP%]{font:500 13px/20px var(--ngx-font-mono, monospace);text-transform:uppercase;color:var(--link);margin:0}.unavailable[_ngcontent-%COMP%]{margin:0;display:flex;gap:14px;align-items:center;min-height:68px;padding:16px 20px;background:var(--ngx-color-surface-low, #eef1f8);color:var(--muted);border:var(--edge);border-radius:var(--radius);font-size:15px}[_ngcontent-%COMP%]:focus-visible{outline:2px solid var(--link);outline-offset:3px}";
+const _c3 = ".source[_ngcontent-%COMP%]{background:var(--ngx-code-background, #262335);color:#fff;border-radius:var(--radius);overflow:hidden}.source[_ngcontent-%COMP%]   header[_ngcontent-%COMP%]{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 14px 4px 22px;min-height:48px;background:var(--ngx-code-header, #2a2139);font:500 14px/1.5 var(--ngx-code-font, monospace)}.source[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]{color:#fff;min-height:36px}.source[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]:focus-visible{outline-color:#fff}[_nghost-%COMP%]     .source .cm-editor{background:var(--ngx-code-background, #262335);color:#fff;min-height:120px;padding-block:12px}[_nghost-%COMP%]     .source .cm-editor.cm-focused{outline:2px solid #a9c8ff;outline-offset:-2px}[_nghost-%COMP%]     .source .cm-scroller{overflow:auto;font:400 16px/1.75 var(--ngx-code-font, monospace)}[_nghost-%COMP%]     .source .cm-gutters{background:transparent;border:0;color:var(--ngx-code-pink, #ff7edb);padding-inline:12px}[_nghost-%COMP%]     .source .cm-lineNumbers{font-size:13px;line-height:28px}[_nghost-%COMP%]     .source .cm-content span{text-shadow:none}pre[_ngcontent-%COMP%]{overflow:auto;padding:1rem}";
 function codeMirrorLanguageExtension(language) {
   switch (language) {
     case 'javascript':
-      return (0,_codemirror_lang_javascript__WEBPACK_IMPORTED_MODULE_13__.javascript)({
+      return (0,_codemirror_lang_javascript__WEBPACK_IMPORTED_MODULE_14__.javascript)({
         typescript: false
       });
     case 'json':
-      return (0,_codemirror_lang_json__WEBPACK_IMPORTED_MODULE_14__.json)();
+      return (0,_codemirror_lang_json__WEBPACK_IMPORTED_MODULE_15__.json)();
     case 'markdown':
-      return (0,_codemirror_lang_markdown__WEBPACK_IMPORTED_MODULE_15__.markdown)();
+      return (0,_codemirror_lang_markdown__WEBPACK_IMPORTED_MODULE_16__.markdown)();
     case 'css':
-      return (0,_codemirror_lang_css__WEBPACK_IMPORTED_MODULE_11__.css)();
+      return (0,_codemirror_lang_css__WEBPACK_IMPORTED_MODULE_12__.css)();
     case 'html':
-      return (0,_codemirror_lang_html__WEBPACK_IMPORTED_MODULE_12__.html)();
+      return (0,_codemirror_lang_html__WEBPACK_IMPORTED_MODULE_13__.html)();
     default:
-      return (0,_codemirror_lang_javascript__WEBPACK_IMPORTED_MODULE_13__.javascript)({
+      return (0,_codemirror_lang_javascript__WEBPACK_IMPORTED_MODULE_14__.javascript)({
         typescript: true
       });
   }
 }
+const languageNames = {
+  typescript: 'TypeScript',
+  javascript: 'JavaScript',
+  json: 'JSON',
+  markdown: 'Markdown',
+  css: 'CSS',
+  html: 'HTML'
+};
 let CodemirrorEditorComponent = /*#__PURE__*/(() => {
   class CodemirrorEditorComponent {
     value = '';
-    valueChange = new _angular_core__WEBPACK_IMPORTED_MODULE_1__.EventEmitter();
+    valueChange = new _angular_core__WEBPACK_IMPORTED_MODULE_2__.EventEmitter();
     language = 'markdown';
     readOnly = false;
     heightPx = '';
     editorHost;
     editorView;
-    languageCompartment = new _codemirror_state__WEBPACK_IMPORTED_MODULE_7__.Compartment();
-    readOnlyCompartment = new _codemirror_state__WEBPACK_IMPORTED_MODULE_7__.Compartment();
-    themeCompartment = new _codemirror_state__WEBPACK_IMPORTED_MODULE_7__.Compartment();
+    languageCompartment = new _codemirror_state__WEBPACK_IMPORTED_MODULE_8__.Compartment();
+    readOnlyCompartment = new _codemirror_state__WEBPACK_IMPORTED_MODULE_8__.Compartment();
+    themeCompartment = new _codemirror_state__WEBPACK_IMPORTED_MODULE_8__.Compartment();
     mediaQuery;
     onThemeChanged = () => {
       if (!this.editorView) return;
@@ -117,7 +117,11 @@ let CodemirrorEditorComponent = /*#__PURE__*/(() => {
     onTouched = () => {};
     ngAfterViewInit() {
       this.mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
-      const extensions = [codemirror__WEBPACK_IMPORTED_MODULE_10__.basicSetup, (0,_codemirror_view__WEBPACK_IMPORTED_MODULE_8__.lineNumbers)(), (0,_codemirror_language__WEBPACK_IMPORTED_MODULE_5__.bracketMatching)(), _codemirror_view__WEBPACK_IMPORTED_MODULE_8__.keymap.of([..._codemirror_commands__WEBPACK_IMPORTED_MODULE_4__.defaultKeymap, ..._codemirror_commands__WEBPACK_IMPORTED_MODULE_4__.historyKeymap, ..._codemirror_search__WEBPACK_IMPORTED_MODULE_6__.searchKeymap]), (0,_codemirror_commands__WEBPACK_IMPORTED_MODULE_4__.history)(), this.languageCompartment.of(this.getLanguageExtension()), this.readOnlyCompartment.of(_codemirror_view__WEBPACK_IMPORTED_MODULE_8__.EditorView.editable.of(!this.readOnly)), this.themeCompartment.of(this.getThemeExtension()), _codemirror_view__WEBPACK_IMPORTED_MODULE_8__.EditorView.updateListener.of(update => {
+      const extensions = [(0,_codemirror_view__WEBPACK_IMPORTED_MODULE_9__.lineNumbers)({
+        formatNumber: n => String(n).padStart(2, '0')
+      }), codemirror__WEBPACK_IMPORTED_MODULE_11__.basicSetup, _codemirror_view__WEBPACK_IMPORTED_MODULE_9__.EditorView.contentAttributes.of({
+        'aria-label': 'Source code'
+      }), (0,_codemirror_language__WEBPACK_IMPORTED_MODULE_6__.bracketMatching)(), _codemirror_view__WEBPACK_IMPORTED_MODULE_9__.keymap.of([..._codemirror_commands__WEBPACK_IMPORTED_MODULE_5__.defaultKeymap, ..._codemirror_commands__WEBPACK_IMPORTED_MODULE_5__.historyKeymap, ..._codemirror_search__WEBPACK_IMPORTED_MODULE_7__.searchKeymap]), (0,_codemirror_commands__WEBPACK_IMPORTED_MODULE_5__.history)(), this.languageCompartment.of(this.getLanguageExtension()), this.readOnlyCompartment.of(_codemirror_view__WEBPACK_IMPORTED_MODULE_9__.EditorView.editable.of(!this.readOnly)), this.themeCompartment.of(this.getThemeExtension()), _codemirror_view__WEBPACK_IMPORTED_MODULE_9__.EditorView.updateListener.of(update => {
         if (!update.docChanged) return;
         const nextValue = update.state.doc.toString();
         this.value = nextValue;
@@ -125,12 +129,12 @@ let CodemirrorEditorComponent = /*#__PURE__*/(() => {
           this.onChange(nextValue);
           this.valueChange.emit(nextValue);
         }
-      }), _codemirror_view__WEBPACK_IMPORTED_MODULE_8__.EditorView.domEventHandlers({
+      }), _codemirror_view__WEBPACK_IMPORTED_MODULE_9__.EditorView.domEventHandlers({
         blur: () => {
           this.onTouched();
         }
       })];
-      this.editorView = new _codemirror_view__WEBPACK_IMPORTED_MODULE_8__.EditorView({
+      this.editorView = new _codemirror_view__WEBPACK_IMPORTED_MODULE_9__.EditorView({
         doc: this.value ?? '',
         extensions,
         parent: this.editorHost.nativeElement
@@ -149,9 +153,12 @@ let CodemirrorEditorComponent = /*#__PURE__*/(() => {
       }
       if (changes['readOnly']) {
         this.editorView.dispatch({
-          effects: this.readOnlyCompartment.reconfigure(_codemirror_view__WEBPACK_IMPORTED_MODULE_8__.EditorView.editable.of(!this.readOnly))
+          effects: this.readOnlyCompartment.reconfigure(_codemirror_view__WEBPACK_IMPORTED_MODULE_9__.EditorView.editable.of(!this.readOnly))
         });
       }
+    }
+    focus() {
+      this.editorView?.focus();
     }
     ngOnDestroy() {
       this.mediaQuery?.removeEventListener('change', this.onThemeChanged);
@@ -173,7 +180,7 @@ let CodemirrorEditorComponent = /*#__PURE__*/(() => {
       this.readOnly = isDisabled;
       if (!this.editorView) return;
       this.editorView.dispatch({
-        effects: this.readOnlyCompartment.reconfigure(_codemirror_view__WEBPACK_IMPORTED_MODULE_8__.EditorView.editable.of(!this.readOnly))
+        effects: this.readOnlyCompartment.reconfigure(_codemirror_view__WEBPACK_IMPORTED_MODULE_9__.EditorView.editable.of(!this.readOnly))
       });
     }
     replaceDocument(nextValue) {
@@ -185,7 +192,7 @@ let CodemirrorEditorComponent = /*#__PURE__*/(() => {
           to: this.editorView.state.doc.length,
           insert: nextValue
         },
-        selection: _codemirror_state__WEBPACK_IMPORTED_MODULE_7__.EditorSelection.cursor(nextValue.length)
+        selection: _codemirror_state__WEBPACK_IMPORTED_MODULE_8__.EditorSelection.cursor(nextValue.length)
       });
       this.isWritingFromControl = false;
     }
@@ -194,22 +201,22 @@ let CodemirrorEditorComponent = /*#__PURE__*/(() => {
     }
     getThemeExtension() {
       // apply synthwave always, or only in dark mode if you prefer
-      return _fsegurai_codemirror_theme_synthwave_84__WEBPACK_IMPORTED_MODULE_9__.synthwave84;
+      return _fsegurai_codemirror_theme_synthwave_84__WEBPACK_IMPORTED_MODULE_10__.synthwave84;
       // or: return this.mediaQuery?.matches ? synthwave84 : [];
     }
     static ɵfac = function CodemirrorEditorComponent_Factory(__ngFactoryType__) {
       return new (__ngFactoryType__ || CodemirrorEditorComponent)();
     };
-    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵdefineComponent"]({
+    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdefineComponent"]({
       type: CodemirrorEditorComponent,
       selectors: [["ngx-codemirror-editor"]],
       viewQuery: function CodemirrorEditorComponent_Query(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵviewQuery"](_c0, 7);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵviewQuery"](_c0, 7);
         }
         if (rf & 2) {
           let _t;
-          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵqueryRefresh"](_t = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵloadQuery"]()) && (ctx.editorHost = _t.first);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵqueryRefresh"](_t = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵloadQuery"]()) && (ctx.editorHost = _t.first);
         }
       },
       inputs: {
@@ -221,24 +228,24 @@ let CodemirrorEditorComponent = /*#__PURE__*/(() => {
       outputs: {
         valueChange: "valueChange"
       },
-      features: [_angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵProvidersFeature"]([{
-        provide: _angular_forms__WEBPACK_IMPORTED_MODULE_2__.NG_VALUE_ACCESSOR,
-        useExisting: (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.forwardRef)(() => CodemirrorEditorComponent),
+      features: [_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵProvidersFeature"]([{
+        provide: _angular_forms__WEBPACK_IMPORTED_MODULE_4__.NG_VALUE_ACCESSOR,
+        useExisting: (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.forwardRef)(() => CodemirrorEditorComponent),
         multi: true
-      }]), _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵNgOnChangesFeature"]],
+      }]), _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵNgOnChangesFeature"]],
       decls: 2,
       vars: 4,
       consts: [["editorHost", ""], [1, "editor-host"]],
       template: function CodemirrorEditorComponent_Template(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵdomElement"](0, "div", 1, 0);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdomElement"](0, "div", 1, 0);
         }
         if (rf & 2) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵstyleProp"]("height", ctx.heightPx, "px");
-          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵclassProp"]("read-only", ctx.readOnly);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵstyleProp"]("height", ctx.heightPx, "px");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵclassProp"]("read-only", ctx.readOnly);
         }
       },
-      styles: ["[_nghost-%COMP%]{display:block}.editor-host[_ngcontent-%COMP%]{border:1px solid #d6dbe3;border-radius:8px;overflow:hidden;background:var(--mat-sys-surface, #000)}.editor-host.read-only[_ngcontent-%COMP%]{opacity:.9}"],
+      styles: ["[_nghost-%COMP%]{display:block;min-width:0}"],
       changeDetection: 0
     });
   }
@@ -249,62 +256,38 @@ let CodemirrorEditorComponent = /*#__PURE__*/(() => {
 })();
 let NgxEditorJs2CodemirrorComponent = /*#__PURE__*/(() => {
   class NgxEditorJs2CodemirrorComponent {
-    sortIndex = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.input)(0, ...(ngDevMode ? [{
+    sortIndex = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)(0, ...(ngDevMode ? [{
       debugName: "sortIndex"
     }] : []));
     componentInstanceName = 'NgxEditorJs2CodemirrorComponent';
-    autofocus = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.input)(true, ...(ngDevMode ? [{
+    autofocus = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)(true, ...(ngDevMode ? [{
       debugName: "autofocus"
     }] : []));
-    formGroup = _angular_core__WEBPACK_IMPORTED_MODULE_1__.input.required(...(ngDevMode ? [{
+    formGroup = _angular_core__WEBPACK_IMPORTED_MODULE_2__.input.required(...(ngDevMode ? [{
       debugName: "formGroup"
     }] : []));
-    formControlName = _angular_core__WEBPACK_IMPORTED_MODULE_1__.input.required(...(ngDevMode ? [{
+    formControlName = _angular_core__WEBPACK_IMPORTED_MODULE_2__.input.required(...(ngDevMode ? [{
       debugName: "formControlName"
     }] : []));
-    blockOptionActions = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.input)([{
-      action: 'typescript',
-      devIcon: 'devicon-typescript-plain'
-    }, {
-      action: 'javascript',
-      devIcon: 'devicon-javascript-plain'
-    }, {
-      action: 'html',
-      devIcon: 'devicon-html5-plain'
-    }, {
-      action: 'json',
-      devIcon: 'devicon-json-plain'
-    }, {
-      action: 'markdown',
-      devIcon: 'devicon-markdown-original'
-    }, {
-      action: 'css',
-      devIcon: 'devicon-css3-plain'
-    }], ...(ngDevMode ? [{
+    blockOptionActions = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)(Object.keys(languageNames).map(action => ({
+      action
+    })), ...(ngDevMode ? [{
       debugName: "blockOptionActions"
     }] : []));
-    savedAction = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.signal)('typescript', ...(ngDevMode ? [{
+    savedAction = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.signal)('typescript', ...(ngDevMode ? [{
       debugName: "savedAction"
     }] : []));
     actionCallbackBind = this.actionCallback.bind(this);
     actionCallback(action, updateFormValue = true) {
-      this.savedAction.set(action);
-      updateFormValue && this.formGroup().updateValueAndValidity();
+      const language = action.replace(/^text\//, '');
+      this.savedAction.set(Object.hasOwn(languageNames, language) ? language : 'typescript');
+      if (updateFormValue) this.formGroup().updateValueAndValidity();
     }
-    // ! Hotfix for perspective: 2500px;
-    // Need create a delay to wait for the animation to finish before showing the component
-    waitForAnimation = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.signal)(false, ...(ngDevMode ? [{
-      debugName: "waitForAnimation"
-    }] : []));
-    constructor() {
-      setTimeout(() => {
-        this.waitForAnimation.update(() => true);
-      }, 500);
-    }
+    languages = languageNames;
     static ɵfac = function NgxEditorJs2CodemirrorComponent_Factory(__ngFactoryType__) {
       return new (__ngFactoryType__ || NgxEditorJs2CodemirrorComponent)();
     };
-    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵdefineComponent"]({
+    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdefineComponent"]({
       type: NgxEditorJs2CodemirrorComponent,
       selectors: [["ngx-editor-js2-codemirror"]],
       hostAttrs: [1, "cdk-drag-animating", "no-toolbar-inline"],
@@ -315,20 +298,44 @@ let NgxEditorJs2CodemirrorComponent = /*#__PURE__*/(() => {
         formControlName: [1, "formControlName"],
         blockOptionActions: [1, "blockOptionActions"]
       },
-      features: [_angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵHostDirectivesFeature"]([_angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_0__.CdkDrag])],
-      decls: 1,
-      vars: 1,
-      consts: [[3, "formGroup"], ["toolbarFab", "", 1, "fade-in", 3, "actionCallback", "blockOptionActions", "language", "formControlName", "componentContextPositionIndex"]],
+      features: [_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵHostDirectivesFeature"]([_angular_cdk_drag_drop__WEBPACK_IMPORTED_MODULE_1__.CdkDrag])],
+      decls: 9,
+      vars: 7,
+      consts: [["code", ""], ["toolbarFab", "", 3, "actionCallback", "blockOptionActions", "formControlName", "componentContextPositionIndex"], [1, "source"], ["type", "button", "aria-label", "Edit code", 3, "click"], [3, "valueChange", "language", "value"]],
       template: function NgxEditorJs2CodemirrorComponent_Template(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵconditionalCreate"](0, NgxEditorJs2CodemirrorComponent_Conditional_0_Template, 2, 6, "ng-container", 0);
+          const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementContainer"](0, 1);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](1, "section", 2)(2, "header");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](3);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](4, "button", 3);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("click", function NgxEditorJs2CodemirrorComponent_Template_button_click_4_listener() {
+            _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r1);
+            const code_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵreference"](8);
+            return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](code_r2.focus());
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](5, "mat-icon");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](6, "edit");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](7, "ngx-codemirror-editor", 4, 0);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("valueChange", function NgxEditorJs2CodemirrorComponent_Template_ngx_codemirror_editor_valueChange_7_listener($event) {
+            let tmp_2_0;
+            _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r1);
+            return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"]((tmp_2_0 = ctx.formGroup().get(ctx.formControlName())) == null ? null : tmp_2_0.setValue($event));
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()();
         }
         if (rf & 2) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵconditional"](ctx.waitForAnimation() ? 0 : -1);
+          let tmp_7_0;
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("actionCallback", ctx.actionCallbackBind)("blockOptionActions", ctx.blockOptionActions())("formControlName", ctx.formControlName())("componentContextPositionIndex", ctx.sortIndex());
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](3);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate1"](" ", ctx.languages[ctx.savedAction()], " ");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](4);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("language", ctx.savedAction())("value", (tmp_7_0 = ctx.formGroup().get(ctx.formControlName())) == null ? null : tmp_7_0.value);
         }
       },
-      dependencies: [_angular_forms__WEBPACK_IMPORTED_MODULE_2__.ReactiveFormsModule, _angular_forms__WEBPACK_IMPORTED_MODULE_2__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_2__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_2__.FormGroupDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_2__.FormControlName, _tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_3__.ToolbarFabDirective, CodemirrorEditorComponent],
-      styles: ["[_nghost-%COMP%]{display:block;position:relative;margin:1.5rem 0}[_nghost-%COMP%]   .codemirror-container-overlay[_ngcontent-%COMP%]{display:flex;height:100%;width:100%;position:absolute}"]
+      dependencies: [_tmdjr_ngx_editor_js2__WEBPACK_IMPORTED_MODULE_3__.ToolbarFabDirective, CodemirrorEditorComponent, _angular_material_icon__WEBPACK_IMPORTED_MODULE_17__.MatIcon],
+      styles: ["[_nghost-%COMP%]{display:block;min-width:0;overflow-wrap:anywhere;font:400 16px/1.5 var(--ngx-font-body, system-ui, sans-serif);color:var(--ngx-color-text, #152340);--edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-border, #dadddc);--field-edge: var(--ngx-rule-width, 1px) solid var(--ngx-color-outline, #67728a);--radius: var(--ngx-radius, 10px);--surface: var(--ngx-color-surface, #fff);--ink: var(--ngx-color-text, #152340);--link: var(--ngx-color-secondary, #2148bd);--muted: var(--ngx-color-muted, #45546b);--tint: var(--ngx-color-tint, #e4ebfc);--mint: var(--ngx-color-mint, #dcece6);--deep: var(--ngx-color-deep, #142342);--on-tint: var(--ink)}[data-ngx-theme=\"rewind-dark\"][_nghost-%COMP%], [data-ngx-theme=\"rewind-dark\"]   [_nghost-%COMP%]{--on-tint: var(--deep)}*[_ngcontent-%COMP%]{box-sizing:border-box}.card[_ngcontent-%COMP%]{background:var(--surface);border:var(--edge);border-radius:var(--radius);padding:clamp(14px,3%,24px)}button[_ngcontent-%COMP%]{cursor:pointer;border:0;color:var(--link);background:transparent;font:600 15px/1.35 var(--ngx-font-body, system-ui, sans-serif);display:inline-flex;gap:8px;align-items:center;justify-content:center;min-height:40px;border-radius:var(--radius);padding:6px 12px}button[_ngcontent-%COMP%]:disabled{opacity:.55;cursor:default}button[_ngcontent-%COMP%]:enabled:hover{background:var(--tint);color:var(--on-tint)}.primary[_ngcontent-%COMP%], .secondary[_ngcontent-%COMP%]{min-width:min(112px,45%);padding-inline:20px;border:var(--field-edge)}.primary[_ngcontent-%COMP%]{color:var(--ngx-color-on-action, #fff);background:var(--ngx-color-action, #2249ca);border:var(--ngx-action-border, 1px solid transparent);box-shadow:var(--ngx-depth, none)}.primary[_ngcontent-%COMP%]:enabled:hover{background:var(--ngx-color-action-hover, #163596);color:var(--ngx-color-on-action, #fff)}.actions[_ngcontent-%COMP%]{display:flex;gap:14px;align-items:center;justify-content:flex-end;flex-wrap:wrap;margin-top:20px}mat-icon[_ngcontent-%COMP%]{flex:none;font-size:20px;width:20px;height:20px}.eyebrow[_ngcontent-%COMP%]{font:500 13px/20px var(--ngx-font-mono, monospace);text-transform:uppercase;color:var(--link);margin:0}.unavailable[_ngcontent-%COMP%]{margin:0;display:flex;gap:14px;align-items:center;min-height:68px;padding:16px 20px;background:var(--ngx-color-surface-low, #eef1f8);color:var(--muted);border:var(--edge);border-radius:var(--radius);font-size:15px}[_ngcontent-%COMP%]:focus-visible{outline:2px solid var(--link);outline-offset:3px}", ".source[_ngcontent-%COMP%]{background:var(--ngx-code-background, #262335);color:#fff;border-radius:var(--radius);overflow:hidden}.source[_ngcontent-%COMP%]   header[_ngcontent-%COMP%]{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 14px 4px 22px;min-height:48px;background:var(--ngx-code-header, #2a2139);font:500 14px/1.5 var(--ngx-code-font, monospace)}.source[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]{color:#fff;min-height:36px}.source[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]:focus-visible{outline-color:#fff}[_nghost-%COMP%]     .source .cm-editor{background:var(--ngx-code-background, #262335);color:#fff;min-height:120px;padding-block:12px}[_nghost-%COMP%]     .source .cm-editor.cm-focused{outline:2px solid #a9c8ff;outline-offset:-2px}[_nghost-%COMP%]     .source .cm-scroller{overflow:auto;font:400 16px/1.75 var(--ngx-code-font, monospace)}[_nghost-%COMP%]     .source .cm-gutters{background:transparent;border:0;color:var(--ngx-code-pink, #ff7edb);padding-inline:12px}[_nghost-%COMP%]     .source .cm-lineNumbers{font-size:13px;line-height:28px}[_nghost-%COMP%]     .source .cm-content span{text-shadow:none}pre[_ngcontent-%COMP%]{overflow:auto;padding:1rem}"]
     });
   }
   return NgxEditorJs2CodemirrorComponent;
@@ -338,34 +345,58 @@ let NgxEditorJs2CodemirrorComponent = /*#__PURE__*/(() => {
 })();
 let NgxEditorJs2CodemirrorClientComponent = /*#__PURE__*/(() => {
   class NgxEditorJs2CodemirrorClientComponent {
-    value = _angular_core__WEBPACK_IMPORTED_MODULE_1__.input.required(...(ngDevMode ? [{
+    value = _angular_core__WEBPACK_IMPORTED_MODULE_2__.input.required(...(ngDevMode ? [{
       debugName: "value"
     }] : []));
-    savedAction = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.input)(...(ngDevMode ? [undefined, {
+    savedAction = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.input)(...(ngDevMode ? [undefined, {
       debugName: "savedAction"
     }] : []));
-    highlighted = (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.signal)(false, ...(ngDevMode ? [{
+    highlighted = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.signal)(false, ...(ngDevMode ? [{
       debugName: "highlighted"
     }] : []));
-    codeHost = _angular_core__WEBPACK_IMPORTED_MODULE_1__.viewChild.required('codeHost');
-    language = new _codemirror_state__WEBPACK_IMPORTED_MODULE_7__.Compartment();
+    codeHost = _angular_core__WEBPACK_IMPORTED_MODULE_2__.viewChild.required('codeHost');
+    language = new _codemirror_state__WEBPACK_IMPORTED_MODULE_8__.Compartment();
     view;
     currentLanguage;
+    copyStatus = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.signal)('', ...(ngDevMode ? [{
+      debugName: "copyStatus"
+    }] : []));
+    reset;
+    languageName() {
+      const key = this.savedAction()?.replace(/^text\//, '');
+      return languageNames[key] ?? 'TypeScript';
+    }
+    copy() {
+      var _this = this;
+      return (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+        try {
+          yield navigator.clipboard.writeText(_this.value());
+          _this.copyStatus.set('Copied');
+        } catch {
+          _this.copyStatus.set('Select and copy manually');
+        }
+        clearTimeout(_this.reset);
+        _this.reset = setTimeout(() => _this.copyStatus.set(''), 2500);
+      })();
+    }
     constructor() {
-      (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.inject)(_angular_core__WEBPACK_IMPORTED_MODULE_1__.DestroyRef).onDestroy(() => this.view?.destroy());
-      (0,_angular_core__WEBPACK_IMPORTED_MODULE_1__.afterRenderEffect)(() => {
+      (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.inject)(_angular_core__WEBPACK_IMPORTED_MODULE_2__.DestroyRef).onDestroy(() => clearTimeout(this.reset));
+      (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.inject)(_angular_core__WEBPACK_IMPORTED_MODULE_2__.DestroyRef).onDestroy(() => this.view?.destroy());
+      (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.afterRenderEffect)(() => {
         const value = this.value();
         const language = this.savedAction()?.replace(/^text\//, '');
         if (!this.view) {
-          this.view = new _codemirror_view__WEBPACK_IMPORTED_MODULE_8__.EditorView({
+          this.view = new _codemirror_view__WEBPACK_IMPORTED_MODULE_9__.EditorView({
             parent: this.codeHost().nativeElement,
             doc: value,
-            extensions: [_codemirror_state__WEBPACK_IMPORTED_MODULE_7__.EditorState.readOnly.of(true), _codemirror_view__WEBPACK_IMPORTED_MODULE_8__.EditorView.editable.of(false), _codemirror_view__WEBPACK_IMPORTED_MODULE_8__.EditorView.contentAttributes.of({
+            extensions: [_codemirror_state__WEBPACK_IMPORTED_MODULE_8__.EditorState.readOnly.of(true), _codemirror_view__WEBPACK_IMPORTED_MODULE_9__.EditorView.editable.of(false), _codemirror_view__WEBPACK_IMPORTED_MODULE_9__.EditorView.contentAttributes.of({
               tabindex: '0',
               'aria-label': 'Code'
-            }), (0,_codemirror_view__WEBPACK_IMPORTED_MODULE_8__.lineNumbers)(), (0,_codemirror_language__WEBPACK_IMPORTED_MODULE_5__.syntaxHighlighting)(_codemirror_language__WEBPACK_IMPORTED_MODULE_5__.defaultHighlightStyle, {
+            }), (0,_codemirror_view__WEBPACK_IMPORTED_MODULE_9__.lineNumbers)({
+              formatNumber: n => String(n).padStart(2, '0')
+            }), (0,_codemirror_language__WEBPACK_IMPORTED_MODULE_6__.syntaxHighlighting)(_codemirror_language__WEBPACK_IMPORTED_MODULE_6__.defaultHighlightStyle, {
               fallback: true
-            }), _fsegurai_codemirror_theme_synthwave_84__WEBPACK_IMPORTED_MODULE_9__.synthwave84, this.language.of(codeMirrorLanguageExtension(language))]
+            }), _fsegurai_codemirror_theme_synthwave_84__WEBPACK_IMPORTED_MODULE_10__.synthwave84, this.language.of(codeMirrorLanguageExtension(language))]
           });
           this.highlighted.set(true);
         } else {
@@ -391,34 +422,55 @@ let NgxEditorJs2CodemirrorClientComponent = /*#__PURE__*/(() => {
     static ɵfac = function NgxEditorJs2CodemirrorClientComponent_Factory(__ngFactoryType__) {
       return new (__ngFactoryType__ || NgxEditorJs2CodemirrorClientComponent)();
     };
-    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵdefineComponent"]({
+    static ɵcmp = /* @__PURE__ */_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdefineComponent"]({
       type: NgxEditorJs2CodemirrorClientComponent,
       selectors: [["ngx-editor-js2-codemirror-client"]],
       viewQuery: function NgxEditorJs2CodemirrorClientComponent_Query(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵviewQuerySignal"](ctx.codeHost, _c1, 5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵviewQuerySignal"](ctx.codeHost, _c1, 5);
         }
         if (rf & 2) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵqueryAdvance"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵqueryAdvance"]();
         }
       },
       inputs: {
         value: [1, "value"],
         savedAction: [1, "savedAction"]
       },
-      decls: 3,
-      vars: 1,
-      consts: [["codeHost", ""], ["tabindex", "0", "aria-label", "Code"]],
+      decls: 11,
+      vars: 3,
+      consts: [["codeHost", ""], [1, "source"], ["type", "button", "aria-label", "Copy code", 3, "click"], ["aria-live", "polite"], ["tabindex", "0", "aria-label", "Code"]],
       template: function NgxEditorJs2CodemirrorClientComponent_Template(rf, ctx) {
         if (rf & 1) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵconditionalCreate"](0, NgxEditorJs2CodemirrorClientComponent_Conditional_0_Template, 3, 1, "pre", 1);
-          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵdomElement"](1, "div", null, 0);
+          const _r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵgetCurrentView"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "section", 1)(1, "header");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](2);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](3, "button", 2);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵlistener"]("click", function NgxEditorJs2CodemirrorClientComponent_Template_button_click_3_listener() {
+            _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵrestoreView"](_r1);
+            return _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵresetView"](ctx.copy());
+          });
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](4, "span", 3);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](6, "mat-icon");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](7, "content_copy");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]()()();
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditionalCreate"](8, NgxEditorJs2CodemirrorClientComponent_Conditional_8_Template, 3, 1, "pre", 4);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](9, "div", null, 0);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
         }
         if (rf & 2) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵconditional"](!ctx.highlighted() ? 0 : -1);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](2);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate1"](" ", ctx.languageName(), " ");
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](3);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](ctx.copyStatus());
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"](3);
+          _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵconditional"](!ctx.highlighted() ? 8 : -1);
         }
       },
-      styles: ["[_nghost-%COMP%]{display:block}pre[_ngcontent-%COMP%]{overflow:auto;padding:1rem;border:1px solid var(--mat-sys-outline-variant, #d6dbe3);border-radius:8px;background:var(--mat-sys-surface-container-low)}"],
+      dependencies: [_angular_material_icon__WEBPACK_IMPORTED_MODULE_17__.MatIcon],
+      styles: [_c2, _c3],
       changeDetection: 0
     });
   }
@@ -37649,6 +37701,45 @@ function keyName(event) {
   if (name == "Down") name = "ArrowDown";
   return name;
 }
+
+/***/ },
+
+/***/ 89204
+/*!*********************************************************************!*\
+  !*** ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js ***!
+  \*********************************************************************/
+(__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (/* binding */ _asyncToGenerator)
+/* harmony export */ });
+function asyncGeneratorStep(n, t, e, r, o, a, c) {
+  try {
+    var i = n[a](c),
+      u = i.value;
+  } catch (n) {
+    return void e(n);
+  }
+  i.done ? t(u) : Promise.resolve(u).then(r, o);
+}
+function _asyncToGenerator(n) {
+  return function () {
+    var t = this,
+      e = arguments;
+    return new Promise(function (r, o) {
+      var a = n.apply(t, e);
+      function _next(n) {
+        asyncGeneratorStep(a, r, o, _next, _throw, "next", n);
+      }
+      function _throw(n) {
+        asyncGeneratorStep(a, r, o, _next, _throw, "throw", n);
+      }
+      _next(void 0);
+    });
+  };
+}
+
 
 /***/ }
 

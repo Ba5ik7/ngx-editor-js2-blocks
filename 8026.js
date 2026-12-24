@@ -40771,7 +40771,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   render: () => (/* binding */ render2)
 /* harmony export */ });
-/* harmony import */ var _Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
+/* harmony import */ var _Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 89204);
 /* harmony import */ var _chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./chunk-AGHRB4JF.mjs */ 32303);
 /* harmony import */ var cytoscape__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! cytoscape */ 15363);
 /* harmony import */ var cytoscape_cose_bilkent__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! cytoscape-cose-bilkent */ 76805);
@@ -40916,7 +40916,7 @@ function executeCoseBilkentLayout(_x, _x2) {
   return _executeCoseBilkentLayout.apply(this, arguments);
 }
 function _executeCoseBilkentLayout() {
-  _executeCoseBilkentLayout = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (data, _config) {
+  _executeCoseBilkentLayout = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (data, _config) {
     _chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_1__.log.debug("Starting cose-bilkent layout algorithm");
     try {
       validateLayoutData(data);
@@ -40958,7 +40958,7 @@ function validateLayoutData(data) {
 
 // src/rendering-util/layout-algorithms/cose-bilkent/render.ts
 var render = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_1__.__name)(/*#__PURE__*/function () {
-  var _ref = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (data4Layout, svg, {
+  var _ref = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (data4Layout, svg, {
     insertCluster,
     insertEdge,
     insertEdgeLabel,
@@ -40979,7 +40979,7 @@ var render = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_1__.
     const nodes = element.insert("g").attr("class", "nodes");
     log2.debug("Inserting nodes into DOM for dimension calculation");
     yield Promise.all(data4Layout.nodes.map(/*#__PURE__*/function () {
-      var _ref2 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (node) {
+      var _ref2 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (node) {
         if (node.isGroup) {
           const clusterNode = {
             ...node
@@ -41047,7 +41047,7 @@ var render = /* @__PURE__ */(0,_chunk_AGHRB4JF_mjs__WEBPACK_IMPORTED_MODULE_1__.
     });
     log2.debug("Inserting and positioning edges");
     yield Promise.all(data4Layout.edges.map(/*#__PURE__*/function () {
-      var _ref3 = (0,_Users_ba5ik7_Documents_GIT_tmdjr_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (edge) {
+      var _ref3 = (0,_Users_ba5ik7_Documents_GIT_NGX_WORKSHOP_ORG_ngx_editor_js2_blocks_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* (edge) {
         const _edgeLabel = yield insertEdgeLabel(edgeLabels, edge);
         const startNode = nodeDb[edge.start ?? ""];
         const endNode = nodeDb[edge.end ?? ""];
